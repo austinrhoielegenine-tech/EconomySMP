@@ -55,128 +55,42 @@ public final class WorthCache {
    }
 
    public final void loadCache() {
-      Object level = null;
       cache.clear();
-      FileConfiguration worthConfig = this.getPlugin().getWorthConfig().getConfig();
-      ConfigurationSection var10000 = worthConfig.getConfigurationSection("TYPE");
-      if (var10000 != null) {
-         Set var45 = var10000.getKeys(false);
-         if (var45 != null) {
-            Iterable $this$forEach$iv = (Iterable)var45;
-            int $i$f$forEach = 0;
-
-            for(Object element$iv : $this$forEach$iv) {
-               String category = (String)element$iv;
-               int var7 = 0;
-               ConfigurationSection var46 = worthConfig.getConfigurationSection("TYPE." + category);
-               if (var46 != null) {
-                  ConfigurationSection categorySection = var46;
-                  Set var47 = categorySection.getKeys(false);
-                  Intrinsics.checkNotNullExpressionValue(var47, "getKeys(...)");
-                  Iterable $this$forEach$iv = (Iterable)var47;
-                  int $i$f$forEach = 0;
-
-                  for(Object element$iv : $this$forEach$iv) {
-                     String configKey = (String)element$iv;
-                     int var14 = 0;
-                     Intrinsics.checkNotNull(configKey);
-                     CharSequence var48 = (CharSequence)configKey;
-                     String baseKey = new String[]{":"};
-                     List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var48, baseKey, false, 0, 6, (Object)null);
-                     String var49 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
-                     Intrinsics.checkNotNullExpressionValue(var49, "toUpperCase(...)");
-                     baseKey = var49;
-
-                     try {
-                        Material material = Material.valueOf(baseKey);
-                        Double var18 = categorySection.getDouble(configKey);
-                        double it = ((Number)var18).doubleValue();
-                        int var21 = 0;
-                        Double var50 = it > (double)0.0F ? var18 : null;
-                        if ((it > (double)0.0F ? var18 : null) == null) {
-                           throw new IllegalArgumentException("Invalid price");
-                        }
-
-                        double price = var50;
-                        String displayName = null;
-                        Object var35 = null;
-                        Button var36;
-                        if (material == Material.ENCHANTED_BOOK && parts.size() == 3) {
-                           String var55 = ((String)parts.get(1)).toUpperCase(Locale.ROOT);
-                           Intrinsics.checkNotNullExpressionValue(var55, "toUpperCase(...)");
-                           String enchantName = var55;
-                           Enchantment var56 = Enchantment.getByName(enchantName);
-                           if (var56 == null) {
-                              throw new IllegalArgumentException("Invalid enchantment " + enchantName);
-                           }
-
-                           Enchantment enchant = var56;
-                           Integer var57 = StringsKt.toIntOrNull((String)parts.get(2));
-                           if (var57 == null) {
-                              throw new IllegalArgumentException("Invalid enchantment level " + parts.get(2));
-                           }
-
-                           var21 = var57;
-                           displayName = "&eEnchanted Book";
-                           Map var43 = MapsKt.mapOf(TuplesKt.to(enchant, var21));
-                           var36 = new ItemButton(material, price, displayName, var43, (PotionType)null, 16, (DefaultConstructorMarker)null);
-                        } else if ((material == Material.POTION || material == Material.SPLASH_POTION || material == Material.LINGERING_POTION) && parts.size() == 2) {
-                           String var51 = ((String)parts.get(1)).toUpperCase(Locale.ROOT);
-                           Intrinsics.checkNotNullExpressionValue(var51, "toUpperCase(...)");
-                           String potionTypeName = var51;
-
-                           try {
-                            level = PotionType.valueOf(potionTypeName);
-                           } catch (IllegalArgumentException var32) {
-                              throw new IllegalArgumentException("Invalid potion type " + potionTypeName);
-                           }
-
-                           PotionType potionType = level;
-                           var51 = Utilities.INSTANCE.formatItemName(baseKey);
-                           String var10001 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(level.name(), "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
-                           Intrinsics.checkNotNullExpressionValue(var10001, "toLowerCase(...)");
-                           String var38 = var10001;
-                           if (((CharSequence)var38).length() > 0) {
-                              StringBuilder var59 = new StringBuilder();
-                              char enchants = var38.charAt(0);
-                              StringBuilder var28 = var59;
-                              String var29 = var51;
-                              int var30 = 0;
-                              var51 = String.valueOf(enchants);
-                              Intrinsics.checkNotNull(var51, "null cannot be cast to non-null type java.lang.String");
-                              var51 = var51.toUpperCase(Locale.ROOT);
-                              Intrinsics.checkNotNullExpressionValue(var51, "toUpperCase(...)");
-                              CharSequence var31 = (CharSequence)var51;
-                              var51 = var29;
-                              var59 = var28.append(var31);
-                              var30 = 1;
-                              String var10002 = var38.substring(var30);
-                              Intrinsics.checkNotNullExpressionValue(var10002, "substring(...)");
-                              var10001 = var59.append(var10002).toString();
-                           } else {
-                              var10001 = var38;
-                           }
-
-                           displayName = var51 + " of " + var10001;
-                           var36 = new ItemButton(material, price, displayName, (Map)null, potionType, 8, (DefaultConstructorMarker)null);
-                        } else {
-                           displayName = Utilities.INSTANCE.formatItemName(baseKey);
-                           var36 = new ItemButton(material, price, displayName, (Map)null, (PotionType)null, 24, (DefaultConstructorMarker)null);
-                        }
-
-                        Map var58 = (Map)cache;
-                        String var62 = configKey.toUpperCase(Locale.ROOT);
-                        Intrinsics.checkNotNullExpressionValue(var62, "toUpperCase(...)");
-                        var58.put(var62, new ItemData(price, displayName, var36));
-                     } catch (IllegalArgumentException e) {
-                        INSTANCE.getPlugin().getCUY().getLogger().warning("Error loading item '" + configKey + "' in category '" + category + "': " + e.getMessage());
-                     }
-                  }
+      FileConfiguration config = this.getPlugin().getWorthConfig().getConfig();
+      ConfigurationSection root = config.getConfigurationSection("TYPE");
+      if (root == null) return;
+      for (String category : root.getKeys(false)) {
+         ConfigurationSection section = root.getConfigurationSection(category);
+         if (section == null) continue;
+         for (String configKey : section.getKeys(false)) {
+            try {
+               String[] parts = configKey.split(":");
+               String baseKey = parts[0].toUpperCase(Locale.ROOT);
+               Material material = Material.valueOf(baseKey);
+               double price = section.getDouble(configKey);
+               if (!(price > 0)) throw new IllegalArgumentException("Invalid price");
+               String displayName;
+               Button button;
+               if (material == Material.ENCHANTED_BOOK && parts.length == 3) {
+                  Enchantment enchant = Enchantment.getByName(parts[1].toUpperCase(Locale.ROOT));
+                  if (enchant == null) throw new IllegalArgumentException("Invalid enchantment");
+                  int enchantLevel = Integer.parseInt(parts[2]);
+                  displayName = "&eEnchanted Book";
+                  button = new ItemButton(material, price, displayName, MapsKt.mapOf(TuplesKt.to(enchant, enchantLevel)), (PotionType)null, 16, (DefaultConstructorMarker)null);
+               } else if ((material == Material.POTION || material == Material.SPLASH_POTION || material == Material.LINGERING_POTION) && parts.length == 2) {
+                  PotionType potionType = PotionType.valueOf(parts[1].toUpperCase(Locale.ROOT));
+                  displayName = Utilities.INSTANCE.formatItemName(baseKey) + " of " + parts[1].toLowerCase(Locale.ROOT).replace('_',' ');
+                  button = new ItemButton(material, price, displayName, (Map)null, potionType, 8, (DefaultConstructorMarker)null);
+               } else {
+                  displayName = Utilities.INSTANCE.formatItemName(baseKey);
+                  button = new ItemButton(material, price, displayName, (Map)null, (PotionType)null, 24, (DefaultConstructorMarker)null);
                }
+               cache.put(configKey.toUpperCase(Locale.ROOT), new ItemData(price, displayName, button));
+            } catch (IllegalArgumentException ex) {
+               this.getPlugin().getCUY().getLogger().warning("Error loading item '" + configKey + "' in category '" + category + "': " + ex.getMessage());
             }
          }
       }
-
    }
 
    public final double getPrice(@NotNull String material) {
