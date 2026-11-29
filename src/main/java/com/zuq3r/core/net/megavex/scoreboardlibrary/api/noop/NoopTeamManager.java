@@ -50,7 +50,7 @@ class NoopTeamManager implements TeamManager {
 
    public CompletableFuture<Void> removePlayerFuture(@NotNull Player var1) {
       this.removePlayer(var1);
-      return CompletableFuture.completedFuture((Object)null);
+      return CompletableFuture.completedFuture(null);
    }
 
    public @NotNull Collection<ScoreboardTeam> teams() {
@@ -76,7 +76,7 @@ class NoopTeamManager implements TeamManager {
          var3 = new NoopScoreboardTeam(this, var1);
 
          for(Player var5 : this.players) {
-            Object var6 = var2 == null ? var3.defaultDisplay() : (TeamDisplay)var2.apply(var5, var3);
+            TeamDisplay var6 = var2 == null ? var3.defaultDisplay() : var2.apply(var5, var3);
             this.validateTeamDisplay(var3, (TeamDisplay)var6);
             var3.displayMap().put(var5, var6);
          }
@@ -106,7 +106,7 @@ class NoopTeamManager implements TeamManager {
          return false;
       } else {
          for(NoopScoreboardTeam var4 : this.teams.values()) {
-            Object var5 = var2 == null ? var4.defaultDisplay() : (TeamDisplay)var2.apply(var4);
+            TeamDisplay var5 = var2 == null ? var4.defaultDisplay() : var2.apply(var4);
             this.validateTeamDisplay(var4, (TeamDisplay)var5);
             var4.displayMap().put(var1, var5);
          }
