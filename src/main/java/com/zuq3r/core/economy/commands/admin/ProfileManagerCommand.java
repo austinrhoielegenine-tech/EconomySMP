@@ -609,11 +609,10 @@ public final class ProfileManagerCommand {
                switch (this.label) {
                   case 0:
                      ResultKt.throwOnFailure($result);
-                     var10000 = ProfileManagerCommand.this.getPlugin().getManagerHandler().getProfileManager();
-                     Profile var10001 = profileToSave;
-                     Continuation var10002 = (Continuation)this;
+                     ProfileManager saveManager = ProfileManagerCommand.this.getPlugin().getManagerHandler().getProfileManager();
+                     Continuation saveContinuation = (Continuation)this;
                      this.label = 1;
-                     if (((ProfileManager)var10000).save(var10001, var10002) == var2) {
+                     if (saveManager.save(profileToSave, saveContinuation) == var2) {
                         return var2;
                      }
                      break;
