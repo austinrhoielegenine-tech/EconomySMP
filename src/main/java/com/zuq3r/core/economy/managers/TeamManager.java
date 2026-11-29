@@ -683,7 +683,7 @@ public final class TeamManager {
 
       var17 = (List)destination$iv$iv;
       $this$save_u24lambda_u240.append(var8, var17);
-      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
+      String var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {

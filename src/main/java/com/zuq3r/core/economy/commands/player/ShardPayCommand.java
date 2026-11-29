@@ -92,7 +92,7 @@ public final class ShardPayCommand {
          }
       }
 
-      Object var13 = var14;
+      String var13 = var14;
       Object[] $this$forEach$iv = replacements;
       int $i$f$forEach = 0;
       int var6 = 0;

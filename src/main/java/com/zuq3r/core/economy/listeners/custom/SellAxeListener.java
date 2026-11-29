@@ -399,7 +399,7 @@ public final class SellAxeListener implements Listener {
                   }
                }
 
-               private static final void invokeSuspend$lambda$0(SellAxeListener this$0x, String $formattedWorth, Player $playerx, Profile $profilex, double $finalTotalWorthx, TaskImplementation it) {
+               private static final void invokeSuspend$lambda$0(SellAxeListener this$0, String $formattedWorth, Player $player, Profile $profile, double $finalTotalWorth, TaskImplementation it) {
                   String var10000;
                   label12: {
                      String var8 = this$0.getPlugin().getMainConfig().getConfig().getString("SETTINGS.SELL-MESSAGE");

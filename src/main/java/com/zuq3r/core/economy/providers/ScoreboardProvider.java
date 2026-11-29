@@ -176,7 +176,7 @@ public final class ScoreboardProvider implements ScoreboardAdapter {
    }
 
    private final String formatLine(Player player, String line) {
-      Object var9 = null;
+      String var9 = null;
       ProfileManager var10000 = this.getPlugin().getManagerHandler().getProfileManager();
       UUID var10001 = player.getUniqueId();
       Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");

@@ -262,7 +262,7 @@ public final class PayConfirmButton extends Button {
       if (var10000 == null) {
          return "&cMissing message for " + key;
       } else {
-         Object var13 = var10000;
+         String var13 = var10000;
          Object[] $this$forEach$iv = replacements;
          int $i$f$forEach = 0;
          int var6 = 0;
