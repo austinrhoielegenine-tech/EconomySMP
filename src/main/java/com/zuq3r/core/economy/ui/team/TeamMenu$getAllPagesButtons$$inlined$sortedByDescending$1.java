@@ -12,7 +12,7 @@ import org.bukkit.OfflinePlayer;
    xi = 48
 )
 @SourceDebugExtension({"SMAP\nComparisons.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Comparisons.kt\nkotlin/comparisons/ComparisonsKt__ComparisonsKt$compareByDescending$1\n+ 2 TeamMenu.kt\ncom/zuq3r/core/economy/ui/team/TeamMenu\n*L\n1#1,328:1\n42#2:329\n*E\n"})
-public final class TeamMenu$getAllPagesButtons$inlined$sortedByDescending$1 implements Comparator<Object> {
+public final class TeamMenu$getAllPagesButtons$$inlined$sortedByDescending$1 implements Comparator<Object> {
    public final int compare(Object a, Object b) {
       OfflinePlayer it = (OfflinePlayer)b;
       int var4 = 0;

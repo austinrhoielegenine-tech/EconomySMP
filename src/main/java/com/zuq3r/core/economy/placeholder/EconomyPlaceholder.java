@@ -48,7 +48,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
       this.leaderboardFields = CollectionsKt.listOf(var1);
    }
 
-   private final EconomyPlugin getPlugin() {
+   private final EconomyPlugin economyPlugin() {
       Lazy var1 = this.plugin$delegate;
       return (EconomyPlugin)var1.getValue();
    }
@@ -97,12 +97,12 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
       } else if (Intrinsics.areEqual(params, "billford_countdown")) {
          return BillfordService.INSTANCE.getCountdown();
       } else if (Intrinsics.areEqual(params, "billford_current")) {
-         return String.valueOf(this.getPlugin().getBillfordConfig().getConfig().getInt("CURRENT", 1));
+         return String.valueOf(this.economyPlugin().getBillfordConfig().getConfig().getInt("CURRENT", 1));
       } else {
          for(String field : this.leaderboardFields) {
             for(int i = 1; i < 11; ++i) {
                if (Intrinsics.areEqual(params, "lb_" + field + "_" + i + "_name")) {
-                  LeaderboardEntry entry = (LeaderboardEntry)CollectionsKt.getOrNull(this.getPlugin().getManagerHandler().getLeaderboardManager().getLeaderboardByField(field), i - 1);
+                  LeaderboardEntry entry = (LeaderboardEntry)CollectionsKt.getOrNull(this.economyPlugin().getManagerHandler().getLeaderboardManager().getLeaderboardByField(field), i - 1);
                   String var16;
                   if (entry != null) {
                      var16 = entry.getUsername();
@@ -119,7 +119,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
                   Object value;
                   String var10000;
                   label296: {
-                     LeaderboardEntry entry = (LeaderboardEntry)CollectionsKt.getOrNull(this.getPlugin().getManagerHandler().getLeaderboardManager().getLeaderboardByField(field), i - 1);
+                     LeaderboardEntry entry = (LeaderboardEntry)CollectionsKt.getOrNull(this.economyPlugin().getManagerHandler().getLeaderboardManager().getLeaderboardByField(field), i - 1);
                      value = entry != null ? entry.getValue() : null;
                      switch (field) {
                         case "moneyMade":
@@ -150,7 +150,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
          if (player == null) {
             return "";
          } else {
-            ProfileManager var17 = this.getPlugin().getManagerHandler().getProfileManager();
+            ProfileManager var17 = this.economyPlugin().getManagerHandler().getProfileManager();
             UUID var10001 = player.getUniqueId();
             Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
             Profile var18 = var17.getProfile(var10001);
@@ -158,7 +158,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
                return "";
             } else {
                Profile profile = var18;
-               TeamManager var19 = this.getPlugin().getManagerHandler().getTeamManager();
+               TeamManager var19 = this.economyPlugin().getManagerHandler().getTeamManager();
                var10001 = player.getUniqueId();
                Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
                Team team = var19.getTeam(var10001);
@@ -180,7 +180,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
                      var21 = String.valueOf(profile.getBlocksBroken());
                      return var21;
                   case "bounty":
-                     BountyManager var22 = this.getPlugin().getManagerHandler().getBountyManager();
+                     BountyManager var22 = this.economyPlugin().getManagerHandler().getBountyManager();
                      String var30 = player.getUniqueId().toString();
                      Intrinsics.checkNotNullExpressionValue(var30, "toString(...)");
                      Bounty bounty = var22.getBounty(var30);
@@ -231,7 +231,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
                      var21 = PlayerUtils.INSTANCE.getPlaytime(player);
                      return var21;
                   case "booster_countdown":
-                     BoosterManager var20 = this.getPlugin().getManagerHandler().getBoosterManager();
+                     BoosterManager var20 = this.economyPlugin().getManagerHandler().getBoosterManager();
                      var10001 = player.getUniqueId();
                      Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
                      var21 = var20.getCountdown(var10001);
@@ -243,7 +243,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
                   Intrinsics.checkNotNullExpressionValue(var21, "substring(...)");
                   String field = var21;
                   if (this.leaderboardFields.contains(field)) {
-                     LeaderboardManager var24 = this.getPlugin().getManagerHandler().getLeaderboardManager();
+                     LeaderboardManager var24 = this.economyPlugin().getManagerHandler().getLeaderboardManager();
                      var10001 = player.getUniqueId();
                      Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
                      var21 = String.valueOf(var24.getRank(var10001, field));

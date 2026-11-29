@@ -117,7 +117,7 @@ public abstract class Menu {
 
    private final ItemStack createItemStack(Player player, Button button) {
       ItemStack item = button.getButtonItem(player);
-      if (item.getType() != Material.LEGACY_SKULL_ITEM) {
+      if (item.getType() != Material.PLAYER_HEAD) {
          ItemMeta meta = item.getItemMeta();
          if (meta != null) {
             int var6 = 0;

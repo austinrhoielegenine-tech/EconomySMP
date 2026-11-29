@@ -133,16 +133,16 @@ public final class ShardsEverywhereService {
                      }
                   }
 
-                  Integer var42 = (Integer)CollectionsKt.maxOrNull((Iterable)((List)destination$iv$iv));
-                  $i$f$any = var42 != null ? var42 : this.defaultShards;
-                  if ($i$f$any > 0) {
+                  List<Integer> destList = (List<Integer>)(Object)destination$iv$iv; Integer var42 = destList.isEmpty() ? null : java.util.Collections.max(destList);
+                  int maxShards = var42 != null ? var42 : this.defaultShards;
+                  if (maxShards > 0) {
                      BoosterManager boosterManager = this.plugin.getManagerHandler().getBoosterManager();
                      var10001 = player.getUniqueId();
                      Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
                      Booster booster = boosterManager.getBooster(var10001);
-                     $i$f$mapNotNull = booster != null && booster.getActive();
+                     boolean boosterActive = booster != null && booster.getActive();
                      int increase = booster != null ? booster.getMultiplier() : this.plugin.getMainConfig().getConfig().getInt("SHARDS.BOOSTER-MULTIPLIER", 4);
-                     int finalAmount = $i$f$mapNotNull ? $i$f$any * increase : $i$f$any;
+                     int finalAmount = boosterActive ? maxShards * increase : maxShards;
                      profile.setShards(profile.getShards() + finalAmount);
                      String message = com.zuq3r.core.economy.utils.KtDefaults.replace$default(this.receivedMessage, "%amount%", String.valueOf(finalAmount), false, 4, (Object)null);
                      PlayerUtils var43 = PlayerUtils.INSTANCE;

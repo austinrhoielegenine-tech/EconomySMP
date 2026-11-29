@@ -30,6 +30,6 @@ public abstract class SuspendFn2<R> extends SuspendLambda implements Function2<C
 
    @Override
    public Object invoke(CoroutineScope scope, Continuation<? super R> completion) {
-      return ((SuspendFn2<R>)this.create(scope, completion)).invokeSuspend(Unit.INSTANCE);
+      return ((SuspendFn2<R>)(Object)this.create(scope, completion)).invokeSuspend(Unit.INSTANCE);
    }
 }

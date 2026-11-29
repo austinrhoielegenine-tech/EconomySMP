@@ -121,7 +121,7 @@ public final class ItemButton extends Button {
          PotionMeta meta = var19 instanceof PotionMeta ? (PotionMeta)var19 : null;
          if (this$0.potionType != null && meta != null) {
             try {
-               meta.setBasePotionData(new PotionData(this$0.potionType));
+               meta.setBasePotionType(this$0.potionType);
             } catch (Exception var14) {
             }
          }

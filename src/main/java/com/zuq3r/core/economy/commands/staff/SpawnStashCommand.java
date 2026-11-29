@@ -185,11 +185,11 @@ public final class SpawnStashCommand {
          }
       }
 
-      Function2 setChest = (a0, a1) -> SpawnStashCommand.onDefault$lambda$1$0($forward, $baseBlock, $right, a0, a1);
-      setChest.invoke(-1, Type.RIGHT);
-      setChest.invoke(0, Type.LEFT);
-      setChest.invoke(1, Type.RIGHT);
-      setChest.invoke(2, Type.LEFT);
+      java.util.function.BiFunction<Integer, Chest.Type, Unit> setChest = (a0, a1) -> SpawnStashCommand.onDefault$lambda$1$0($forward, $baseBlock, $right, a0, a1);
+      setChest.apply(-1, Type.RIGHT);
+      setChest.apply(0, Type.LEFT);
+      setChest.apply(1, Type.RIGHT);
+      setChest.apply(2, Type.LEFT);
       onDefault$getBlock($baseBlock, $right, $forward, -2, 2, 2).setType(Material.CRAFTING_TABLE);
       onDefault$getBlock($baseBlock, $right, $forward, -2, 4, 2).setType(Material.ENDER_CHEST);
       onDefault$getBlock($baseBlock, $right, $forward, -2, 5, 2).setType(Material.SHULKER_BOX);
@@ -233,9 +233,9 @@ public final class SpawnStashCommand {
          state.update(true, false);
       }
 
-      Function1 setChest = (a0) -> SpawnStashCommand.onDefault$lambda$2$0($forward, $baseBlock, $right, a0);
-      setChest.invoke(-1);
-      setChest.invoke(1);
+      java.util.function.Function<Integer, Unit> setChest = (a0) -> SpawnStashCommand.onDefault$lambda$2$0($forward, $baseBlock, $right, a0);
+      setChest.apply(-1);
+      setChest.apply(1);
       onDefault$getBlock($baseBlock, $right, $forward, 1, 1, 2).setType(Material.GOLD_ORE);
       onDefault$getBlock($baseBlock, $right, $forward, -1, 1, 2).setType(Material.REDSTONE_ORE);
       onDefault$getBlock($baseBlock, $right, $forward, 0, 2, 2).setType(Material.LANTERN);
@@ -321,9 +321,9 @@ public final class SpawnStashCommand {
          }
       }
 
-      Function1 setChest = (a0) -> SpawnStashCommand.onDefault$lambda$4$0($forward, $baseBlock, $right, a0);
-      setChest.invoke(-1);
-      setChest.invoke(1);
+      java.util.function.Function<Integer, Unit> setChest = (a0) -> SpawnStashCommand.onDefault$lambda$4$0($forward, $baseBlock, $right, a0);
+      setChest.apply(-1);
+      setChest.apply(1);
       onDefault$getBlock($baseBlock, $right, $forward, 0, 0, 2).setType(Material.BUDDING_AMETHYST);
       onDefault$getBlock($baseBlock, $right, $forward, 0, 1, 2).setType(Material.LARGE_AMETHYST_BUD);
       onDefault$getBlock($baseBlock, $right, $forward, 0, 2, 2).setType(Material.CALCITE);

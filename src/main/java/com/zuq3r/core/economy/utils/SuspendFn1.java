@@ -29,6 +29,6 @@ public abstract class SuspendFn1<R> extends SuspendLambda implements Function1<C
 
    @Override
    public Object invoke(Continuation<? super R> completion) {
-      return ((SuspendFn1<R>)this.create(completion)).invokeSuspend(Unit.INSTANCE);
+      return ((SuspendFn1<R>)(Object)this.create(completion)).invokeSuspend(Unit.INSTANCE);
    }
 }

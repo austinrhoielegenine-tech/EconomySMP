@@ -14,7 +14,7 @@ import com.zuq3r.core.economy.utils.menu.Button;
    xi = 48
 )
 @SourceDebugExtension({"SMAP\nComparisons.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Comparisons.kt\nkotlin/comparisons/ComparisonsKt__ComparisonsKt$compareBy$2\n+ 2 WorthMenu.kt\ncom/zuq3r/core/economy/ui/worth/WorthMenu\n*L\n1#1,328:1\n45#2:329\n*E\n"})
-public final class WorthMenu$getAllPagesButtons$$inlined$sortedBy$2<T> implements Comparator {
+public final class WorthMenu$getAllPagesButtons$$inlined$sortedBy$2<T> implements Comparator<T> {
    public final int compare(T a, T b) {
       String var9;
       label32: {

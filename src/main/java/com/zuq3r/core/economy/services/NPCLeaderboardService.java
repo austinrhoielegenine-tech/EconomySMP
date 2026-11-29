@@ -106,7 +106,7 @@ public final class NPCLeaderboardService {
       String[] var8 = new String[]{CC.INSTANCE.translate("&bTop #" + (npcIndex + 1)), CC.INSTANCE.translate("&7" + playerName), CC.INSTANCE.translate("&e" + playerValue)};
       List lines = CollectionsKt.listOf(var8);
       Location hologramLocation = npc.getData().getLocation();
-      Hologram existingHologram = (Hologram)hologramManager.getHologram(hologramName).orElse((Object)null);
+      Hologram existingHologram = (Hologram)hologramManager.getHologram(hologramName).orElse(null);
       if (existingHologram == null) {
          TextHologramData hologramData = new TextHologramData(hologramName, hologramLocation);
          hologramData.setText(lines);

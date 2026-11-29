@@ -14,7 +14,7 @@ import com.zuq3r.core.economy.utils.luckperms.LuckPermsUtils;
    xi = 48
 )
 @SourceDebugExtension({"SMAP\nComparisons.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Comparisons.kt\nkotlin/comparisons/ComparisonsKt__ComparisonsKt$compareByDescending$1\n+ 2 TablistProvider.kt\ncom/zuq3r/core/economy/providers/TablistProvider\n*L\n1#1,328:1\n41#2:329\n*E\n"})
-public final class TablistProvider$getLines$$inlined$sortedByDescending$1<T> implements Comparator {
+public final class TablistProvider$getLines$$inlined$sortedByDescending$1<T> implements Comparator<T> {
    public final int compare(T a, T b) {
       Player it = (Player)b;
       int var4 = 0;

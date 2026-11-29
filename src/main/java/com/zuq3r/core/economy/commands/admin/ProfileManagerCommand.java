@@ -244,7 +244,7 @@ public final class ProfileManagerCommand {
       Profile profile = var16;
       int var7 = 0;
       sender.sendMessage(CC.INSTANCE.translate("&eLoading " + profile.getUsername() + " sell history..."));
-      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> { ProfileManagerCommand.onSellHistory$lambda$1$0(it, sender, a0); });
+      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> { ProfileManagerCommand.onSellHistory$lambda$1$0(profile, sender, a0); });
       return Unit.INSTANCE;
    }
 
@@ -346,7 +346,7 @@ public final class ProfileManagerCommand {
    @Subcommand({"transfer-data"})
    @Nullable
    public final Object onTransferData(@NotNull Player sender, @OnlinePlayers @NotNull String sourceName, @OnlinePlayers @NotNull String targetName, @NotNull Continuation<? super Unit> $completion) {
-      ProfileManager var10000 = null;
+      Object var10000 = null;
       Object var28 = null;
       Object var29 = null;
       class $Cont4_5138 extends ContinuationImpl {

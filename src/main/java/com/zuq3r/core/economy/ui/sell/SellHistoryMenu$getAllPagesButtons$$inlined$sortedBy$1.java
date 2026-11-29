@@ -12,7 +12,7 @@ import kotlin.jvm.internal.SourceDebugExtension;
    xi = 48
 )
 @SourceDebugExtension({"SMAP\nComparisons.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Comparisons.kt\nkotlin/comparisons/ComparisonsKt__ComparisonsKt$compareBy$2\n+ 2 SellHistoryMenu.kt\ncom/zuq3r/core/economy/ui/sell/SellHistoryMenu\n*L\n1#1,328:1\n41#2:329\n*E\n"})
-public final class SellHistoryMenu$getAllPagesButtons$$inlined$sortedBy$1<T> implements Comparator {
+public final class SellHistoryMenu$getAllPagesButtons$$inlined$sortedBy$1<T> implements Comparator<T> {
    public final int compare(T a, T b) {
       Map.Entry it = (Map.Entry)a;
       int var4 = 0;

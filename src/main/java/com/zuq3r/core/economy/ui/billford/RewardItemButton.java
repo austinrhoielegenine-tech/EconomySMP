@@ -50,7 +50,7 @@ public final class RewardItemButton extends Button {
       Intrinsics.checkNotNullExpressionValue(var23, "toLowerCase(...)");
       CharSequence var24 = (CharSequence)var23;
       String[] var7 = new String[]{" "};
-      String materialName = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var24, var7, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)(x -> RewardItemButton.getButtonItem$lambda$0(x)), 30, (Object)null);
+      String materialName = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var24, var7, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)(RewardItemButton::getButtonItem$lambda$0), 30, (Object)null);
       ItemBuilder var25 = (new ItemBuilder(this.material)).amount(this.quantity);
       String var10001 = displayName;
       if (displayName == null) {

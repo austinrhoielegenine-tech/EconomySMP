@@ -57,18 +57,18 @@ public final class TeamMenu extends PaginatedMenu {
       List var10000;
       switch (TeamMenu.WhenMappings.$EnumSwitchMapping$0[currentSortType.ordinal()]) {
          case 1:
-            var10000 = this.team.getMembers();
+            var10000 = this.team.getMemberPlayers();
             break;
          case 2:
-            var10000 = this.team.getMembers();
+            var10000 = this.team.getMemberPlayers();
             break;
          case 3:
-            Iterable $this$sortedBy$iv = (Iterable)this.team.getMembers();
+            Iterable $this$sortedBy$iv = (Iterable)this.team.getMemberPlayers();
             int $i$f$sortedBy = 0;
             var10000 = CollectionsKt.sortedWith($this$sortedBy$iv, new TeamMenu$getAllPagesButtons$$inlined$sortedBy$1());
             break;
          case 4:
-            Iterable $this$sortedByDescending$iv = (Iterable)this.team.getMembers();
+            Iterable $this$sortedByDescending$iv = (Iterable)this.team.getMemberPlayers();
             int $i$f$sortedByDescending = 0;
             var10000 = CollectionsKt.sortedWith($this$sortedByDescending$iv, new TeamMenu$getAllPagesButtons$$inlined$sortedByDescending$1());
             break;

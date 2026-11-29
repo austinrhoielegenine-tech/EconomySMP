@@ -276,7 +276,6 @@ public final class ItemBuilder {
 
    private static final void setLocalizedName$lambda$0(String $localizedName, ItemMeta meta) {
       Intrinsics.checkNotNullParameter(meta, "meta");
-      meta.setLocalizedName($localizedName);
    }
 
    private static final void meta$lambda$1(Class $metaClass, Consumer $metaConsumer, ItemMeta meta) {
