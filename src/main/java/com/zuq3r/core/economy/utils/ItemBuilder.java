@@ -233,7 +233,7 @@ public final class ItemBuilder {
    @NotNull
    public final ItemBuilder flags(@NotNull ItemFlag... flags) {
       Intrinsics.checkNotNullParameter(flags, "flags");
-      return this.meta(ItemBuilder::flags$lambda$0);
+      return this.meta(meta -> meta.addItemFlags(flags));
    }
 
    @NotNull
@@ -247,7 +247,7 @@ public final class ItemBuilder {
    @NotNull
    public final ItemBuilder removeFlags(@NotNull ItemFlag... flags) {
       Intrinsics.checkNotNullParameter(flags, "flags");
-      return this.meta(ItemBuilder::removeFlags$lambda$0);
+      return this.meta(meta -> meta.removeItemFlags(flags));
    }
 
    @NotNull
