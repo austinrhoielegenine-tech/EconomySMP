@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.databases;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 import java.lang.reflect.Type;
@@ -162,7 +164,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Profile>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Profile>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -220,14 +222,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Profile> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -345,7 +339,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Profile>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Profile>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -419,14 +413,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Profile> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -544,7 +530,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super UUID>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<UUID>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -589,14 +575,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super UUID> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(username);
@@ -713,7 +691,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var27 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Unit>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -839,14 +817,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
                   }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-                  }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(profile);
                $continuation.L$1 = $this$withLock_u24default$iv;
@@ -962,7 +932,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -1021,14 +991,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -1149,7 +1111,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var28 = 0;
                CoroutineContext var30 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var32 = new Function2<CoroutineScope, Continuation<? super List<LeaderboardEntry>>, Object>((Continuation)null) {
+               Function2 var32 = new SuspendFn2<List<LeaderboardEntry>>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -1214,14 +1176,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super List<LeaderboardEntry>> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(field);
@@ -1344,7 +1298,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var28 = 0;
                CoroutineContext var30 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var32 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var32 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -1415,14 +1369,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -1686,7 +1632,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -1843,14 +1789,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
                   }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-                  }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(team);
                $continuation.L$1 = $this$withLock_u24default$iv;
@@ -1966,7 +1904,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -2010,14 +1948,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(id);
@@ -2215,7 +2145,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -2262,14 +2192,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(warp);
@@ -2386,7 +2308,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -2430,14 +2352,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(name);
@@ -2644,7 +2558,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -2692,14 +2606,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(bounty);
@@ -2816,7 +2722,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -2860,14 +2766,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(id);
@@ -3067,7 +2965,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -3115,14 +3013,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(cuboid);
@@ -3239,7 +3129,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -3283,14 +3173,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(name);
@@ -3490,7 +3372,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -3539,14 +3421,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(booster);
@@ -3708,7 +3582,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -3752,14 +3626,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -3961,7 +3827,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -4010,14 +3876,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(portal);
@@ -4134,7 +3992,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var30 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -4178,14 +4036,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(name);
@@ -4333,7 +4183,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var23 = 0;
                CoroutineContext var26 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var28 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var28 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -4389,14 +4239,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = $this$withLock_u24default$iv;
@@ -4508,7 +4350,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var23 = 0;
                CoroutineContext var26 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var28 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var28 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -4550,14 +4392,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = $this$withLock_u24default$iv;
@@ -4669,7 +4503,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var23 = 0;
                CoroutineContext var26 = (CoroutineContext)Dispatchers.getIO();
-               Function2 var28 = new Function2<CoroutineScope, Continuation<? super Integer>, Object>((Continuation)null) {
+               Function2 var28 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -4711,14 +4545,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Integer> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                   }
                };
                $continuation.L$0 = $this$withLock_u24default$iv;

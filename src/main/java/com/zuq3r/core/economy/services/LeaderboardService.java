@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.services;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.cjcrafter.foliascheduler.TaskImplementation;
 import kotlin.Metadata;
 import kotlin.ResultKt;
@@ -42,7 +44,7 @@ public final class LeaderboardService {
 
    private final void update() {
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -66,19 +68,11 @@ public final class LeaderboardService {
 
                return Unit.INSTANCE;
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          }, 3, (Object)null);
       }
    }
 
-   private static final void init$lambda$0(LeaderboardService this$0, TaskImplementation <unused var>) {
+   private static final void init$lambda$0(LeaderboardService this$0, TaskImplementation unusedVar) {
       this$0.update();
    }
 }

@@ -156,11 +156,11 @@ public final class SetupListener implements Listener {
       }
    }
 
-   private static final void onSpawnVoid$lambda$0$0(Player $player, Location $location, TaskImplementation <unused var>) {
+   private static final void onSpawnVoid$lambda$0$0(Player $player, Location $location, TaskImplementation unusedVar) {
       $player.teleportAsync($location);
    }
 
-   private static final void onPlayerPortal$lambda$0$0(Player $player, Location $location, TaskImplementation <unused var>) {
+   private static final void onPlayerPortal$lambda$0$0(Player $player, Location $location, TaskImplementation unusedVar) {
       $player.teleportAsync($location);
    }
 }

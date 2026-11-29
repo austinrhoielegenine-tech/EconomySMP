@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.commands.admin;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.Collection;
 import java.util.UUID;
 import kotlin.Lazy;
@@ -71,7 +73,7 @@ public final class MoneyManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(playerName, "playerName");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$0;
             int label;
 
@@ -127,14 +129,6 @@ public final class MoneyManagerCommand {
                sender.sendMessage(CC.INSTANCE.translate(success ? "&eYou added &a" + PlayerUtils.INSTANCE.getNicestInteger(amount) + " money &eto &a" + player.getName() : "&cFailed to add money to " + player.getName()));
                return Unit.INSTANCE;
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          }, 3, (Object)null);
       }
    }
@@ -143,7 +137,7 @@ public final class MoneyManagerCommand {
    public final void onGiveAll(@NotNull final CommandSender sender, final double amount) {
       Intrinsics.checkNotNullParameter(sender, "sender");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -181,14 +175,6 @@ public final class MoneyManagerCommand {
                      throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                }
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          }, 3, (Object)null);
       }
    }
@@ -198,7 +184,7 @@ public final class MoneyManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(playerName, "playerName");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$0;
             int label;
 
@@ -254,14 +240,6 @@ public final class MoneyManagerCommand {
                sender.sendMessage(CC.INSTANCE.translate(success ? "&eYou removed &a$" + PlayerUtils.INSTANCE.getNicestInteger(amount) + " money &efrom &a" + player.getName() : "&cFailed to remove money from " + player.getName() + " (insufficient funds?)"));
                return Unit.INSTANCE;
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          }, 3, (Object)null);
       }
    }
@@ -271,7 +249,7 @@ public final class MoneyManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(playerName, "playerName");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$0;
             int label;
 
@@ -327,20 +305,12 @@ public final class MoneyManagerCommand {
                sender.sendMessage(CC.INSTANCE.translate(success ? "&eYou set &a$" + PlayerUtils.INSTANCE.getNicestInteger(amount) + " money &efor &a" + player.getName() : "&cFailed to set money for " + player.getName()));
                return Unit.INSTANCE;
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          }, 3, (Object)null);
       }
    }
 
    private final Object getPlayerSafely(final CommandSender sender, final String playerName, Continuation<? super OfflinePlayer> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super OfflinePlayer>, Object>((Continuation)null) {
+      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<OfflinePlayer>((Continuation)null) {
          Object L$0;
          Object L$1;
          int label;
@@ -392,14 +362,6 @@ public final class MoneyManagerCommand {
                sender.sendMessage(CC.INSTANCE.translate("&cPlayer '" + playerName + "' not found."));
                return null;
             }
-         }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super OfflinePlayer> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
          }
       }, $completion);
    }

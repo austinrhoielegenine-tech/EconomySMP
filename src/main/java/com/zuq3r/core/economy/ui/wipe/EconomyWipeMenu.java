@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.ui.wipe;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import kotlin.Metadata;
@@ -65,7 +67,7 @@ public final class EconomyWipeMenu extends Menu {
    private static final Unit getButtons$lambda$0(final int $currentProfiles, final EconomyWipeMenu this$0, final Player $player) {
       if ($currentProfiles >= 1) {
          final long start = System.currentTimeMillis();
-         BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -92,14 +94,6 @@ public final class EconomyWipeMenu extends Menu {
                $player.sendMessage(CC.INSTANCE.translate("&eYou wiped &a" + var10002 + " &eprofiles. &7(Took " + (System.currentTimeMillis() - start) + "ms)"));
                return Unit.INSTANCE;
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          }, 3, (Object)null);
       }
 
@@ -109,7 +103,7 @@ public final class EconomyWipeMenu extends Menu {
    private static final Unit getButtons$lambda$1(final int $currentBounties, final EconomyWipeMenu this$0, final Player $player) {
       if ($currentBounties >= 1) {
          final long start = System.currentTimeMillis();
-         BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -136,14 +130,6 @@ public final class EconomyWipeMenu extends Menu {
                $player.sendMessage(CC.INSTANCE.translate("&eYou wiped &a" + var10002 + " &ebounties. &7(Took " + (System.currentTimeMillis() - start) + "ms)"));
                return Unit.INSTANCE;
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          }, 3, (Object)null);
       }
 
@@ -153,7 +139,7 @@ public final class EconomyWipeMenu extends Menu {
    private static final Unit getButtons$lambda$2(final int $currentTeams, final EconomyWipeMenu this$0, final Player $player) {
       if ($currentTeams >= 1) {
          final long start = System.currentTimeMillis();
-         BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -179,14 +165,6 @@ public final class EconomyWipeMenu extends Menu {
                int var10002 = $currentTeams;
                $player.sendMessage(CC.INSTANCE.translate("&eYou wiped &a" + var10002 + " &eteams. &7(Took " + (System.currentTimeMillis() - start) + "ms)"));
                return Unit.INSTANCE;
-            }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
             }
          }, 3, (Object)null);
       }

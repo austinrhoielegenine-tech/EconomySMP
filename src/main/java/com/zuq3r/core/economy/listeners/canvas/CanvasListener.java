@@ -95,7 +95,7 @@ public final class CanvasListener implements Listener {
       return EconomyPlugin.Companion.getINSTANCE();
    }
 
-   private static final void onCanvasRespawn$lambda$0(Player $player, TaskImplementation <unused var>) {
+   private static final void onCanvasRespawn$lambda$0(Player $player, TaskImplementation unusedVar) {
       $player.addPotionEffect(new PotionEffect(PotionEffectType.NIGHT_VISION, Integer.MAX_VALUE, 1, false, false));
    }
 }

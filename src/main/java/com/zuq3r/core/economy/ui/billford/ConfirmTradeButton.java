@@ -202,7 +202,7 @@ public final class ConfirmTradeButton extends Button {
       }
    }
 
-   private static final void clicked$lambda$1(String $formattedCommand, TaskImplementation <unused var>) {
+   private static final void clicked$lambda$1(String $formattedCommand, TaskImplementation unusedVar) {
       Bukkit.getServer().dispatchCommand((CommandSender)Bukkit.getConsoleSender(), $formattedCommand);
    }
 }

@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.utils;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.destroystokyo.paper.profile.PlayerProfile;
 import com.destroystokyo.paper.profile.ProfileProperty;
 import java.util.Collections;
@@ -103,7 +105,7 @@ public final class SkullUtils {
             } else {
                if (!fetchingNames.contains(cacheKey)) {
                   fetchingNames.add(cacheKey);
-                  BuildersKt.launch$default(scope, (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+                  BuildersKt.launch$default(scope, (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                      int label;
 
                      public final Object invokeSuspend(Object $result) {
@@ -137,14 +139,6 @@ public final class SkullUtils {
                            default:
                               throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                         }
-                     }
-
-                     public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                        return (Continuation)(new <anonymous constructor>($completion));
-                     }
-
-                     public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                        return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                      }
                   }, 3, (Object)null);
                }
@@ -180,7 +174,7 @@ public final class SkullUtils {
             } else {
                if (!fetchingUuids.contains(uuid)) {
                   fetchingUuids.add(uuid);
-                  BuildersKt.launch$default(scope, (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+                  BuildersKt.launch$default(scope, (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                      int label;
 
                      public final Object invokeSuspend(Object $result) {
@@ -221,14 +215,6 @@ public final class SkullUtils {
                            default:
                               throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                         }
-                     }
-
-                     public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                        return (Continuation)(new <anonymous constructor>($completion));
-                     }
-
-                     public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                        return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                      }
                   }, 3, (Object)null);
                }

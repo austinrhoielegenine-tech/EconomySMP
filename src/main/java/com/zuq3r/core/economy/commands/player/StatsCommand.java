@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.commands.player;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.cjcrafter.foliascheduler.TaskImplementation;
 import java.util.UUID;
 import kotlin.Lazy;
@@ -72,7 +74,7 @@ public final class StatsCommand {
                }
 
             } else {
-               BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+               BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                   Object L$0;
                   int label;
 
@@ -158,7 +160,7 @@ public final class StatsCommand {
                            }
 
                            Profile statsProfile = var16;
-                           StatsCommand.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(<undefinedtype>::invokeSuspend$lambda$0);
+                           StatsCommand.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> invokeSuspend$lambda$0(statsProfile, player, it));
                            return Unit.INSTANCE;
                         } catch (Exception var5) {
                            var10000 = var5;
@@ -171,15 +173,7 @@ public final class StatsCommand {
                      return Unit.INSTANCE;
                   }
 
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-                  }
-
-                  private static final void invokeSuspend$lambda$0(Profile $statsProfile, Player $player, TaskImplementation <unused var>) {
+                  private static final void invokeSuspend$lambda$0(Profile $statsProfile, Player $player, TaskImplementation unusedVar) {
                      (new ProfileStatsMenu($statsProfile)).openMenu($player);
                   }
                }, 3, (Object)null);

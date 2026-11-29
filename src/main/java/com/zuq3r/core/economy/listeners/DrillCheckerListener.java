@@ -97,11 +97,11 @@ public final class DrillCheckerListener implements Listener {
       return EconomyPlugin.Companion.getINSTANCE();
    }
 
-   private static final void onPlayerJoin$lambda$0(Player $player, TaskImplementation <unused var>) {
+   private static final void onPlayerJoin$lambda$0(Player $player, TaskImplementation unusedVar) {
       DrillUtils.INSTANCE.checkPlayerInventory($player);
    }
 
-   private static final void onItemHeld$lambda$0(Player $player, ItemStack $item, PlayerItemHeldEvent $event, TaskImplementation <unused var>) {
+   private static final void onItemHeld$lambda$0(Player $player, ItemStack $item, PlayerItemHeldEvent $event, TaskImplementation unusedVar) {
       DrillUtils.INSTANCE.checkAndUpdateItem($player, $item, $event.getNewSlot());
    }
 }

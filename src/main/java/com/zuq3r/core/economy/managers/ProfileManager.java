@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.managers;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.Map;
@@ -72,7 +74,7 @@ public final class ProfileManager {
          DebugUtils var10000 = DebugUtils.INSTANCE;
          String var7 = player.getName();
          var10000.logDebug("PROFILE", "Creating new profile object for " + var7 + " (" + player.getUniqueId() + ")");
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -96,14 +98,6 @@ public final class ProfileManager {
                }
 
                return Unit.INSTANCE;
-            }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
             }
          }, 3, (Object)null);
       }
@@ -130,7 +124,7 @@ public final class ProfileManager {
    public final void removeProfile(@NotNull final Profile profile) {
       Intrinsics.checkNotNullParameter(profile, "profile");
       DebugUtils.INSTANCE.logDebug("PROFILE", "Initiating removal/save for " + profile.getUuid() + ".");
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -164,20 +158,12 @@ public final class ProfileManager {
 
             return Unit.INSTANCE;
          }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
       }, 3, (Object)null);
    }
 
    public final void deleteProfile(@NotNull final UUID uuid) {
       Intrinsics.checkNotNullParameter(uuid, "uuid");
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -186,7 +172,7 @@ public final class ProfileManager {
                case 0:
                   ResultKt.throwOnFailure($result);
                   CoroutineContext var10000 = (CoroutineContext)Dispatchers.getIO();
-                  Function2 var10001 = new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+                  Function2 var10001 = new SuspendFn2<Unit>((Continuation)null) {
                      int label;
 
                      public final Object invokeSuspend(Object $result) {
@@ -211,14 +197,6 @@ public final class ProfileManager {
 
                         return Unit.INSTANCE;
                      }
-
-                     public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                        return (Continuation)(new <anonymous constructor>($completion));
-                     }
-
-                     public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                        return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-                     }
                   };
                   Continuation var10002 = (Continuation)this;
                   this.label = 1;
@@ -235,14 +213,6 @@ public final class ProfileManager {
 
             ProfileManager.this.profiles.remove(uuid);
             return Unit.INSTANCE;
-         }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
          }
       }, 3, (Object)null);
    }
@@ -322,7 +292,7 @@ public final class ProfileManager {
    }
 
    public final void saveAllProfiles() {
-      BuildersKt.runBlocking$default((CoroutineContext)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+      BuildersKt.runBlocking$default((CoroutineContext)null, new SuspendFn2<Unit>((Continuation)null) {
          Object L$0;
          Object L$1;
          Object L$2;
@@ -379,14 +349,6 @@ public final class ProfileManager {
 
             return Unit.INSTANCE;
          }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
       }, 1, (Object)null);
    }
 
@@ -397,7 +359,7 @@ public final class ProfileManager {
    @Nullable
    public final Object loadOfflineProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
       Profile cached = (Profile)this.profiles.get(uuid);
-      return cached != null ? cached : BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super Profile>, Object>((Continuation)null) {
+      return cached != null ? cached : BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -430,20 +392,12 @@ public final class ProfileManager {
 
             return profile;
          }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Profile> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
       }, $completion);
    }
 
    @Nullable
    public final Object loadStatsOnly(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super Profile>, Object>((Continuation)null) {
+      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -471,20 +425,12 @@ public final class ProfileManager {
 
             return var10000;
          }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Profile> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
       }, $completion);
    }
 
    @Nullable
    public final Object playerExistsInDatabase(@NotNull final String username, @NotNull Continuation<? super UUID> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super UUID>, Object>((Continuation)null) {
+      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UUID>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -511,14 +457,6 @@ public final class ProfileManager {
             }
 
             return var10000;
-         }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super UUID> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
          }
       }, $completion);
    }
@@ -558,7 +496,7 @@ public final class ProfileManager {
 
                try {
                   CoroutineContext var10 = (CoroutineContext)Dispatchers.getIO();
-                  Function2 var13 = new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+                  Function2 var13 = new SuspendFn2<Unit>((Continuation)null) {
                      int label;
                      // $FF: synthetic field
                      private Object L$0;
@@ -624,13 +562,8 @@ public final class ProfileManager {
                      }
 
                      public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                        Function2 var3 = new <anonymous constructor>($completion);
-                        var3.L$0 = value;
-                        return (Continuation)var3;
-                     }
-
-                     public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                        return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
+                        this.L$0 = value;
+                  return (Continuation)this.copy($completion);
                      }
                   };
                   $continuation.L$0 = profile;
@@ -774,7 +707,7 @@ public final class ProfileManager {
          ((Map)$this$save_u24lambda_u240).put("settings", $this$save_u24lambda_u241);
          ((Map)$this$save_u24lambda_u240).put("sellHistory", $this$save_u24lambda_u242);
          ((Map)$this$save_u24lambda_u240).put("progress", $this$save_u24lambda_u243);
-         Object var37 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         Object var37 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -798,14 +731,6 @@ public final class ProfileManager {
                }
 
                return Unit.INSTANCE;
-            }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
             }
          }, $completion);
          return var37 == IntrinsicsKt.getCOROUTINE_SUSPENDED() ? var37 : Unit.INSTANCE;

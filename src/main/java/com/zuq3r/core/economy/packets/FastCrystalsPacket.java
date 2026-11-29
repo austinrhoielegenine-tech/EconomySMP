@@ -118,7 +118,7 @@ public final class FastCrystalsPacket extends PacketListenerAbstract {
       return var0;
    }
 
-   private static final void onPacketReceive$lambda$0(Player $player, Location $eyeLoc, Vector $direction, EntityType $crystalType, FastCrystalsPacket this$0, TaskImplementation <unused var>) {
+   private static final void onPacketReceive$lambda$0(Player $player, Location $eyeLoc, Vector $direction, EntityType $crystalType, FastCrystalsPacket this$0, TaskImplementation unusedVar) {
       Location var10000 = $player.getEyeLocation();
       Intrinsics.checkNotNullExpressionValue(var10000, "getEyeLocation(...)");
       Location newEyeLoc = var10000;

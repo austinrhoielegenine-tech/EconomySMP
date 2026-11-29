@@ -179,7 +179,7 @@ public final class ChatListener implements Listener {
       return (CharSequence)processedLine;
    }
 
-   private static final void onPlayerChat$lambda$3(TextComponent $finalComponent, TaskImplementation <unused var>) {
+   private static final void onPlayerChat$lambda$3(TextComponent $finalComponent, TaskImplementation unusedVar) {
       Collection var10000 = Bukkit.getOnlinePlayers();
       Intrinsics.checkNotNullExpressionValue(var10000, "getOnlinePlayers(...)");
       Iterable $this$forEach$iv = (Iterable)var10000;

@@ -778,19 +778,19 @@ public final class ProfileListener implements Listener {
       return this$0.getPlugin().getManagerHandler().getCombatManager();
    }
 
-   private static final void onProfileJoin$lambda$1(Player $player, Location $location, TaskImplementation <unused var>) {
+   private static final void onProfileJoin$lambda$1(Player $player, Location $location, TaskImplementation unusedVar) {
       $player.teleportAsync($location);
    }
 
-   private static final void onProfileRespawn$lambda$0(Player $player, TaskImplementation <unused var>) {
+   private static final void onProfileRespawn$lambda$0(Player $player, TaskImplementation unusedVar) {
       $player.addPotionEffect(new PotionEffect(PotionEffectType.NIGHT_VISION, Integer.MAX_VALUE, 1, false, false));
    }
 
-   private static final void onProfileResurrect$lambda$0(Player $player, TaskImplementation <unused var>) {
+   private static final void onProfileResurrect$lambda$0(Player $player, TaskImplementation unusedVar) {
       $player.addPotionEffect(new PotionEffect(PotionEffectType.NIGHT_VISION, Integer.MAX_VALUE, 1, false, false));
    }
 
-   private static final void onProfileFoliaRespawn$lambda$0(Player $player, Location $spawnLoc, TaskImplementation <unused var>) {
+   private static final void onProfileFoliaRespawn$lambda$0(Player $player, Location $spawnLoc, TaskImplementation unusedVar) {
       $player.teleportAsync($spawnLoc);
    }
 

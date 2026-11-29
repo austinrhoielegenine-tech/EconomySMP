@@ -30,8 +30,8 @@ public final class ProfileStatsSuggestions {
       return provider;
    }
 
-   private static final Collection provider$lambda$0(ExecutionContext <unused var>) {
-      Intrinsics.checkNotNullParameter(<unused var>, "<unused var>");
+   private static final Collection provider$lambda$0(ExecutionContext unusedVar) {
+      Intrinsics.checkNotNullParameter(unusedVar, "unusedVar");
       String[] var1 = new String[]{"money", "shards", "kills", "deaths", "killstreak", "highestkillstreak", "blocksplaced", "blocksbroken", "mobskilled", "moneyspent", "moneymade", "playtime"};
       return (Collection)CollectionsKt.listOf(var1);
    }

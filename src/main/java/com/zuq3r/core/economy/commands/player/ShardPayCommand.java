@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.commands.player;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.TimeUnit;
@@ -116,7 +118,7 @@ public final class ShardPayCommand {
       Intrinsics.checkNotNullParameter(targetName, "targetName");
       Intrinsics.checkNotNullParameter(amount, "amount");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$1;
             Object L$2;
             Object L$3;
@@ -302,13 +304,8 @@ public final class ShardPayCommand {
             }
 
             public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               Function2 var3 = new <anonymous constructor>($completion);
-               var3.L$0 = value;
-               return (Continuation)var3;
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
+               this.L$0 = value;
+                  return (Continuation)this.copy($completion);
             }
          }, 3, (Object)null);
       }

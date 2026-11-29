@@ -197,7 +197,7 @@ public final class SpawnListener implements Listener {
       return EconomyPlugin.Companion.getINSTANCE();
    }
 
-   private static final void onPlayerPortal$lambda$0$0(Player $player, Location $loc, TaskImplementation <unused var>) {
+   private static final void onPlayerPortal$lambda$0$0(Player $player, Location $loc, TaskImplementation unusedVar) {
       $player.teleportAsync($loc);
    }
 }

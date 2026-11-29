@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.commands.admin;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.cjcrafter.foliascheduler.TaskImplementation;
 import java.util.Locale;
 import java.util.UUID;
@@ -579,7 +581,7 @@ public final class ProfileManagerCommand {
          targetProfile.getStats().clear();
          targetProfile.getStats().putAll(sourceProfile.getStats());
          CoroutineContext var37 = (CoroutineContext)Dispatchers.getIO();
-         Function2 var10001 = new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         Function2 var10001 = new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -604,14 +606,6 @@ public final class ProfileManagerCommand {
 
                return Unit.INSTANCE;
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          };
          $continuation.L$0 = sender;
          $continuation.L$1 = sourceName;
@@ -631,7 +625,7 @@ public final class ProfileManagerCommand {
    }
 
    private final Object handleOfflineProfile(final UUID uuid, Continuation<? super Profile> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super Profile>, Object>((Continuation)null) {
+      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -658,14 +652,6 @@ public final class ProfileManagerCommand {
             }
 
             return var10000;
-         }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Profile> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
          }
       }, $completion);
    }
@@ -1030,7 +1016,7 @@ public final class ProfileManagerCommand {
          }
 
          CoroutineContext var32 = (CoroutineContext)Dispatchers.getIO();
-         Function2 var34 = new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         Function2 var34 = new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -1054,14 +1040,6 @@ public final class ProfileManagerCommand {
                }
 
                return Unit.INSTANCE;
-            }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
             }
          };
          $continuation.L$0 = sender;
@@ -1131,11 +1109,11 @@ public final class ProfileManagerCommand {
       return EconomyPlugin.Companion.getINSTANCE();
    }
 
-   private static final void onView$lambda$1$0(Profile $it, Player $sender, TaskImplementation <unused var>) {
+   private static final void onView$lambda$1$0(Profile $it, Player $sender, TaskImplementation unusedVar) {
       (new ProfileViewMenu($it)).openMenu($sender);
    }
 
-   private static final void onSellHistory$lambda$1$0(Profile $it, Player $sender, TaskImplementation <unused var>) {
+   private static final void onSellHistory$lambda$1$0(Profile $it, Player $sender, TaskImplementation unusedVar) {
       (new SellHistoryMenu($it)).openMenu($sender);
    }
 

@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.listeners.custom;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.cjcrafter.foliascheduler.AsyncSchedulerImplementation;
 import com.cjcrafter.foliascheduler.TaskImplementation;
 import java.util.Collection;
@@ -244,7 +246,7 @@ public final class SellAxeListener implements Listener {
                try {
                   SellResult sellResult = this.serviceManager.getSellProcessingService().processInventoryContents(inventory, $this$all$iv);
                   this.serviceManager.getProgressUpdateService().updatePlayerStats($this$all$iv, sellResult.getStatCategoryEarnings());
-                  BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+                  BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                      int label;
 
                      public final Object invokeSuspend(Object $result) {
@@ -268,14 +270,6 @@ public final class SellAxeListener implements Listener {
                         }
 
                         return Unit.INSTANCE;
-                     }
-
-                     public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                        return (Continuation)(new <anonymous constructor>($completion));
-                     }
-
-                     public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                        return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                      }
                   }, 3, (Object)null);
                   double finalTotalWorth = sellResult.getTotalWorth();
@@ -377,7 +371,7 @@ public final class SellAxeListener implements Listener {
       try {
          if ($finalTotalWorth > (double)0.0F) {
             final String formattedWorth = PlayerUtils.INSTANCE.getNicestInteger($finalTotalWorth);
-            BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+            BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -392,7 +386,7 @@ public final class SellAxeListener implements Listener {
                               var10000.depositPlayer((OfflinePlayer)$player, $finalTotalWorth);
                            }
 
-                           this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run(<undefinedtype>::invokeSuspend$lambda$0);
+                           this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run(it -> invokeSuspend$lambda$0(this$0, formattedWorth, $player, $profile, $finalTotalWorth, it));
                         } catch (Exception e) {
                            e.printStackTrace();
                         }
@@ -401,14 +395,6 @@ public final class SellAxeListener implements Listener {
                      default:
                         throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                   }
-               }
-
-               public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                  return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                }
 
                private static final void invokeSuspend$lambda$0(SellAxeListener this$0x, String $formattedWorth, Player $playerx, Profile $profilex, double $finalTotalWorthx, TaskImplementation it) {

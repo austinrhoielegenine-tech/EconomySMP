@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.managers;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.Map;
@@ -78,7 +80,7 @@ public final class BountyManager {
       final Bounty existingBounty = (Bounty)var10000;
       if (existingBounty != null) {
          existingBounty.setPrice(existingBounty.getPrice() + price);
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -103,14 +105,6 @@ public final class BountyManager {
 
                return Unit.INSTANCE;
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          }, 3, (Object)null);
       } else {
          String var14 = UUID.randomUUID().toString();
@@ -123,7 +117,7 @@ public final class BountyManager {
          $this$addBounty_u24lambda_u241.setUuid(uuid);
          $this$addBounty_u24lambda_u241.setPrice(price);
          this.bounties.put(id, $this$addBounty_u24lambda_u241);
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -147,14 +141,6 @@ public final class BountyManager {
                }
 
                return Unit.INSTANCE;
-            }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
             }
          }, 3, (Object)null);
       }
@@ -193,7 +179,7 @@ public final class BountyManager {
       Bounty var10000 = (Bounty)this.bounties.get(id);
       if (var10000 != null) {
          final Bounty bounty = var10000;
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -218,14 +204,6 @@ public final class BountyManager {
 
                BountyManager.this.bounties.remove(id);
                return Unit.INSTANCE;
-            }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
             }
          }, 3, (Object)null);
       }
@@ -258,7 +236,7 @@ public final class BountyManager {
       $this$save_u24lambda_u240.append("id", bounty.getId());
       $this$save_u24lambda_u240.append("uuid", bounty.getUuid());
       $this$save_u24lambda_u240.append("price", Boxing.boxDouble(bounty.getPrice()));
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -282,14 +260,6 @@ public final class BountyManager {
             }
 
             return Unit.INSTANCE;
-         }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
          }
       }, $completion);
       return var10000 == IntrinsicsKt.getCOROUTINE_SUSPENDED() ? var10000 : Unit.INSTANCE;

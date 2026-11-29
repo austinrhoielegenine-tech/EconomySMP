@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.listeners;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.Iterator;
 import java.util.List;
 import kotlin.Lazy;
@@ -70,7 +72,7 @@ public final class BountyListener implements Listener {
                Intrinsics.checkNotNullExpressionValue(var7, "getName(...)");
                String currentWorld = var7;
                if (!excludedWorlds.contains(currentWorld)) {
-                  BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+                  BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                      Object L$0;
                      int label;
 
@@ -186,14 +188,6 @@ public final class BountyListener implements Listener {
                         BountyListener.this.getPlugin().getCUY().getLogger().severe("Error processing bounty payment: " + e.getMessage());
                         e.printStackTrace();
                         return Unit.INSTANCE;
-                     }
-
-                     public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                        return (Continuation)(new <anonymous constructor>($completion));
-                     }
-
-                     public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                        return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                      }
                   }, 3, (Object)null);
                }

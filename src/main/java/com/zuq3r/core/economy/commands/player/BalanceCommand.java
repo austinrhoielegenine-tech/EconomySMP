@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.commands.player;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.cjcrafter.foliascheduler.TaskImplementation;
 import java.util.UUID;
 import java.util.concurrent.TimeUnit;
@@ -105,7 +107,7 @@ public final class BalanceCommand {
       Intrinsics.checkNotNullParameter(player, "player");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
          if (target == null) {
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -131,17 +133,9 @@ public final class BalanceCommand {
                         throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                   }
                }
-
-               public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                  return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-               }
             }, 3, (Object)null);
          } else {
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -167,14 +161,6 @@ public final class BalanceCommand {
                         throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                   }
                }
-
-               public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                  return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-               }
             }, 3, (Object)null);
          }
       }
@@ -190,7 +176,7 @@ public final class BalanceCommand {
       Intrinsics.checkNotNullParameter(targetName, "targetName");
       Intrinsics.checkNotNullParameter(amount, "amount");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$1;
             Object L$2;
             Object L$3;
@@ -308,7 +294,7 @@ public final class BalanceCommand {
 
                   targetPlayer = Bukkit.getPlayer(targetUuid);
                   if (profile.getSettings().getPayConfirmMenus()) {
-                     BalanceCommand.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(<undefinedtype>::invokeSuspend$lambda$1);
+                     BalanceCommand.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> invokeSuspend$lambda$1(targetName, targetUuid, amountFr, player, it));
                      return Unit.INSTANCE;
                   }
 
@@ -355,16 +341,11 @@ public final class BalanceCommand {
             }
 
             public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               Function2 var3 = new <anonymous constructor>($completion);
-               var3.L$0 = value;
-               return (Continuation)var3;
+               this.L$0 = value;
+                  return (Continuation)this.copy($completion);
             }
 
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
-
-            private static final void invokeSuspend$lambda$1(String $targetName, UUID $targetUuid, Double $amountFr, Player $player, TaskImplementation <unused var>) {
+            private static final void invokeSuspend$lambda$1(String $targetName, UUID $targetUuid, Double $amountFr, Player $player, TaskImplementation unusedVar) {
                (new PayConfirmMenu($targetName, $targetUuid, $amountFr)).openMenu($player);
             }
          }, 3, (Object)null);

@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.vault;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -112,7 +114,7 @@ public final class MoneyCurrency extends AbstractEconomy {
    }
 
    private final <T> T blockingFallback(final Function1<? super Continuation<? super T>, ? extends Object> block) {
-      return (T)BuildersKt.runBlocking((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super T>, Object>((Continuation)null) {
+      return (T)BuildersKt.runBlocking((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<T>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -138,14 +140,6 @@ public final class MoneyCurrency extends AbstractEconomy {
 
             return var10000;
          }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super T> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
       });
    }
 
@@ -160,7 +154,7 @@ public final class MoneyCurrency extends AbstractEconomy {
          int var3 = 0;
          return it.getMoney();
       } else {
-         return ((Number)this.blockingFallback(new Function1<Continuation<? super Double>, Object>((Continuation)null) {
+         return ((Number)this.blockingFallback(new SuspendFn1<Double>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -188,14 +182,6 @@ public final class MoneyCurrency extends AbstractEconomy {
                }
 
                return Boxing.boxDouble((Profile)var10000 != null ? ((Profile)var10000).getMoney() : (double)0.0F);
-            }
-
-            public final Continuation<Unit> create(Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(Continuation<? super Double> p1) {
-               return ((<undefinedtype>)this.create(p1)).invokeSuspend(Unit.INSTANCE);
             }
          })).doubleValue();
       }
@@ -228,7 +214,7 @@ public final class MoneyCurrency extends AbstractEconomy {
          int var6 = 0;
          return it.getMoney() >= amount;
       } else {
-         return (Boolean)this.blockingFallback(new Function1<Continuation<? super Boolean>, Object>((Continuation)null) {
+         return (Boolean)this.blockingFallback(new SuspendFn1<Boolean>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -268,14 +254,6 @@ public final class MoneyCurrency extends AbstractEconomy {
 
                return Boxing.boxBoolean(var12);
             }
-
-            public final Continuation<Unit> create(Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(Continuation<? super Boolean> p1) {
-               return ((<undefinedtype>)this.create(p1)).invokeSuspend(Unit.INSTANCE);
-            }
          });
       }
    }
@@ -302,7 +280,7 @@ public final class MoneyCurrency extends AbstractEconomy {
       ProfileManager var10000 = this.getProfileManager();
       UUID var10001 = player.getUniqueId();
       Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
-      return var10000.getProfile(var10001) != null ? true : (Boolean)this.blockingFallback(new Function1<Continuation<? super Boolean>, Object>((Continuation)null) {
+      return var10000.getProfile(var10001) != null ? true : (Boolean)this.blockingFallback(new SuspendFn1<Boolean>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -330,14 +308,6 @@ public final class MoneyCurrency extends AbstractEconomy {
             }
 
             return Boxing.boxBoolean(var10000 != null);
-         }
-
-         public final Continuation<Unit> create(Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(Continuation<? super Boolean> p1) {
-            return ((<undefinedtype>)this.create(p1)).invokeSuspend(Unit.INSTANCE);
          }
       });
    }
@@ -371,7 +341,7 @@ public final class MoneyCurrency extends AbstractEconomy {
          final Profile cached = var10000.getProfile(var10001);
          if (cached != null) {
             cached.setMoney(cached.getMoney() + amount);
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -396,18 +366,10 @@ public final class MoneyCurrency extends AbstractEconomy {
 
                   return Unit.INSTANCE;
                }
-
-               public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                  return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-               }
             }, 3, (Object)null);
             return new EconomyResponse(amount, cached.getMoney(), ResponseType.SUCCESS, (String)null);
          } else {
-            return (EconomyResponse)this.blockingFallback(new Function1<Continuation<? super EconomyResponse>, Object>((Continuation)null) {
+            return (EconomyResponse)this.blockingFallback(new SuspendFn1<EconomyResponse>((Continuation)null) {
                Object L$0;
                int label;
 
@@ -457,14 +419,6 @@ public final class MoneyCurrency extends AbstractEconomy {
                      }
                   }
                }
-
-               public final Continuation<Unit> create(Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(Continuation<? super EconomyResponse> p1) {
-                  return ((<undefinedtype>)this.create(p1)).invokeSuspend(Unit.INSTANCE);
-               }
             });
          }
       }
@@ -505,7 +459,7 @@ public final class MoneyCurrency extends AbstractEconomy {
                return new EconomyResponse(amount, cached.getMoney(), ResponseType.FAILURE, "Insufficient funds.");
             } else {
                cached.setMoney(cached.getMoney() - amount);
-               BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+               BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -530,19 +484,11 @@ public final class MoneyCurrency extends AbstractEconomy {
 
                      return Unit.INSTANCE;
                   }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-                  }
                }, 3, (Object)null);
                return new EconomyResponse(amount, cached.getMoney(), ResponseType.SUCCESS, (String)null);
             }
          } else {
-            return (EconomyResponse)this.blockingFallback(new Function1<Continuation<? super EconomyResponse>, Object>((Continuation)null) {
+            return (EconomyResponse)this.blockingFallback(new SuspendFn1<EconomyResponse>((Continuation)null) {
                Object L$0;
                int label;
 
@@ -595,14 +541,6 @@ public final class MoneyCurrency extends AbstractEconomy {
                         }
                      }
                   }
-               }
-
-               public final Continuation<Unit> create(Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(Continuation<? super EconomyResponse> p1) {
-                  return ((<undefinedtype>)this.create(p1)).invokeSuspend(Unit.INSTANCE);
                }
             });
          }

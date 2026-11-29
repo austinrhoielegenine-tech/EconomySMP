@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.managers;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.UUID;
 import kotlin.Lazy;
 import kotlin.LazyKt;
@@ -67,7 +69,7 @@ public final class EconomyManager {
 
    @Nullable
    public final Object getMoney(@NotNull final OfflinePlayer player, @NotNull Continuation<? super Double> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super Double>, Object>((Continuation)null) {
+      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Double>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -110,19 +112,11 @@ public final class EconomyManager {
             Profile profile = var5;
             return Boxing.boxDouble(profile != null ? profile.getMoney() : (double)0.0F);
          }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Double> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
       }, $completion);
    }
 
    private final Object modifyMoney(final OfflinePlayer player, final Function1<? super Double, Double> operation, Continuation<? super Boolean> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super Boolean>, Object>((Continuation)null) {
+      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Boolean>((Continuation)null) {
          Object L$0;
          double D$0;
          int label;
@@ -191,14 +185,6 @@ public final class EconomyManager {
                }
             }
          }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Boolean> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
       }, $completion);
    }
 
@@ -218,7 +204,7 @@ public final class EconomyManager {
       return current < $amount ? current : current - $amount;
    }
 
-   private static final double setMoney$lambda$0(double $amount, double <unused var>) {
+   private static final double setMoney$lambda$0(double $amount, double unusedVar) {
       return $amount;
    }
 

@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.commands;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.List;
 import java.util.Locale;
 import java.util.Set;
@@ -149,7 +151,7 @@ public final class EconomyCommand {
          for(Object element$iv : $this$forEach$iv) {
             final Profile profile = (Profile)element$iv;
             int var9 = 0;
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -174,14 +176,6 @@ public final class EconomyCommand {
 
                   return Unit.INSTANCE;
                }
-
-               public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                  return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-               }
             }, 3, (Object)null);
          }
 
@@ -200,7 +194,7 @@ public final class EconomyCommand {
          for(Object element$iv : $this$forEach$iv) {
             final Team team = (Team)element$iv;
             int var9 = 0;
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -224,14 +218,6 @@ public final class EconomyCommand {
                   }
 
                   return Unit.INSTANCE;
-               }
-
-               public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                  return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                }
             }, 3, (Object)null);
          }
@@ -346,7 +332,7 @@ public final class EconomyCommand {
             player.sendMessage(CC.INSTANCE.translate("&cUse &7mysql &cor &7sqlite"));
          } else {
             player.sendMessage(CC.INSTANCE.translate("&bStarting migration &7(MongoDB ➝ " + t + ")&b..."));
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                Object L$1;
                Object L$2;
                Object L$3;
@@ -372,13 +358,8 @@ public final class EconomyCommand {
                }
 
                public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                  Function2 var3 = new <anonymous constructor>($completion);
-                  var3.L$0 = value;
-                  return (Continuation)var3;
-               }
-
-               public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                  return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
+                  this.L$0 = value;
+                  return (Continuation)this.copy($completion);
                }
             }, 3, (Object)null);
          }

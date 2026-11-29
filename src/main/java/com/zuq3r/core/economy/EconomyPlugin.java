@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.cjcrafter.foliascheduler.FoliaCompatibility;
 import com.cjcrafter.foliascheduler.ServerImplementation;
 import com.github.retrooper.packetevents.PacketEvents;
@@ -600,7 +602,7 @@ public final class EconomyPlugin implements CuyLoader {
    public void onDisable() {
       if (initialized) {
          try {
-            BuildersKt.runBlocking$default((CoroutineContext)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+            BuildersKt.runBlocking$default((CoroutineContext)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -614,14 +616,6 @@ public final class EconomyPlugin implements CuyLoader {
                      default:
                         throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                   }
-               }
-
-               public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                  return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                }
             }, 1, (Object)null);
             if (this.scoreboardHandler != null) {

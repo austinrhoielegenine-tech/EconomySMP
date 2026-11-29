@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.commands.admin;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.Collection;
 import java.util.Locale;
 import java.util.UUID;
@@ -73,7 +75,7 @@ public final class ShardManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(username, "username");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -85,7 +87,7 @@ public final class ShardManagerCommand {
                      ShardManagerCommand var4 = ShardManagerCommand.this;
                      CommandSender var10001 = sender;
                      OfflinePlayer var10002 = username;
-                     Function1 var10003 = <undefinedtype>::invokeSuspend$lambda$0;
+                     Function1 var10003 = (Function1<Integer, Integer>)(c -> invokeSuspend$lambda$0(amount, c));
                      Continuation var10004 = (Continuation)this;
                      this.label = 1;
                      var10000 = var4.editShards(var10001, var10002, var10003, var10004);
@@ -110,14 +112,6 @@ public final class ShardManagerCommand {
                return Unit.INSTANCE;
             }
 
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
-
             private static final int invokeSuspend$lambda$0(int $amount, int current) {
                return current + $amount;
             }
@@ -129,7 +123,7 @@ public final class ShardManagerCommand {
    public final void onGiveAll(@NotNull final CommandSender sender, final int amount) {
       Intrinsics.checkNotNullParameter(sender, "sender");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -164,14 +158,6 @@ public final class ShardManagerCommand {
                      throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                }
             }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
          }, 3, (Object)null);
       }
    }
@@ -181,7 +167,7 @@ public final class ShardManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(username, "username");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -193,7 +179,7 @@ public final class ShardManagerCommand {
                      ShardManagerCommand var4 = ShardManagerCommand.this;
                      CommandSender var10001 = sender;
                      OfflinePlayer var10002 = username;
-                     Function1 var10003 = <undefinedtype>::invokeSuspend$lambda$0;
+                     Function1 var10003 = (Function1<Integer, Integer>)(c -> invokeSuspend$lambda$0(amount, c));
                      Continuation var10004 = (Continuation)this;
                      this.label = 1;
                      var10000 = var4.editShards(var10001, var10002, var10003, var10004);
@@ -218,15 +204,7 @@ public final class ShardManagerCommand {
                return Unit.INSTANCE;
             }
 
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-            }
-
-            private static final int invokeSuspend$lambda$0(int $amount, int <unused var>) {
+            private static final int invokeSuspend$lambda$0(int $amount, int unusedVar) {
                return $amount;
             }
          }, 3, (Object)null);
@@ -238,7 +216,7 @@ public final class ShardManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(username, "username");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -250,7 +228,7 @@ public final class ShardManagerCommand {
                      ShardManagerCommand var4 = ShardManagerCommand.this;
                      CommandSender var10001 = sender;
                      OfflinePlayer var10002 = username;
-                     Function1 var10003 = <undefinedtype>::invokeSuspend$lambda$0;
+                     Function1 var10003 = (Function1<Integer, Integer>)(c -> invokeSuspend$lambda$0(amount, c));
                      Continuation var10004 = (Continuation)this;
                      this.label = 1;
                      var10000 = var4.editShards(var10001, var10002, var10003, var10004);
@@ -273,14 +251,6 @@ public final class ShardManagerCommand {
                }
 
                return Unit.INSTANCE;
-            }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
             }
 
             private static final int invokeSuspend$lambda$0(int $amount, int current) {

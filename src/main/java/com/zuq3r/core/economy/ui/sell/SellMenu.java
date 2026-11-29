@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.ui.sell;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.cjcrafter.foliascheduler.AsyncSchedulerImplementation;
 import com.cjcrafter.foliascheduler.TaskImplementation;
 import java.util.ArrayList;
@@ -167,7 +169,7 @@ public final class SellMenu extends Menu {
 
    private final void processSellReward(final Player player, final double totalWorth) {
       final String formattedWorth = PlayerUtils.INSTANCE.getNicestInteger(totalWorth);
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -192,7 +194,7 @@ public final class SellMenu extends Menu {
                         var10.depositPlayer((OfflinePlayer)player, totalWorth);
                      }
 
-                     SellMenu.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(<undefinedtype>::invokeSuspend$lambda$1);
+                     SellMenu.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> invokeSuspend$lambda$1(SellMenu.this, formattedWorth, player, it));
                   } catch (Exception e) {
                      Logger var10000 = SellMenu.this.getPlugin().getCUY().getLogger();
                      String var10001 = player.getName();
@@ -204,14 +206,6 @@ public final class SellMenu extends Menu {
                default:
                   throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-         }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
          }
 
          private static final void invokeSuspend$lambda$1(SellMenu this$0, String $formattedWorth, Player $player, TaskImplementation it) {
@@ -264,7 +258,7 @@ public final class SellMenu extends Menu {
             DebugUtils var7 = DebugUtils.INSTANCE;
             String var8 = $player.getName();
             var7.logDebug("SELL", "Player " + var8 + " (" + $player.getUniqueId() + ") attempted to sell, but total worth was 0");
-            BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+            BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                Object L$0;
                Object L$1;
                int I$0;
@@ -303,14 +297,6 @@ public final class SellMenu extends Menu {
                   }
 
                   return Unit.INSTANCE;
-               }
-
-               public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                  return (Continuation)(new <anonymous constructor>($completion));
-               }
-
-               public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                  return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
                }
             }, 3, (Object)null);
          }

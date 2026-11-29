@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.managers;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
@@ -91,7 +93,7 @@ public final class LeaderboardManager {
 
    @Nullable
    public final Object updateAllLeaderboards(@NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
          Object L$0;
          Object L$1;
          Object L$2;
@@ -233,21 +235,13 @@ public final class LeaderboardManager {
                ranks.put(player.getUniqueId(), Boxing.boxInt(rank));
             }
          }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
       }, $completion);
       return var10000 == IntrinsicsKt.getCOROUTINE_SUSPENDED() ? var10000 : Unit.INSTANCE;
    }
 
    public final void updateRankForPlayer(@NotNull final Player player) {
       Intrinsics.checkNotNullParameter(player, "player");
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          Object L$0;
          Object L$1;
          Object L$2;
@@ -358,19 +352,11 @@ public final class LeaderboardManager {
 
             return Unit.INSTANCE;
          }
-
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
       }, 3, (Object)null);
    }
 
    private final List<LeaderboardEntry> fetchLeaderboardFromDatabase(final String field) {
-      List var10000 = this.runBlockingOrNull(new Function1<Continuation<? super List<? extends LeaderboardEntry>>, Object>((Continuation)null) {
+      List var10000 = this.runBlockingOrNull(new SuspendFn1<List<? extends LeaderboardEntry>>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -399,14 +385,6 @@ public final class LeaderboardManager {
 
             return var10000;
          }
-
-         public final Continuation<Unit> create(Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(Continuation<? super List<LeaderboardEntry>> p1) {
-            return ((<undefinedtype>)this.create(p1)).invokeSuspend(Unit.INSTANCE);
-         }
       });
       if (var10000 == null) {
          var10000 = CollectionsKt.emptyList();
@@ -431,7 +409,7 @@ public final class LeaderboardManager {
    private final List<LeaderboardEntry> runBlockingOrNull(final Function1<? super Continuation<? super List<LeaderboardEntry>>, ? extends Object> block) {
       List var2;
       try {
-         var2 = (List)BuildersKt.runBlocking$default((CoroutineContext)null, new Function2<CoroutineScope, Continuation<? super List<? extends LeaderboardEntry>>, Object>((Continuation)null) {
+         var2 = (List)BuildersKt.runBlocking$default((CoroutineContext)null, new SuspendFn2<List<? extends LeaderboardEntry>>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -456,14 +434,6 @@ public final class LeaderboardManager {
                }
 
                return var10000;
-            }
-
-            public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-               return (Continuation)(new <anonymous constructor>($completion));
-            }
-
-            public final Object invoke(CoroutineScope p1, Continuation<? super List<LeaderboardEntry>> p2) {
-               return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
             }
          }, 1, (Object)null);
       } catch (Exception var4) {

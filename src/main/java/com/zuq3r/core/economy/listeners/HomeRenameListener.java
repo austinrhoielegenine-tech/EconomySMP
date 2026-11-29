@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.listeners;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.cjcrafter.foliascheduler.TaskImplementation;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
@@ -88,7 +90,7 @@ public final class HomeRenameListener implements Listener {
             if (var11 != null) {
                final Profile profile = var11;
                profile.getHomes().setHomeName(homeId, newName);
-               BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+               BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -113,14 +115,6 @@ public final class HomeRenameListener implements Listener {
 
                      return Unit.INSTANCE;
                   }
-
-                  public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-                     return (Continuation)(new <anonymous constructor>($completion));
-                  }
-
-                  public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-                     return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-                  }
                }, 3, (Object)null);
                String var12 = this.getPlugin().getMessagesConfig().getConfig().getString("HOME.RENAME-SUCCESS");
                if (var12 == null) {
@@ -140,7 +134,7 @@ public final class HomeRenameListener implements Listener {
       return EconomyPlugin.Companion.getINSTANCE();
    }
 
-   private static final void onChat$lambda$0(Profile $profile, Player $player, TaskImplementation <unused var>) {
+   private static final void onChat$lambda$0(Profile $profile, Player $player, TaskImplementation unusedVar) {
       (new ProfileHomeMenu($profile)).openMenu($player);
    }
 

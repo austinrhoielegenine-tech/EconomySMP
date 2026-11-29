@@ -1,5 +1,7 @@
 package com.zuq3r.core.economy.utils.menu;
 
+import com.zuq3r.core.economy.utils.SuspendFn1;
+import com.zuq3r.core.economy.utils.SuspendFn2;
 import com.cjcrafter.foliascheduler.TaskImplementation;
 import kotlin.Metadata;
 import kotlin.ResultKt;
@@ -158,7 +160,7 @@ public final class ButtonListener implements Listener {
          }
       }
 
-      BuildersKt.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new Function2<CoroutineScope, Continuation<? super Unit>, Object>((Continuation)null) {
+      BuildersKt.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -179,19 +181,11 @@ public final class ButtonListener implements Listener {
                   throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
 
-            ButtonListener.this.plugin.getFoliaScheduler().entity((Entity)player).run(<undefinedtype>::invokeSuspend$lambda$0);
+            ButtonListener.this.plugin.getFoliaScheduler().entity((Entity)player).run(it -> invokeSuspend$lambda$0(player, it));
             return Unit.INSTANCE;
          }
 
-         public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
-            return (Continuation)(new <anonymous constructor>($completion));
-         }
-
-         public final Object invoke(CoroutineScope p1, Continuation<? super Unit> p2) {
-            return ((<undefinedtype>)this.create(p1, p2)).invokeSuspend(Unit.INSTANCE);
-         }
-
-         private static final void invokeSuspend$lambda$0(Player $player, TaskImplementation <unused var>) {
+         private static final void invokeSuspend$lambda$0(Player $player, TaskImplementation unusedVar) {
             if ($player.isOnline()) {
                ItemStack[] var10000 = $player.getInventory().getContents();
                Intrinsics.checkNotNullExpressionValue(var10000, "getContents(...)");
@@ -224,7 +218,7 @@ public final class ButtonListener implements Listener {
       }, 3, (Object)null);
    }
 
-   private static final void onButtonPress$lambda$0$1(Player $player, TaskImplementation <unused var>) {
+   private static final void onButtonPress$lambda$0$1(Player $player, TaskImplementation unusedVar) {
       $player.updateInventory();
    }
 }

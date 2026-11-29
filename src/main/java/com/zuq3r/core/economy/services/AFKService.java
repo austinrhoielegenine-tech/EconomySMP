@@ -139,7 +139,7 @@ public final class AFKService {
       this$0.checkPlayers();
    }
 
-   private static final void teleportToAFK$lambda$0(Player $player, Location $location, String $message, TaskImplementation <unused var>) {
+   private static final void teleportToAFK$lambda$0(Player $player, Location $location, String $message, TaskImplementation unusedVar) {
       $player.teleportAsync($location).thenAccept(AFKService::teleportToAFK$lambda$0$1);
    }
 

@@ -304,7 +304,7 @@ public final class ConfirmShopButton extends Button {
       return true;
    }
 
-   private static final void executeCommand$lambda$0(ConfirmShopButton this$0, Player $player, TaskImplementation <unused var>) {
+   private static final void executeCommand$lambda$0(ConfirmShopButton this$0, Player $player, TaskImplementation unusedVar) {
       Server var10000 = this$0.getPlugin().getCUY().getServer();
       CommandSender var10001 = (CommandSender)this$0.getPlugin().getCUY().getServer().getConsoleSender();
       String var10002 = this$0.command;
