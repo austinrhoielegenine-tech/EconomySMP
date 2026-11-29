@@ -27,7 +27,7 @@ public final class LocaleProvider {
          MethodHandle var6 = var0.findVirtual(Player.class, "locale", MethodType.methodType(Locale.class));
          return (var1x) -> {
             try {
-               return var6.invokeExact(var1x);
+               return (Locale)var6.invokeExact(var1x);
             } catch (Throwable var3) {
                throw new RuntimeException(var3);
             }
@@ -39,7 +39,7 @@ public final class LocaleProvider {
             MethodHandle var7 = var0.findVirtual(Player.Spigot.class, "getLocale", var1);
             return (var1x) -> {
                try {
-                  Locale var2 = Translator.parseLocale(var7.invokeExact(var1x.spigot()));
+                  Locale var2 = Translator.parseLocale((String)var7.invokeExact(var1x.spigot()));
                   return var2 == null ? DEFAULT_LOCALE : var2;
                } catch (Throwable var3) {
                   throw new RuntimeException(var3);
@@ -50,7 +50,7 @@ public final class LocaleProvider {
                MethodHandle var2 = var0.findVirtual(Player.class, "getLocale", var1);
                return (var1x) -> {
                   try {
-                     Locale var2x = Translator.parseLocale(var2.invokeExact(var1x));
+                     Locale var2x = Translator.parseLocale((String)var2.invokeExact(var1x));
                      return var2x == null ? DEFAULT_LOCALE : var2x;
                   } catch (Throwable var3) {
                      throw new RuntimeException(var3);
