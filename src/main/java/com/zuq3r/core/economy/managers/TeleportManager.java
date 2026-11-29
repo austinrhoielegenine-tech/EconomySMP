@@ -116,6 +116,7 @@ public final class TeleportManager {
                         case "HOME":
                         case "WARP":
                         case "SPAWN":
+                        break label104;
                      }
 
                      var25 = null;
@@ -185,6 +186,7 @@ public final class TeleportManager {
                            case "RTP":
                            case "TPA":
                            case "HOME":
+                              break label69;
                         }
 
                         var10001 = 0;
