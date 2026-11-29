@@ -96,14 +96,14 @@ public final class ExtraShopMenu extends Menu {
                   if (var38 != null) {
                      String materialName = var38;
 
-                     Material currency;
+                     Material currencyMat;
                      try {
-                        currency = Material.valueOf(materialName);
+                        currencyMat = Material.valueOf(materialName);
                      } catch (IllegalArgumentException var26) {
-                        currency = Material.BARRIER;
+                        currencyMat = Material.BARRIER;
                      }
 
-                     Material material = currency;
+                     Material material = currencyMat;
                      var38 = section.getString("CURRENCY");
                      if (var38 == null) {
                         var38 = "MONEY";

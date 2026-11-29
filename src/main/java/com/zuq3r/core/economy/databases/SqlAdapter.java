@@ -80,7 +80,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    private final String placeholders(int n) {
-      return com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)(new IntRange(1, n)), (CharSequence)",", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)(SqlAdapter::placeholders$lambda$0), 30, (Object)null);
+      return com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)(new IntRange(1, n)), (CharSequence)",", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)((Object __x) -> SqlAdapter.placeholders$lambda$0((Integer)__x)), 30, (Object)null);
    }
 
    @Nullable
@@ -213,7 +213,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  AutoCloseableKt.closeFinally(var8, var9);
                               }
 
-                              var26 = var27;
+                              var26 = (Profile)var27;
                            } catch (Throwable var24) {
                               var5 = var24;
                               throw var24;
@@ -4354,7 +4354,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeTeams(@NotNull Continuation<? super Unit> $completion) {
-      Map var25 = null;
+      Object var25 = null;
       class $Cont21_55168 extends ContinuationImpl {
          $Cont21_55168(Continuation<Object> c) {
             super(c);
@@ -4511,7 +4511,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeBounties(@NotNull Continuation<? super Unit> $completion) {
-      Map var25 = null;
+      Object var25 = null;
       class $Cont22_81419 extends ContinuationImpl {
          $Cont22_81419(Continuation<Object> c) {
             super(c);

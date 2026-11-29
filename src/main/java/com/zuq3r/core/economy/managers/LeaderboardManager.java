@@ -356,7 +356,7 @@ public final class LeaderboardManager {
    }
 
    private final List<LeaderboardEntry> fetchLeaderboardFromDatabase(final String field) {
-      List var10000 = this.runBlockingOrNull(new SuspendFn1<List<? extends LeaderboardEntry>>((Continuation)null) {
+      List var10000 = this.runBlockingOrNull(new SuspendFn1<List<LeaderboardEntry>>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {

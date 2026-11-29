@@ -238,7 +238,7 @@ public final class EnderChestSeeMenu extends Menu {
             CloseableKt.closeFinally(var27, var28);
          }
 
-         player.getPersistentDataContainer().set(this.extraKey, PersistentDataType.BYTE_ARRAY, var30);
+         player.getPersistentDataContainer().set(this.extraKey, PersistentDataType.BYTE_ARRAY, (byte[])var30);
       }
    }
 }

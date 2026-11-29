@@ -211,7 +211,7 @@ public final class RtpManager {
          Pair yRange = var17;
          int chunkX = x >> 4;
          int chunkZ = z >> 4;
-         world.getChunkAtAsync(chunkX, chunkZ, true).thenAccept((a0) -> RtpManager.attemptTeleport$lambda$1(a0));
+         world.getChunkAtAsync(chunkX, chunkZ, true).thenAccept((a0) -> RtpManager.attemptTeleport$lambda$1(yRange, world, x, z, this, player, attempt, a0));
       }
    }
 

@@ -38,8 +38,13 @@ public final class KtDefaults {
       return result instanceof kotlin.Result.Failure;
    }
 
-   public static Object withContext(CoroutineContext ctx, Function2 block, kotlin.coroutines.Continuation completion) {
-      return BuildersKt.withContext(ctx, block, completion);
+   @SuppressWarnings("unchecked")
+   public static <T> T withContext(CoroutineContext ctx, Function2 block, kotlin.coroutines.Continuation completion) {
+      return (T)BuildersKt.withContext(ctx, block, completion);
+   }
+
+   public static String replace$default(String s, String oldValue, Object newValue, boolean ignoreCase, int mask, Object marker) {
+      return replace$default(s, oldValue, String.valueOf(newValue), ignoreCase, mask, marker);
    }
 
    public static String replace$default(String s, String oldValue, String newValue, boolean ignoreCase, int mask, Object marker) {

@@ -28,7 +28,7 @@ public final class SellResult {
       Intrinsics.checkNotNullParameter(itemsToReturn, "itemsToReturn");
       this.totalWorth = totalWorth;
       this.statCategoryEarnings = statCategoryEarnings;
-      this.itemsToReturn = itemsToReturn;
+      this.itemsToReturn = (List<ItemStack>)(List)itemsToReturn;
    }
 
    public final double getTotalWorth() {

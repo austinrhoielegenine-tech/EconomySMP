@@ -216,7 +216,7 @@ public class TabLayout {
          this.deactivateSlots(var14);
          boolean var15 = this.isFirstJoin;
 
-         for(int var16 : (Iterable<int>)(Iterable)var4) {
+         for(int var16 : (Iterable<Integer>)(Iterable)var4) {
             this.ensureSlotActive(var16);
             TabEntry var18 = var3[var16];
 

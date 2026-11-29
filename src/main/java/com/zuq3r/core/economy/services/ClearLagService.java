@@ -188,10 +188,10 @@ public final class ClearLagService {
       }
 
       List entitiesToRemove = (List)destination$iv$iv;
-      $this$filter$iv = (Iterable)entitiesToRemove;
-      $i$f$filter = 0;
+      Iterable<?> filterIter2 = (Iterable)entitiesToRemove;
+      int $i$f$filter2 = 0;
 
-      for(Object element$iv : $this$filter$iv) {
+      for(Object element$iv : filterIter2) {
          Entity entity = (Entity)element$iv;
          var12 = 0;
          entity.remove();

@@ -608,7 +608,7 @@ public final class ProfileManagerCommand {
                      Profile var10001 = targetProfile;
                      Continuation var10002 = (Continuation)this;
                      this.label = 1;
-                     if (var10000.save(var10001, var10002) == var2) {
+                     if (((ProfileManager)var10000).save(var10001, var10002) == var2) {
                         return var2;
                      }
                      break;

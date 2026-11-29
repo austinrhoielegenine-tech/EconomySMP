@@ -257,7 +257,7 @@ public final class EnderChestListener implements Listener {
             CloseableKt.closeFinally(var27, var28);
          }
 
-         player.getPersistentDataContainer().set(this.getExtraKey(), PersistentDataType.BYTE_ARRAY, var30);
+         player.getPersistentDataContainer().set(this.getExtraKey(), PersistentDataType.BYTE_ARRAY, (byte[])var30);
       }
    }
 

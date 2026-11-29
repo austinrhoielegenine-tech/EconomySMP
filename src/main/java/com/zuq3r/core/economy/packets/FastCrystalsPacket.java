@@ -124,7 +124,7 @@ public final class FastCrystalsPacket extends PacketListenerAbstract {
       Location newEyeLoc = var10000;
       if (Intrinsics.areEqual($eyeLoc.getWorld(), newEyeLoc.getWorld()) && !(newEyeLoc.distanceSquared($eyeLoc) > (double)100.0F)) {
          double interactionRange = $player.getGameMode() == GameMode.CREATIVE ? (double)5.0F : (double)4.5F;
-         RayTraceResult result = $eyeLoc.getWorld().rayTraceEntities($eyeLoc, $direction, interactionRange, (double)0.0F, (a0) -> FastCrystalsPacket.onPacketReceive$lambda$0$1(tmp0, a0));
+         RayTraceResult result = $eyeLoc.getWorld().rayTraceEntities($eyeLoc, $direction, interactionRange, (double)0.0F, (a0) -> FastCrystalsPacket.onPacketReceive$lambda$0$0($crystalType, a0));
          if (result != null) {
             Entity var14 = result.getHitEntity();
             if (var14 != null) {

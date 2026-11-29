@@ -362,7 +362,7 @@ public final class DrillUtils {
 
    @Nullable
    public final ItemStack createAmethystItem(@NotNull String item, long expirationTime, @NotNull String timeString) {
-      Object var52 = null;
+      Material var52 = null;
       List var54 = null;
       Intrinsics.checkNotNullParameter(item, "item");
       Intrinsics.checkNotNullParameter(timeString, "timeString");
@@ -728,7 +728,7 @@ public final class DrillUtils {
    }
 
    public final long parseTimeToMillis(@NotNull String input) {
-      Object var11 = null;
+      long var11 = null;
       String var10 = null;
       Intrinsics.checkNotNullParameter(input, "input");
       Regex regex = new Regex("(\\d+)([smhd])");
@@ -740,7 +740,7 @@ public final class DrillUtils {
       } else {
          long totalMillis = 0L;
 
-         for(MatchResult match : matches) {
+         for(MatchResult match : (Iterable<MatchResult>)(() -> matches.iterator())) {
             label41: {
                long amount = Long.parseLong((String)match.getGroupValues().get(1));
                switch (var10) {

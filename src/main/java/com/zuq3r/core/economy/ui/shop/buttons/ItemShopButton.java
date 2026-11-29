@@ -161,10 +161,10 @@ public final class ItemShopButton extends Button {
                }
             }
 
-            Iterable $this$forEach$iv = (Iterable)this.potionEffects;
+            Iterable potionIter = (Iterable)this.potionEffects;
             int $i$f$forEach = 0;
 
-            for(Object element$iv : $this$forEach$iv) {
+            for(Object element$iv : potionIter) {
                String effectEntry = (String)element$iv;
                int var49 = 0;
                CharSequence var57 = (CharSequence)effectEntry;
