@@ -4,7 +4,7 @@ import kotlin.Metadata;
 import kotlin.jvm.internal.Intrinsics;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
-import revxrsal.commands.annotation.Command;
+import com.revxrsal.commands.annotation.Command;
 import com.zuq3r.core.economy.security.CuyRuntimeGuard;
 import com.zuq3r.core.economy.ui.billford.BillfordMenu;
 

@@ -24,15 +24,15 @@ import com.zuq3r.core.economy.managers.ProfileManager;
 import com.zuq3r.core.economy.managers.TeamManager;
 import com.zuq3r.core.economy.services.KeyAllService;
 import com.zuq3r.core.economy.utils.PlayerUtils;
-import xyz.refinedev.api.scoreboard.adapter.ScoreboardAdapter;
-import xyz.refinedev.api.scoreboard.component.TitleComponent;
+import com.xyz.refinedev.api.scoreboard.adapter.ScoreboardAdapter;
+import com.xyz.refinedev.api.scoreboard.component.TitleComponent;
 
 @Metadata(
    mv = {2, 2, 0},
    k = 1,
    xi = 48,
    d1 = {"\u0000@\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010!\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010 \n\u0000\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u0012H\u0016J\u0010\u0010\u0013\u001a\u00020\u00142\u0006\u0010\u0011\u001a\u00020\u0012H\u0016J\u0016\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00170\u00162\u0006\u0010\u0011\u001a\u00020\u0012H\u0016J\u0018\u0010\u0018\u001a\u00020\u00172\u0006\u0010\u0011\u001a\u00020\u00122\u0006\u0010\u0019\u001a\u00020\u0017H\u0002J\u0014\u0010\u001a\u001a\u00020\u0017*\u00020\u00172\u0006\u0010\u0011\u001a\u00020\u0012H\u0002J \u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u00170\u0016*\b\u0012\u0004\u0012\u00020\u00170\u001b2\u0006\u0010\u0011\u001a\u00020\u0012H\u0002R\u001b\u0010\u0004\u001a\u00020\u00058BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\b\u0010\t\u001a\u0004\b\u0006\u0010\u0007R\u001b\u0010\n\u001a\u00020\u000b8BX\u0082\u0084\u0002¢\u0006\f\n\u0004\b\u000e\u0010\t\u001a\u0004\b\f\u0010\r¨\u0006\u001c"},
-   d2 = {"Lcom/zuq3r/core/economy/providers/ScoreboardProvider;", "Lxyz/refinedev/api/scoreboard/adapter/ScoreboardAdapter;", "<init>", "()V", "plugin", "Lcom/zuq3r/core/economy/EconomyPlugin;", "getPlugin", "()Lcom/zuq3r/core/economy/EconomyPlugin;", "plugin$delegate", "Lkotlin/Lazy;", "hasPlaceholderAPI", "", "getHasPlaceholderAPI", "()Z", "hasPlaceholderAPI$delegate", "getLineUpdateTicks", "", "player", "Lorg/bukkit/entity/Player;", "getTitle", "Lxyz/refinedev/api/scoreboard/component/TitleComponent;", "getLines", "", "", "formatLine", "line", "applyPlaceholders", "", "Economy"}
+   d2 = {"Lcom/zuq3r/core/economy/providers/ScoreboardProvider;", "Lcom/xyz/refinedev/api/scoreboard/adapter/ScoreboardAdapter;", "<init>", "()V", "plugin", "Lcom/zuq3r/core/economy/EconomyPlugin;", "getPlugin", "()Lcom/zuq3r/core/economy/EconomyPlugin;", "plugin$delegate", "Lkotlin/Lazy;", "hasPlaceholderAPI", "", "getHasPlaceholderAPI", "()Z", "hasPlaceholderAPI$delegate", "getLineUpdateTicks", "", "player", "Lorg/bukkit/entity/Player;", "getTitle", "Lcom/xyz/refinedev/api/scoreboard/component/TitleComponent;", "getLines", "", "", "formatLine", "line", "applyPlaceholders", "", "Economy"}
 )
 @SourceDebugExtension({"SMAP\nScoreboardProvider.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ScoreboardProvider.kt\ncom/zuq3r/core/economy/providers/ScoreboardProvider\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,109:1\n1563#2:110\n1634#2,3:111\n1374#2:114\n1460#2,5:115\n1563#2:120\n1634#2,3:121\n*S KotlinDebug\n*F\n+ 1 ScoreboardProvider.kt\ncom/zuq3r/core/economy/providers/ScoreboardProvider\n*L\n30#1:110\n30#1:111,3\n71#1:114\n71#1:115,5\n108#1:120\n108#1:121,3\n*E\n"})
 public final class ScoreboardProvider implements ScoreboardAdapter {

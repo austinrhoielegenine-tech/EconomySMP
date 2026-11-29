@@ -1,0 +1,13 @@
+package com.org.simpleyaml.configuration.implementation.snakeyaml.lib.tokens;
+
+import com.org.simpleyaml.configuration.implementation.snakeyaml.lib.error.Mark;
+
+public final class StreamEndToken extends Token {
+   public StreamEndToken(Mark var1, Mark var2) {
+      super(var1, var2);
+   }
+
+   public Token.ID getTokenId() {
+      return Token.ID.StreamEnd;
+   }
+}

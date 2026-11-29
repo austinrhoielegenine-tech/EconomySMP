@@ -9,9 +9,9 @@ import kotlin.jvm.internal.Intrinsics;
 import kotlin.jvm.internal.SourceDebugExtension;
 import kotlin.text.StringsKt;
 import org.jetbrains.annotations.NotNull;
-import revxrsal.commands.autocomplete.SuggestionProvider;
-import revxrsal.commands.bukkit.actor.BukkitCommandActor;
-import revxrsal.commands.node.ExecutionContext;
+import com.revxrsal.commands.autocomplete.SuggestionProvider;
+import com.revxrsal.commands.bukkit.actor.BukkitCommandActor;
+import com.revxrsal.commands.node.ExecutionContext;
 import com.zuq3r.core.economy.ui.worth.ItemButton;
 import com.zuq3r.core.economy.utils.worth.WorthCache;
 
@@ -20,7 +20,7 @@ import com.zuq3r.core.economy.utils.worth.WorthCache;
    k = 1,
    xi = 48,
    d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u0017\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\b¨\u0006\t"},
-   d2 = {"Lcom/zuq3r/core/economy/commands/suggestions/WorthItemSuggestions;", "", "<init>", "()V", "provider", "Lrevxrsal/commands/autocomplete/SuggestionProvider;", "Lrevxrsal/commands/bukkit/actor/BukkitCommandActor;", "getProvider", "()Lrevxrsal/commands/autocomplete/SuggestionProvider;", "Economy"}
+   d2 = {"Lcom/zuq3r/core/economy/commands/suggestions/WorthItemSuggestions;", "", "<init>", "()V", "provider", "Lcom/revxrsal/commands/autocomplete/SuggestionProvider;", "Lcom/revxrsal/commands/bukkit/actor/BukkitCommandActor;", "getProvider", "()Lcom/revxrsal/commands/autocomplete/SuggestionProvider;", "Economy"}
 )
 @SourceDebugExtension({"SMAP\nWorthItemSuggestions.kt\nKotlin\n*S Kotlin\n*F\n+ 1 WorthItemSuggestions.kt\ncom/zuq3r/core/economy/commands/suggestions/WorthItemSuggestions\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,18:1\n808#2,11:19\n774#2:30\n865#2,2:31\n1563#2:33\n1634#2,3:34\n*S KotlinDebug\n*F\n+ 1 WorthItemSuggestions.kt\ncom/zuq3r/core/economy/commands/suggestions/WorthItemSuggestions\n*L\n12#1:19,11\n13#1:30\n13#1:31,2\n16#1:33\n16#1:34,3\n*E\n"})
 public final class WorthItemSuggestions {

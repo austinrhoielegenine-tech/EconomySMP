@@ -15,7 +15,7 @@ import kotlin.text.StringsKt;
 import org.bukkit.Location;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
-import revxrsal.commands.annotation.Command;
+import com.revxrsal.commands.annotation.Command;
 import com.zuq3r.core.economy.EconomyPlugin;
 import com.zuq3r.core.economy.commands.suggestions.annotations.AvailableHomes;
 import com.zuq3r.core.economy.data.cuboid.Cuboid;

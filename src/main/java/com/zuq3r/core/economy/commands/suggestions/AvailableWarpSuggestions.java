@@ -8,9 +8,9 @@ import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.jvm.internal.SourceDebugExtension;
 import org.jetbrains.annotations.NotNull;
-import revxrsal.commands.autocomplete.SuggestionProvider;
-import revxrsal.commands.bukkit.actor.BukkitCommandActor;
-import revxrsal.commands.node.ExecutionContext;
+import com.revxrsal.commands.autocomplete.SuggestionProvider;
+import com.revxrsal.commands.bukkit.actor.BukkitCommandActor;
+import com.revxrsal.commands.node.ExecutionContext;
 import com.zuq3r.core.economy.EconomyPlugin;
 import com.zuq3r.core.economy.data.warp.Warp;
 
@@ -19,7 +19,7 @@ import com.zuq3r.core.economy.data.warp.Warp;
    k = 1,
    xi = 48,
    d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u0017\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\b¨\u0006\t"},
-   d2 = {"Lcom/zuq3r/core/economy/commands/suggestions/AvailableWarpSuggestions;", "", "<init>", "()V", "provider", "Lrevxrsal/commands/autocomplete/SuggestionProvider;", "Lrevxrsal/commands/bukkit/actor/BukkitCommandActor;", "getProvider", "()Lrevxrsal/commands/autocomplete/SuggestionProvider;", "Economy"}
+   d2 = {"Lcom/zuq3r/core/economy/commands/suggestions/AvailableWarpSuggestions;", "", "<init>", "()V", "provider", "Lcom/revxrsal/commands/autocomplete/SuggestionProvider;", "Lcom/revxrsal/commands/bukkit/actor/BukkitCommandActor;", "getProvider", "()Lcom/revxrsal/commands/autocomplete/SuggestionProvider;", "Economy"}
 )
 @SourceDebugExtension({"SMAP\nAvailableWarpSuggestions.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AvailableWarpSuggestions.kt\ncom/zuq3r/core/economy/commands/suggestions/AvailableWarpSuggestions\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,13:1\n1563#2:14\n1634#2,3:15\n*S KotlinDebug\n*F\n+ 1 AvailableWarpSuggestions.kt\ncom/zuq3r/core/economy/commands/suggestions/AvailableWarpSuggestions\n*L\n11#1:14\n11#1:15,3\n*E\n"})
 public final class AvailableWarpSuggestions {

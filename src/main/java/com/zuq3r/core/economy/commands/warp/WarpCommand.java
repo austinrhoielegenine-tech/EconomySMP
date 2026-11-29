@@ -12,7 +12,7 @@ import org.bukkit.Location;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
-import revxrsal.commands.annotation.Command;
+import com.revxrsal.commands.annotation.Command;
 import com.zuq3r.core.economy.EconomyPlugin;
 import com.zuq3r.core.economy.commands.suggestions.annotations.AvailableWarp;
 import com.zuq3r.core.economy.data.warp.Warp;
