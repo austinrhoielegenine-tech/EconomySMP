@@ -48,7 +48,12 @@ public final class ReflectUtil {
       throw new IllegalStateException("Enum " + var0.getName() + " instance with names either of  " + String.join(",", var1) + " not found");
    }
 
-   @SuppressWarnings({"rawtypes", "unchecked"})\n   private static Object enumValue(Class<?> type, String name) {\n      return Enum.valueOf((Class) type, name);\n   }\n\n   public static <T, V> @NotNull FieldAccessor<T, V> findFieldUnchecked(@NotNull Class<?> var0, int var1, @NotNull Class<?> var2) {
+   @SuppressWarnings({"rawtypes", "unchecked"})
+   private static Object enumValue(Class<?> type, String name) {
+      return Enum.valueOf((Class) type, name);
+   }
+
+   public static <T, V> @NotNull FieldAccessor<T, V> findFieldUnchecked(@NotNull Class<?> var0, int var1, @NotNull Class<?> var2) {
       return findFieldUnchecked(var0, var1, var2, false);
    }
 
