@@ -40,7 +40,7 @@ public final class ReflectUtil {
    public static @NotNull Object getEnumInstance(@NotNull Class<?> var0, String... var1) {
       for(String var5 : var1) {
          try {
-            return Enum.valueOf(var0, var5);
+            return enumValue(var0, var5);
          } catch (IllegalArgumentException var7) {
          }
       }
@@ -48,7 +48,7 @@ public final class ReflectUtil {
       throw new IllegalStateException("Enum " + var0.getName() + " instance with names either of  " + String.join(",", var1) + " not found");
    }
 
-   public static <T, V> @NotNull FieldAccessor<T, V> findFieldUnchecked(@NotNull Class<?> var0, int var1, @NotNull Class<?> var2) {
+   @SuppressWarnings({"rawtypes", "unchecked"})\n   private static Object enumValue(Class<?> type, String name) {\n      return Enum.valueOf((Class) type, name);\n   }\n\n   public static <T, V> @NotNull FieldAccessor<T, V> findFieldUnchecked(@NotNull Class<?> var0, int var1, @NotNull Class<?> var2) {
       return findFieldUnchecked(var0, var1, var2, false);
    }
 
@@ -80,7 +80,7 @@ public final class ReflectUtil {
          return new ConstructorAccessor<T>() {
             public @NonNull T invoke(Object... var1) {
                try {
-                  return (T)var2.invokeExact(var1);
+                  return (T) var2.invoke(var1);
                } catch (Throwable var3) {
                   throw new IllegalStateException("couldn't instantiate constructor", var3);
                }
@@ -101,7 +101,7 @@ public final class ReflectUtil {
          MethodHandle var1 = LOOKUP.findConstructor(var0, VOID_METHOD_TYPE);
          return (var1x) -> {
             try {
-               return var1.invoke();
+               return (T) var1.invoke();
             } catch (Throwable var3) {
                throw new IllegalStateException("couldn't create packet instance", var3);
             }
@@ -109,7 +109,7 @@ public final class ReflectUtil {
       } catch (IllegalAccessException | NoSuchMethodException var2) {
          return (var1x) -> {
             try {
-               return ALLOCATE_INSTANCE_HANDLE.invoke(UNSAFE, var0);
+               return (T) ALLOCATE_INSTANCE_HANDLE.invoke(UNSAFE, var0);
             } catch (Throwable var3) {
                throw new IllegalStateException("couldn't allocate packet instance using Unsafe", var3);
             }
@@ -181,9 +181,9 @@ public final class ReflectUtil {
          MethodHandle var3 = var0.findVirtual(UNSAFE.getClass(), "staticFieldBase", MethodType.methodType(Object.class, Field.class));
          MethodHandle var4 = var0.findVirtual(UNSAFE.getClass(), "getObject", MethodType.methodType(Object.class, Object.class, Long.TYPE));
          Field var5 = MethodHandles.Lookup.class.getDeclaredField("IMPL_LOOKUP");
-         long var6 = var12.invoke(UNSAFE, var5);
+         long var6 = (long) var12.invoke(UNSAFE, var5);
          Object var8 = var3.invoke(UNSAFE, var5);
-         var11 = var4.invoke(UNSAFE, var8, var6);
+         var11 = (MethodHandles.Lookup) var4.invoke(UNSAFE, var8, var6);
       } catch (Throwable var9) {
          var9.printStackTrace();
          var11 = var0;
