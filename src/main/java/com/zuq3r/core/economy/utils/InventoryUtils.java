@@ -213,8 +213,8 @@ public final class InventoryUtils {
                String effectEntry = (String)element$iv;
                int var39 = 0;
                CharSequence var45 = (CharSequence)effectEntry;
-               String[] effectType = new String[]{":"};
-               List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var45, effectType, false, 0, 6, (Object)null);
+               String[] effectSeparator = new String[]{":"};
+               List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var45, effectSeparator, false, 0, 6, (Object)null);
                if (parts.size() >= 3) {
                   String var46 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
                   Intrinsics.checkNotNullExpressionValue(var46, "toUpperCase(...)");
