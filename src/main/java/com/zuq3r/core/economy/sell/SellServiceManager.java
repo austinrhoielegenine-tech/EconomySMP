@@ -134,7 +134,18 @@ public final class SellServiceManager {
 
       @NotNull
       public final SellServiceManager getInstance() {
-         // $FF: Couldn't be decompiled
+         SellServiceManager instance = SellServiceManager.INSTANCE;
+         if (instance == null) {
+            synchronized (SellServiceManager.class) {
+               instance = SellServiceManager.INSTANCE;
+               if (instance == null) {
+                  instance = new SellServiceManager((DefaultConstructorMarker)null);
+                  SellServiceManager.INSTANCE = instance;
+                  instance.initialize();
+               }
+            }
+         }
+         return instance;
       }
 
       // $FF: synthetic method
