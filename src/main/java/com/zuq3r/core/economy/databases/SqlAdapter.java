@@ -85,6 +85,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object loadProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
+      final UUID queryUuid = uuid;
       Object var27 = null;
       class $Cont1_10219 extends ContinuationImpl {
          $Cont1_10219(Continuation<Object> c) {
@@ -177,7 +178,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           UUID var3 = uuid;
+                           UUID var3 = queryUuid;
                            SqlAdapter var4 = SqlAdapter.this;
                            Throwable var5 = null;
 
@@ -264,6 +265,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object loadStatsOnly(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
+      final UUID statsUuid = uuid;
       Object var27 = null;
       class $Cont2_90426 extends ContinuationImpl {
          $Cont2_90426(Continuation<Object> c) {
@@ -355,7 +357,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           UUID var3 = uuid;
+                           UUID var3 = statsUuid;
                            Throwable var4 = null;
 
                            try {
@@ -4667,6 +4669,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    private final Profile rsToProfile(ResultSet rs) {
+      try {
       UUID var10002 = UUID.fromString(rs.getString("uuid"));
       Intrinsics.checkNotNullExpressionValue(var10002, "fromString(...)");
       Profile p = new Profile(var10002);
@@ -4825,6 +4828,7 @@ public final class SqlAdapter implements DatabaseAdapter {
       }
 
       return p;
+      } catch (java.sql.SQLException e) { throw new IllegalStateException("Failed to read profile from SQL result", e); }
    }
 
    private final Set<UUID> fromJsonUUIDSet(String json) {
