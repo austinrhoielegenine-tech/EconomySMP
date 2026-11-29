@@ -10,9 +10,9 @@ import kotlin.jvm.internal.Intrinsics;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
-import com.revxrsal.commands.autocomplete.SuggestionProvider;
-import com.revxrsal.commands.bukkit.actor.BukkitCommandActor;
-import com.revxrsal.commands.node.ExecutionContext;
+import com.zuq3r.core.revxrsal.commands.autocomplete.SuggestionProvider;
+import com.zuq3r.core.revxrsal.commands.bukkit.actor.BukkitCommandActor;
+import com.zuq3r.core.revxrsal.commands.node.ExecutionContext;
 import com.zuq3r.core.economy.EconomyPlugin;
 import com.zuq3r.core.economy.data.profile.Profile;
 import com.zuq3r.core.economy.managers.ProfileManager;
@@ -23,7 +23,7 @@ import com.zuq3r.core.economy.ui.profile.ProfileHomeMenu;
    k = 1,
    xi = 48,
    d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003R\u0017\u0010\u0004\u001a\b\u0012\u0004\u0012\u00020\u00060\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\b¨\u0006\t"},
-   d2 = {"Lcom/zuq3r/core/economy/commands/suggestions/AvailableHomeSuggestions;", "", "<init>", "()V", "provider", "Lcom/revxrsal/commands/autocomplete/SuggestionProvider;", "Lcom/revxrsal/commands/bukkit/actor/BukkitCommandActor;", "getProvider", "()Lcom/revxrsal/commands/autocomplete/SuggestionProvider;", "Economy"}
+   d2 = {"Lcom/zuq3r/core/economy/commands/suggestions/AvailableHomeSuggestions;", "", "<init>", "()V", "provider", "Lcom/zuq3r/core/revxrsal/commands/autocomplete/SuggestionProvider;", "Lcom/zuq3r/core/revxrsal/commands/bukkit/actor/BukkitCommandActor;", "getProvider", "()Lcom/zuq3r/core/revxrsal/commands/autocomplete/SuggestionProvider;", "Economy"}
 )
 public final class AvailableHomeSuggestions {
    @NotNull

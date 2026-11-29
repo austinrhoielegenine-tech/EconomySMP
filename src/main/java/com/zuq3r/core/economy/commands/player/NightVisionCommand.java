@@ -9,7 +9,7 @@ import org.bukkit.entity.Player;
 import org.bukkit.potion.PotionEffect;
 import org.bukkit.potion.PotionEffectType;
 import org.jetbrains.annotations.NotNull;
-import com.revxrsal.commands.annotation.Command;
+import com.zuq3r.core.revxrsal.commands.annotation.Command;
 import com.zuq3r.core.economy.EconomyPlugin;
 import com.zuq3r.core.economy.data.profile.Profile;
 import com.zuq3r.core.economy.managers.ProfileManager;

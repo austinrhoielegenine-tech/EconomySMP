@@ -3,7 +3,7 @@ package com.zuq3r.core.economy.handlers;
 import kotlin.Metadata;
 import kotlin.jvm.internal.Intrinsics;
 import net.luckperms.api.LuckPerms;
-import com.net.megavex.scoreboardlibrary.api.ScoreboardLibrary;
+import com.zuq3r.core.net.megavex.scoreboardlibrary.api.ScoreboardLibrary;
 import net.milkbowl.vault.economy.Economy;
 import org.bukkit.plugin.Plugin;
 import org.bukkit.plugin.RegisteredServiceProvider;
@@ -22,8 +22,8 @@ import com.zuq3r.core.economy.utils.Utilities;
 import com.zuq3r.core.economy.utils.menu.Menu;
 import com.zuq3r.core.economy.utils.worth.WorthCache;
 import com.zuq3r.core.economy.vault.MoneyCurrency;
-import com.xyz.refinedev.api.scoreboard.ScoreboardHandler;
-import com.xyz.refinedev.api.tablist.TablistHandler;
+import com.zuq3r.core.xyz.refinedev.api.scoreboard.ScoreboardHandler;
+import com.zuq3r.core.xyz.refinedev.api.tablist.TablistHandler;
 
 @Metadata(
    mv = {2, 2, 0},
