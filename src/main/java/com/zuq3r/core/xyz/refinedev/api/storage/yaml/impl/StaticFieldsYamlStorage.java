@@ -97,7 +97,7 @@ public class StaticFieldsYamlStorage extends YamlStorage {
          }
       }
 
-      var1.sort(Comparator.comparingInt((var0) -> ((ConfigValue)var0.getAnnotation(ConfigValue.class)).priority()));
+      var1.sort(Comparator.comparingInt((Field field) -> field.getAnnotation(ConfigValue.class).priority()));
       return var1;
    }
 }
