@@ -36,13 +36,15 @@ public abstract class ParentYamlStorage extends StaticFieldsYamlStorage {
    }
 
    public List<Field> getConfigFields() {
-      ArrayList var1 = new ArrayList(this.getParentFields());
-      Stream var10000 = this.childStorages.stream().map(ChildYamlStorage::getConfigFields);
-      Objects.requireNonNull(var1);
-      var10000.forEach(var1::addAll);
-      Preconditions.checkArgument(var1.stream().allMatch((var0) -> var0.isAnnotationPresent(ConfigValue.class)), "[Storage-API] One of your field is missing annotation!");
-      var1.sort(Comparator.comparingInt((var0) -> ((ConfigValue)var0.getAnnotation(ConfigValue.class)).priority()));
-      return var1;
+      List<Field> fields = new ArrayList<>(this.getParentFields());
+      if (this.childStorages != null) {
+         for (ChildYamlStorage child : this.childStorages) {
+            fields.addAll(child.getConfigFields());
+         }
+      }
+      Preconditions.checkArgument(fields.stream().allMatch(field -> field.isAnnotationPresent(ConfigValue.class)), "[Storage-API] One of your field is missing annotation!");
+      fields.sort(Comparator.comparingInt(field -> field.getAnnotation(ConfigValue.class).priority()));
+      return fields;
    }
 
    public abstract List<Field> getParentFields();
