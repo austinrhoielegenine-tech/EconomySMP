@@ -19,7 +19,7 @@ public final class ChatColorUtil {
 
       try {
          Object var2 = FROM_NAME_METHOD.invoke(var1);
-         return GET_INDEX_METHOD.invoke(var2);
+         return (int)GET_INDEX_METHOD.invoke(var2);
       } catch (Throwable var3) {
          throw new RuntimeException(var3);
       }
