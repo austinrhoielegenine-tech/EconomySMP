@@ -43,7 +43,7 @@ class NoopObjectiveManager implements ObjectiveManager {
 
    public CompletableFuture<Void> removePlayerFuture(@NotNull Player var1) {
       this.players.remove(var1);
-      return CompletableFuture.completedFuture((Object)null);
+      return CompletableFuture.completedFuture(null);
    }
 
    public void close() {
