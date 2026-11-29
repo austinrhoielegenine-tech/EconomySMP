@@ -89,6 +89,7 @@
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.13.0</version>
         <configuration>
+          <proc>none</proc>
           <compilerArgs><arg>-Xmaxerrs</arg><arg>2000</arg></compilerArgs>
         </configuration>
       </plugin>
