@@ -106,7 +106,7 @@ public final class PageButton extends Button {
          var40 = firstLoreRaw;
       }
 
-      it = var40;
+      List firstPageLore = var40;
       List lastLoreRaw = this.getPlugin().getMenusConfig().getConfig().getStringList("GLOBAL.PAGE-MENU.LAST-PAGE-LORE");
       int var15 = 0;
       if (lastLoreRaw.isEmpty()) {
@@ -116,12 +116,12 @@ public final class PageButton extends Button {
          var40 = lastLoreRaw;
       }
 
-      it = var40;
+      List lastPageLore = var40;
       if (itemMeta != null) {
          var15 = 0;
          String displayName = this.hasNext(player) ? (this.mod > 0 ? CC.INSTANCE.translate(nextButton) : CC.INSTANCE.translate(backButton)) : (this.mod > 0 ? CC.INSTANCE.translate(lastPageButton) : CC.INSTANCE.translate(firstPageButton));
          itemMeta.setDisplayName(displayName);
-         List loreSource = this.hasNext(player) ? (this.mod > 0 ? nextLore : backLore) : (this.mod > 0 ? it : it);
+         List loreSource = this.hasNext(player) ? (this.mod > 0 ? nextLore : backLore) : (this.mod > 0 ? lastPageLore : firstPageLore);
          if (!((Collection)loreSource).isEmpty()) {
             Iterable $this$map$iv = (Iterable)loreSource;
             int $i$f$map = 0;
