@@ -76,44 +76,44 @@ public final class PageButton extends Button {
       }
 
       String lastPageButton = var36;
-      List it = this.getPlugin().getMenusConfig().getConfig().getStringList("GLOBAL.PAGE-MENU.NEXT-LORE");
+      List nextLoreRaw = this.getPlugin().getMenusConfig().getConfig().getStringList("GLOBAL.PAGE-MENU.NEXT-LORE");
       int var12 = 0;
       List var40;
-      if (it.isEmpty()) {
+      if (nextLoreRaw.isEmpty()) {
          var40 = CollectionsKt.listOf("&fClick to go to the next page");
       } else {
-         Intrinsics.checkNotNull(it);
-         var40 = it;
+         Intrinsics.checkNotNull(nextLoreRaw);
+         var40 = nextLoreRaw;
       }
 
       List nextLore = var40;
-      List it = this.getPlugin().getMenusConfig().getConfig().getStringList("GLOBAL.PAGE-MENU.BACK-LORE");
+      List backLoreRaw = this.getPlugin().getMenusConfig().getConfig().getStringList("GLOBAL.PAGE-MENU.BACK-LORE");
       int var13 = 0;
-      if (it.isEmpty()) {
+      if (backLoreRaw.isEmpty()) {
          var40 = CollectionsKt.listOf("&fClick to go to the previous page");
       } else {
-         Intrinsics.checkNotNull(it);
-         var40 = it;
+         Intrinsics.checkNotNull(backLoreRaw);
+         var40 = backLoreRaw;
       }
 
       List backLore = var40;
-      List it = this.getPlugin().getMenusConfig().getConfig().getStringList("GLOBAL.PAGE-MENU.FIRST-PAGE-LORE");
+      List firstLoreRaw = this.getPlugin().getMenusConfig().getConfig().getStringList("GLOBAL.PAGE-MENU.FIRST-PAGE-LORE");
       int var14 = 0;
-      if (it.isEmpty()) {
+      if (firstLoreRaw.isEmpty()) {
          var40 = CollectionsKt.listOf("&fJump to the first page");
       } else {
-         Intrinsics.checkNotNull(it);
-         var40 = it;
+         Intrinsics.checkNotNull(firstLoreRaw);
+         var40 = firstLoreRaw;
       }
 
       it = var40;
-      List it = this.getPlugin().getMenusConfig().getConfig().getStringList("GLOBAL.PAGE-MENU.LAST-PAGE-LORE");
+      List lastLoreRaw = this.getPlugin().getMenusConfig().getConfig().getStringList("GLOBAL.PAGE-MENU.LAST-PAGE-LORE");
       int var15 = 0;
-      if (it.isEmpty()) {
+      if (lastLoreRaw.isEmpty()) {
          var40 = CollectionsKt.listOf("&fJump to the last page");
       } else {
-         Intrinsics.checkNotNull(it);
-         var40 = it;
+         Intrinsics.checkNotNull(lastLoreRaw);
+         var40 = lastLoreRaw;
       }
 
       it = var40;
