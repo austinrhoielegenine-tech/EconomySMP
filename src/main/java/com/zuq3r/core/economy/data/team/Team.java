@@ -149,8 +149,8 @@ public final class Team {
       return this.name;
    }
 
-   public final void setName(@Nullable String <set-?>) {
-      this.name = <set-?>;
+   public final void setName(@Nullable String setValue) {
+      this.name = setValue;
    }
 
    @Nullable
@@ -158,8 +158,8 @@ public final class Team {
       return this.leader;
    }
 
-   public final void setLeader(@Nullable UUID <set-?>) {
-      this.leader = <set-?>;
+   public final void setLeader(@Nullable UUID setValue) {
+      this.leader = setValue;
    }
 
    @Nullable
@@ -167,8 +167,8 @@ public final class Team {
       return this.date;
    }
 
-   public final void setDate(@Nullable String <set-?>) {
-      this.date = <set-?>;
+   public final void setDate(@Nullable String setValue) {
+      this.date = setValue;
    }
 
    @Nullable
@@ -176,16 +176,16 @@ public final class Team {
       return this.home;
    }
 
-   public final void setHome(@Nullable String <set-?>) {
-      this.home = <set-?>;
+   public final void setHome(@Nullable String setValue) {
+      this.home = setValue;
    }
 
    public final boolean getPvp() {
       return this.pvp;
    }
 
-   public final void setPvp(boolean <set-?>) {
-      this.pvp = <set-?>;
+   public final void setPvp(boolean setValue) {
+      this.pvp = setValue;
    }
 
    @NotNull

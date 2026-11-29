@@ -253,9 +253,9 @@ public final class MongoHandler {
       }
    }
 
-   public final void setProfileCollection(@NotNull MongoCollection<Document> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.profileCollection = <set-?>;
+   public final void setProfileCollection(@NotNull MongoCollection<Document> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.profileCollection = setValue;
    }
 
    @NotNull
@@ -269,9 +269,9 @@ public final class MongoHandler {
       }
    }
 
-   public final void setTeamCollection(@NotNull MongoCollection<Document> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.teamCollection = <set-?>;
+   public final void setTeamCollection(@NotNull MongoCollection<Document> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.teamCollection = setValue;
    }
 
    @NotNull
@@ -285,9 +285,9 @@ public final class MongoHandler {
       }
    }
 
-   public final void setBountyCollection(@NotNull MongoCollection<Document> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.bountyCollection = <set-?>;
+   public final void setBountyCollection(@NotNull MongoCollection<Document> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.bountyCollection = setValue;
    }
 
    @NotNull
@@ -301,9 +301,9 @@ public final class MongoHandler {
       }
    }
 
-   public final void setCuboidCollection(@NotNull MongoCollection<Document> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.cuboidCollection = <set-?>;
+   public final void setCuboidCollection(@NotNull MongoCollection<Document> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.cuboidCollection = setValue;
    }
 
    @NotNull
@@ -317,9 +317,9 @@ public final class MongoHandler {
       }
    }
 
-   public final void setWarpCollection(@NotNull MongoCollection<Document> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.warpCollection = <set-?>;
+   public final void setWarpCollection(@NotNull MongoCollection<Document> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.warpCollection = setValue;
    }
 
    @NotNull
@@ -333,9 +333,9 @@ public final class MongoHandler {
       }
    }
 
-   public final void setBoosterCollection(@NotNull MongoCollection<Document> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.boosterCollection = <set-?>;
+   public final void setBoosterCollection(@NotNull MongoCollection<Document> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.boosterCollection = setValue;
    }
 
    @NotNull
@@ -349,9 +349,9 @@ public final class MongoHandler {
       }
    }
 
-   public final void setPortalCollection(@NotNull MongoCollection<Document> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.portalCollection = <set-?>;
+   public final void setPortalCollection(@NotNull MongoCollection<Document> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.portalCollection = setValue;
    }
 
    public final void disconnect() {

@@ -45,16 +45,16 @@ public final class DisplayButton extends Button {
       return this.itemStack;
    }
 
-   public final void setItemStack(@Nullable ItemStack <set-?>) {
-      this.itemStack = <set-?>;
+   public final void setItemStack(@Nullable ItemStack setValue) {
+      this.itemStack = setValue;
    }
 
    public final boolean getCancel() {
       return this.cancel;
    }
 
-   public final void setCancel(boolean <set-?>) {
-      this.cancel = <set-?>;
+   public final void setCancel(boolean setValue) {
+      this.cancel = setValue;
    }
 
    @NotNull

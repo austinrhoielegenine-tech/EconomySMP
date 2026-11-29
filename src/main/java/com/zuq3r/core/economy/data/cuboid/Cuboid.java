@@ -49,9 +49,9 @@ public final class Cuboid {
       return this.name;
    }
 
-   public final void setName(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.name = <set-?>;
+   public final void setName(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.name = setValue;
    }
 
    @NotNull
@@ -59,9 +59,9 @@ public final class Cuboid {
       return this.pos1;
    }
 
-   public final void setPos1(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.pos1 = <set-?>;
+   public final void setPos1(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.pos1 = setValue;
    }
 
    @NotNull
@@ -69,9 +69,9 @@ public final class Cuboid {
       return this.pos2;
    }
 
-   public final void setPos2(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.pos2 = <set-?>;
+   public final void setPos2(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.pos2 = setValue;
    }
 
    public final void save() {

@@ -68,41 +68,41 @@ public abstract class Menu {
       return this.buttons;
    }
 
-   public final void setButtons(@NotNull Map<Integer, Button> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.buttons = <set-?>;
+   public final void setButtons(@NotNull Map<Integer, Button> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.buttons = setValue;
    }
 
    public final boolean getAutoUpdate() {
       return this.autoUpdate;
    }
 
-   public final void setAutoUpdate(boolean <set-?>) {
-      this.autoUpdate = <set-?>;
+   public final void setAutoUpdate(boolean setValue) {
+      this.autoUpdate = setValue;
    }
 
    public final boolean getClosedByMenu() {
       return this.closedByMenu;
    }
 
-   public final void setClosedByMenu(boolean <set-?>) {
-      this.closedByMenu = <set-?>;
+   public final void setClosedByMenu(boolean setValue) {
+      this.closedByMenu = setValue;
    }
 
    public final boolean getPlaceholder() {
       return this.placeholder;
    }
 
-   public final void setPlaceholder(boolean <set-?>) {
-      this.placeholder = <set-?>;
+   public final void setPlaceholder(boolean setValue) {
+      this.placeholder = setValue;
    }
 
    public final boolean getCanInteract() {
       return this.canInteract;
    }
 
-   public final void setCanInteract(boolean <set-?>) {
-      this.canInteract = <set-?>;
+   public final void setCanInteract(boolean setValue) {
+      this.canInteract = setValue;
    }
 
    @NotNull
@@ -110,9 +110,9 @@ public abstract class Menu {
       return this.placeholderButton;
    }
 
-   public final void setPlaceholderButton(@NotNull Button <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.placeholderButton = <set-?>;
+   public final void setPlaceholderButton(@NotNull Button setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.placeholderButton = setValue;
    }
 
    private final ItemStack createItemStack(Player player, Button button) {

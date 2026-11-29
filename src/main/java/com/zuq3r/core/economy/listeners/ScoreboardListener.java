@@ -39,9 +39,9 @@ public final class ScoreboardListener implements Listener {
       return this.追踪标识;
    }
 
-   public final void set追踪标识(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.追踪标识 = <set-?>;
+   public final void set追踪标识(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.追踪标识 = setValue;
    }
 
    @EventHandler(

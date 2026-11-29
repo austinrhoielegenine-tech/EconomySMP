@@ -36,24 +36,24 @@ public final class Booster {
       return this.active;
    }
 
-   public final void setActive(boolean <set-?>) {
-      this.active = <set-?>;
+   public final void setActive(boolean setValue) {
+      this.active = setValue;
    }
 
    public final long getEnd() {
       return this.end;
    }
 
-   public final void setEnd(long <set-?>) {
-      this.end = <set-?>;
+   public final void setEnd(long setValue) {
+      this.end = setValue;
    }
 
    public final int getMultiplier() {
       return this.multiplier;
    }
 
-   public final void setMultiplier(int <set-?>) {
-      this.multiplier = <set-?>;
+   public final void setMultiplier(int setValue) {
+      this.multiplier = setValue;
    }
 
    @NotNull

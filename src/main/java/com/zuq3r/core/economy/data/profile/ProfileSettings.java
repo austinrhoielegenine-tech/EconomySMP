@@ -37,175 +37,175 @@ public final class ProfileSettings {
       return this.showScoreboard;
    }
 
-   public final void setShowScoreboard(boolean <set-?>) {
-      this.showScoreboard = <set-?>;
+   public final void setShowScoreboard(boolean setValue) {
+      this.showScoreboard = setValue;
    }
 
    public final boolean getClearEntitiesMessages() {
       return this.clearEntitiesMessages;
    }
 
-   public final void setClearEntitiesMessages(boolean <set-?>) {
-      this.clearEntitiesMessages = <set-?>;
+   public final void setClearEntitiesMessages(boolean setValue) {
+      this.clearEntitiesMessages = setValue;
    }
 
    public final boolean getLunarTeammates() {
       return this.lunarTeammates;
    }
 
-   public final void setLunarTeammates(boolean <set-?>) {
-      this.lunarTeammates = <set-?>;
+   public final void setLunarTeammates(boolean setValue) {
+      this.lunarTeammates = setValue;
    }
 
    public final boolean getChainmailOnRespawn() {
       return this.chainmailOnRespawn;
    }
 
-   public final void setChainmailOnRespawn(boolean <set-?>) {
-      this.chainmailOnRespawn = <set-?>;
+   public final void setChainmailOnRespawn(boolean setValue) {
+      this.chainmailOnRespawn = setValue;
    }
 
    public final boolean getHotbarMessages() {
       return this.hotbarMessages;
    }
 
-   public final void setHotbarMessages(boolean <set-?>) {
-      this.hotbarMessages = <set-?>;
+   public final void setHotbarMessages(boolean setValue) {
+      this.hotbarMessages = setValue;
    }
 
    public final boolean getTeamInvites() {
       return this.teamInvites;
    }
 
-   public final void setTeamInvites(boolean <set-?>) {
-      this.teamInvites = <set-?>;
+   public final void setTeamInvites(boolean setValue) {
+      this.teamInvites = setValue;
    }
 
    public final boolean getTpaRequests() {
       return this.tpaRequests;
    }
 
-   public final void setTpaRequests(boolean <set-?>) {
-      this.tpaRequests = <set-?>;
+   public final void setTpaRequests(boolean setValue) {
+      this.tpaRequests = setValue;
    }
 
    public final boolean getTpaConfirmMenus() {
       return this.tpaConfirmMenus;
    }
 
-   public final void setTpaConfirmMenus(boolean <set-?>) {
-      this.tpaConfirmMenus = <set-?>;
+   public final void setTpaConfirmMenus(boolean setValue) {
+      this.tpaConfirmMenus = setValue;
    }
 
    public final boolean getTpaHereRequests() {
       return this.tpaHereRequests;
    }
 
-   public final void setTpaHereRequests(boolean <set-?>) {
-      this.tpaHereRequests = <set-?>;
+   public final void setTpaHereRequests(boolean setValue) {
+      this.tpaHereRequests = setValue;
    }
 
    public final boolean getPayAlerts() {
       return this.payAlerts;
    }
 
-   public final void setPayAlerts(boolean <set-?>) {
-      this.payAlerts = <set-?>;
+   public final void setPayAlerts(boolean setValue) {
+      this.payAlerts = setValue;
    }
 
    public final boolean getBountyAlerts() {
       return this.bountyAlerts;
    }
 
-   public final void setBountyAlerts(boolean <set-?>) {
-      this.bountyAlerts = <set-?>;
+   public final void setBountyAlerts(boolean setValue) {
+      this.bountyAlerts = setValue;
    }
 
    public final boolean getPayments() {
       return this.payments;
    }
 
-   public final void setPayments(boolean <set-?>) {
-      this.payments = <set-?>;
+   public final void setPayments(boolean setValue) {
+      this.payments = setValue;
    }
 
    public final boolean getDisableMobSpawn() {
       return this.disableMobSpawn;
    }
 
-   public final void setDisableMobSpawn(boolean <set-?>) {
-      this.disableMobSpawn = <set-?>;
+   public final void setDisableMobSpawn(boolean setValue) {
+      this.disableMobSpawn = setValue;
    }
 
    public final boolean getDisablePhantomSpawn() {
       return this.disablePhantomSpawn;
    }
 
-   public final void setDisablePhantomSpawn(boolean <set-?>) {
-      this.disablePhantomSpawn = <set-?>;
+   public final void setDisablePhantomSpawn(boolean setValue) {
+      this.disablePhantomSpawn = setValue;
    }
 
    public final boolean getPayConfirmMenus() {
       return this.payConfirmMenus;
    }
 
-   public final void setPayConfirmMenus(boolean <set-?>) {
-      this.payConfirmMenus = <set-?>;
+   public final void setPayConfirmMenus(boolean setValue) {
+      this.payConfirmMenus = setValue;
    }
 
    public final boolean getTpAuto() {
       return this.tpAuto;
    }
 
-   public final void setTpAuto(boolean <set-?>) {
-      this.tpAuto = <set-?>;
+   public final void setTpAuto(boolean setValue) {
+      this.tpAuto = setValue;
    }
 
    public final boolean getTotemParticles() {
       return this.totemParticles;
    }
 
-   public final void setTotemParticles(boolean <set-?>) {
-      this.totemParticles = <set-?>;
+   public final void setTotemParticles(boolean setValue) {
+      this.totemParticles = setValue;
    }
 
    public final boolean getFastCrystals() {
       return this.fastCrystals;
    }
 
-   public final void setFastCrystals(boolean <set-?>) {
-      this.fastCrystals = <set-?>;
+   public final void setFastCrystals(boolean setValue) {
+      this.fastCrystals = setValue;
    }
 
    public final boolean getWorthDisplay() {
       return this.worthDisplay;
    }
 
-   public final void setWorthDisplay(boolean <set-?>) {
-      this.worthDisplay = <set-?>;
+   public final void setWorthDisplay(boolean setValue) {
+      this.worthDisplay = setValue;
    }
 
    public final boolean getNightVision() {
       return this.nightVision;
    }
 
-   public final void setNightVision(boolean <set-?>) {
-      this.nightVision = <set-?>;
+   public final void setNightVision(boolean setValue) {
+      this.nightVision = setValue;
    }
 
    public final boolean getDestroyPearlOnDeath() {
       return this.destroyPearlOnDeath;
    }
 
-   public final void setDestroyPearlOnDeath(boolean <set-?>) {
-      this.destroyPearlOnDeath = <set-?>;
+   public final void setDestroyPearlOnDeath(boolean setValue) {
+      this.destroyPearlOnDeath = setValue;
    }
 
    public final boolean getRandomizedCoords() {
       return this.randomizedCoords;
    }
 
-   public final void setRandomizedCoords(boolean <set-?>) {
-      this.randomizedCoords = <set-?>;
+   public final void setRandomizedCoords(boolean setValue) {
+      this.randomizedCoords = setValue;
    }
 }

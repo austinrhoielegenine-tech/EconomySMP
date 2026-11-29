@@ -138,9 +138,9 @@ public final class TeamMenu extends PaginatedMenu {
          return TeamMenu.currentSortType;
       }
 
-      public final void setCurrentSortType(@NotNull TeamSortType <set-?>) {
-         Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-         TeamMenu.currentSortType = <set-?>;
+      public final void setCurrentSortType(@NotNull TeamSortType setValue) {
+         Intrinsics.checkNotNullParameter(setValue, "setValue");
+         TeamMenu.currentSortType = setValue;
       }
 
       // $FF: synthetic method

@@ -51,9 +51,9 @@ public final class SellServiceManager {
       }
    }
 
-   public final void setCategoryManager(@NotNull ItemCategoryManager <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.categoryManager = <set-?>;
+   public final void setCategoryManager(@NotNull ItemCategoryManager setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.categoryManager = setValue;
    }
 
    @NotNull
@@ -67,9 +67,9 @@ public final class SellServiceManager {
       }
    }
 
-   public final void setSellProcessingService(@NotNull SellProcessingService <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.sellProcessingService = <set-?>;
+   public final void setSellProcessingService(@NotNull SellProcessingService setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.sellProcessingService = setValue;
    }
 
    @NotNull
@@ -83,9 +83,9 @@ public final class SellServiceManager {
       }
    }
 
-   public final void setProgressUpdateService(@NotNull ProgressUpdateService <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.progressUpdateService = <set-?>;
+   public final void setProgressUpdateService(@NotNull ProgressUpdateService setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.progressUpdateService = setValue;
    }
 
    private final void initialize() {

@@ -38,8 +38,8 @@ public final class Wand {
       return this.firstLocation;
    }
 
-   public final void setFirstLocation(@Nullable Location <set-?>) {
-      this.firstLocation = <set-?>;
+   public final void setFirstLocation(@Nullable Location setValue) {
+      this.firstLocation = setValue;
    }
 
    @Nullable
@@ -47,7 +47,7 @@ public final class Wand {
       return this.secondLocation;
    }
 
-   public final void setSecondLocation(@Nullable Location <set-?>) {
-      this.secondLocation = <set-?>;
+   public final void setSecondLocation(@Nullable Location setValue) {
+      this.secondLocation = setValue;
    }
 }

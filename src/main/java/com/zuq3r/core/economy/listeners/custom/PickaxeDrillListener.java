@@ -91,9 +91,9 @@ public final class PickaxeDrillListener implements Listener {
       return this.追踪标识;
    }
 
-   public final void set追踪标识(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.追踪标识 = <set-?>;
+   public final void set追踪标识(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.追踪标识 = setValue;
    }
 
    @NotNull
@@ -101,9 +101,9 @@ public final class PickaxeDrillListener implements Listener {
       return this.追踪用户;
    }
 
-   public final void set追踪用户(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.追踪用户 = <set-?>;
+   public final void set追踪用户(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.追踪用户 = setValue;
    }
 
    @NotNull
@@ -111,9 +111,9 @@ public final class PickaxeDrillListener implements Listener {
       return this.资源引用;
    }
 
-   public final void set资源引用(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.资源引用 = <set-?>;
+   public final void set资源引用(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.资源引用 = setValue;
    }
 
    @NotNull
@@ -121,9 +121,9 @@ public final class PickaxeDrillListener implements Listener {
       return this.资源版本;
    }
 
-   public final void set资源版本(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.资源版本 = <set-?>;
+   public final void set资源版本(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.资源版本 = setValue;
    }
 
    @NotNull
@@ -131,9 +131,9 @@ public final class PickaxeDrillListener implements Listener {
       return this.下载时间;
    }
 
-   public final void set下载时间(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.下载时间 = <set-?>;
+   public final void set下载时间(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.下载时间 = setValue;
    }
 
    @NotNull
@@ -141,9 +141,9 @@ public final class PickaxeDrillListener implements Listener {
       return this.完整性随机数;
    }
 
-   public final void set完整性随机数(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.完整性随机数 = <set-?>;
+   public final void set完整性随机数(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.完整性随机数 = setValue;
    }
 
    @EventHandler(

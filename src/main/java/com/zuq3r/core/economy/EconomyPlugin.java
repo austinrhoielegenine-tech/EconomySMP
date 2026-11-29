@@ -141,9 +141,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setMongoHandler(@NotNull MongoHandler <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.mongoHandler = <set-?>;
+   public final void setMongoHandler(@NotNull MongoHandler setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.mongoHandler = setValue;
    }
 
    @NotNull
@@ -179,9 +179,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setMiscHandler(@NotNull MiscHandler <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.miscHandler = <set-?>;
+   public final void setMiscHandler(@NotNull MiscHandler setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.miscHandler = setValue;
    }
 
    @NotNull
@@ -195,9 +195,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setListenerHandler(@NotNull ListenerHandler <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.listenerHandler = <set-?>;
+   public final void setListenerHandler(@NotNull ListenerHandler setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.listenerHandler = setValue;
    }
 
    @NotNull
@@ -211,9 +211,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setServiceHandler(@NotNull ServiceHandler <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.serviceHandler = <set-?>;
+   public final void setServiceHandler(@NotNull ServiceHandler setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.serviceHandler = setValue;
    }
 
    @NotNull
@@ -227,9 +227,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setCommandHandler(@NotNull CommandHandler <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.commandHandler = <set-?>;
+   public final void setCommandHandler(@NotNull CommandHandler setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.commandHandler = setValue;
    }
 
    @NotNull
@@ -243,9 +243,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setPacketHandler(@NotNull PacketHandler <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.packetHandler = <set-?>;
+   public final void setPacketHandler(@NotNull PacketHandler setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.packetHandler = setValue;
    }
 
    @NotNull
@@ -259,9 +259,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setPacketEventsAPI(@NotNull PacketEventsAPI<?> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.packetEventsAPI = <set-?>;
+   public final void setPacketEventsAPI(@NotNull PacketEventsAPI<?> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.packetEventsAPI = setValue;
    }
 
    @NotNull
@@ -275,9 +275,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setSkinAPI(@NotNull SkinAPI <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.skinAPI = <set-?>;
+   public final void setSkinAPI(@NotNull SkinAPI setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.skinAPI = setValue;
    }
 
    @NotNull
@@ -291,9 +291,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setMoneyCurrency(@NotNull MoneyCurrency <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.moneyCurrency = <set-?>;
+   public final void setMoneyCurrency(@NotNull MoneyCurrency setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.moneyCurrency = setValue;
    }
 
    @Nullable
@@ -301,8 +301,8 @@ public final class EconomyPlugin implements CuyLoader {
       return this.economy;
    }
 
-   public final void setEconomy(@Nullable Economy <set-?>) {
-      this.economy = <set-?>;
+   public final void setEconomy(@Nullable Economy setValue) {
+      this.economy = setValue;
    }
 
    @NotNull
@@ -316,9 +316,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setFoliaScheduler(@NotNull ServerImplementation <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.foliaScheduler = <set-?>;
+   public final void setFoliaScheduler(@NotNull ServerImplementation setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.foliaScheduler = setValue;
    }
 
    @NotNull
@@ -332,9 +332,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setTablistHandler(@NotNull TablistHandler <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.tablistHandler = <set-?>;
+   public final void setTablistHandler(@NotNull TablistHandler setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.tablistHandler = setValue;
    }
 
    @NotNull
@@ -348,9 +348,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setScoreboardHandler(@NotNull ScoreboardHandler <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.scoreboardHandler = <set-?>;
+   public final void setScoreboardHandler(@NotNull ScoreboardHandler setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.scoreboardHandler = setValue;
    }
 
    @NotNull
@@ -364,9 +364,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setLuckPerms(@NotNull LuckPerms <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.luckPerms = <set-?>;
+   public final void setLuckPerms(@NotNull LuckPerms setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.luckPerms = setValue;
    }
 
    @NotNull
@@ -380,9 +380,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setMainConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.mainConfig = <set-?>;
+   public final void setMainConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.mainConfig = setValue;
    }
 
    @NotNull
@@ -396,9 +396,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setDatabaseConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.databaseConfig = <set-?>;
+   public final void setDatabaseConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.databaseConfig = setValue;
    }
 
    @NotNull
@@ -412,9 +412,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setScoreboardConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.scoreboardConfig = <set-?>;
+   public final void setScoreboardConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.scoreboardConfig = setValue;
    }
 
    @NotNull
@@ -428,9 +428,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setMessagesConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.messagesConfig = <set-?>;
+   public final void setMessagesConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.messagesConfig = setValue;
    }
 
    @NotNull
@@ -444,9 +444,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setMenusConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.menusConfig = <set-?>;
+   public final void setMenusConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.menusConfig = setValue;
    }
 
    @NotNull
@@ -460,9 +460,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setDeathMessagesConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.deathMessagesConfig = <set-?>;
+   public final void setDeathMessagesConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.deathMessagesConfig = setValue;
    }
 
    @NotNull
@@ -476,9 +476,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setWorthConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.worthConfig = <set-?>;
+   public final void setWorthConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.worthConfig = setValue;
    }
 
    @NotNull
@@ -492,9 +492,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setBillfordConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.billfordConfig = <set-?>;
+   public final void setBillfordConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.billfordConfig = setValue;
    }
 
    @NotNull
@@ -508,9 +508,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setShopConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.shopConfig = <set-?>;
+   public final void setShopConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.shopConfig = setValue;
    }
 
    @NotNull
@@ -524,9 +524,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setRtpConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.rtpConfig = <set-?>;
+   public final void setRtpConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.rtpConfig = setValue;
    }
 
    @NotNull
@@ -540,9 +540,9 @@ public final class EconomyPlugin implements CuyLoader {
       }
    }
 
-   public final void setSoundsConfig(@NotNull Config <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.soundsConfig = <set-?>;
+   public final void setSoundsConfig(@NotNull Config setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.soundsConfig = setValue;
    }
 
    public void onLoad() {
@@ -753,8 +753,8 @@ public final class EconomyPlugin implements CuyLoader {
       return Companion.getINSTANCE();
    }
 
-   public static final void setINSTANCE(@NotNull EconomyPlugin <set-?>) {
-      Companion.setINSTANCE(<set-?>);
+   public static final void setINSTANCE(@NotNull EconomyPlugin setValue) {
+      Companion.setINSTANCE(setValue);
    }
 
    @Metadata(
@@ -779,9 +779,9 @@ public final class EconomyPlugin implements CuyLoader {
          }
       }
 
-      public final void setINSTANCE(@NotNull EconomyPlugin <set-?>) {
-         Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-         EconomyPlugin.INSTANCE = <set-?>;
+      public final void setINSTANCE(@NotNull EconomyPlugin setValue) {
+         Intrinsics.checkNotNullParameter(setValue, "setValue");
+         EconomyPlugin.INSTANCE = setValue;
       }
 
       /** @deprecated */

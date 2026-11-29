@@ -74,8 +74,8 @@ public final class Profile {
       return this.loaded;
    }
 
-   public final void setLoaded(boolean <set-?>) {
-      this.loaded = <set-?>;
+   public final void setLoaded(boolean setValue) {
+      this.loaded = setValue;
    }
 
    @NotNull
@@ -83,9 +83,9 @@ public final class Profile {
       return this.skinTexture;
    }
 
-   public final void setSkinTexture(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.skinTexture = <set-?>;
+   public final void setSkinTexture(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.skinTexture = setValue;
    }
 
    @NotNull
@@ -93,9 +93,9 @@ public final class Profile {
       return this.skinSignature;
    }
 
-   public final void setSkinSignature(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.skinSignature = <set-?>;
+   public final void setSkinSignature(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.skinSignature = setValue;
    }
 
    @NotNull
@@ -103,113 +103,113 @@ public final class Profile {
       return this.username;
    }
 
-   public final void setUsername(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.username = <set-?>;
+   public final void setUsername(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.username = setValue;
    }
 
    public final int getShards() {
       return this.shards;
    }
 
-   public final void setShards(int <set-?>) {
-      this.shards = <set-?>;
+   public final void setShards(int setValue) {
+      this.shards = setValue;
    }
 
    public final double getMoney() {
       return this.money;
    }
 
-   public final void setMoney(double <set-?>) {
-      this.money = <set-?>;
+   public final void setMoney(double setValue) {
+      this.money = setValue;
    }
 
    public final int getPlaytime() {
       return this.playtime;
    }
 
-   public final void setPlaytime(int <set-?>) {
-      this.playtime = <set-?>;
+   public final void setPlaytime(int setValue) {
+      this.playtime = setValue;
    }
 
    public final int getKills() {
       return this.kills;
    }
 
-   public final void setKills(int <set-?>) {
-      this.kills = <set-?>;
+   public final void setKills(int setValue) {
+      this.kills = setValue;
    }
 
    public final int getDeaths() {
       return this.deaths;
    }
 
-   public final void setDeaths(int <set-?>) {
-      this.deaths = <set-?>;
+   public final void setDeaths(int setValue) {
+      this.deaths = setValue;
    }
 
    public final int getKillStreak() {
       return this.killStreak;
    }
 
-   public final void setKillStreak(int <set-?>) {
-      this.killStreak = <set-?>;
+   public final void setKillStreak(int setValue) {
+      this.killStreak = setValue;
    }
 
    public final int getHighestKillStreak() {
       return this.highestKillStreak;
    }
 
-   public final void setHighestKillStreak(int <set-?>) {
-      this.highestKillStreak = <set-?>;
+   public final void setHighestKillStreak(int setValue) {
+      this.highestKillStreak = setValue;
    }
 
    public final int getBlocksPlaced() {
       return this.blocksPlaced;
    }
 
-   public final void setBlocksPlaced(int <set-?>) {
-      this.blocksPlaced = <set-?>;
+   public final void setBlocksPlaced(int setValue) {
+      this.blocksPlaced = setValue;
    }
 
    public final int getBlocksBroken() {
       return this.blocksBroken;
    }
 
-   public final void setBlocksBroken(int <set-?>) {
-      this.blocksBroken = <set-?>;
+   public final void setBlocksBroken(int setValue) {
+      this.blocksBroken = setValue;
    }
 
    public final int getMobsKilled() {
       return this.mobsKilled;
    }
 
-   public final void setMobsKilled(int <set-?>) {
-      this.mobsKilled = <set-?>;
+   public final void setMobsKilled(int setValue) {
+      this.mobsKilled = setValue;
    }
 
    public final double getMoneySpent() {
       return this.moneySpent;
    }
 
-   public final void setMoneySpent(double <set-?>) {
-      this.moneySpent = <set-?>;
+   public final void setMoneySpent(double setValue) {
+      this.moneySpent = setValue;
    }
 
    public final double getMoneyMade() {
       return this.moneyMade;
    }
 
-   public final void setMoneyMade(double <set-?>) {
-      this.moneyMade = <set-?>;
+   public final void setMoneyMade(double setValue) {
+      this.moneyMade = setValue;
    }
 
    public final boolean getTeamChat() {
       return this.teamChat;
    }
 
-   public final void setTeamChat(boolean <set-?>) {
-      this.teamChat = <set-?>;
+   public final void setTeamChat(boolean setValue) {
+      this.teamChat = setValue;
    }
 
    @NotNull
@@ -217,9 +217,9 @@ public final class Profile {
       return this.settings;
    }
 
-   public final void setSettings(@NotNull ProfileSettings <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.settings = <set-?>;
+   public final void setSettings(@NotNull ProfileSettings setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.settings = setValue;
    }
 
    @NotNull
@@ -227,9 +227,9 @@ public final class Profile {
       return this.homes;
    }
 
-   public final void setHomes(@NotNull ProfileHomes <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.homes = <set-?>;
+   public final void setHomes(@NotNull ProfileHomes setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.homes = setValue;
    }
 
    @NotNull
@@ -237,9 +237,9 @@ public final class Profile {
       return this.sellHistory;
    }
 
-   public final void setSellHistory(@NotNull SellHistory <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.sellHistory = <set-?>;
+   public final void setSellHistory(@NotNull SellHistory setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.sellHistory = setValue;
    }
 
    @NotNull
@@ -247,9 +247,9 @@ public final class Profile {
       return this.stats;
    }
 
-   public final void setStats(@NotNull Map<String, ProgressData> <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.stats = <set-?>;
+   public final void setStats(@NotNull Map<String, ProgressData> setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.stats = setValue;
    }
 
    @NotNull

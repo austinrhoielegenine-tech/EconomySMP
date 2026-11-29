@@ -39,9 +39,9 @@ public final class ProfileHomes {
       return this.home1;
    }
 
-   public final void setHome1(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home1 = <set-?>;
+   public final void setHome1(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home1 = setValue;
    }
 
    @NotNull
@@ -49,9 +49,9 @@ public final class ProfileHomes {
       return this.home2;
    }
 
-   public final void setHome2(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home2 = <set-?>;
+   public final void setHome2(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home2 = setValue;
    }
 
    @NotNull
@@ -59,9 +59,9 @@ public final class ProfileHomes {
       return this.home3;
    }
 
-   public final void setHome3(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home3 = <set-?>;
+   public final void setHome3(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home3 = setValue;
    }
 
    @NotNull
@@ -69,9 +69,9 @@ public final class ProfileHomes {
       return this.home4;
    }
 
-   public final void setHome4(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home4 = <set-?>;
+   public final void setHome4(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home4 = setValue;
    }
 
    @NotNull
@@ -79,9 +79,9 @@ public final class ProfileHomes {
       return this.home5;
    }
 
-   public final void setHome5(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home5 = <set-?>;
+   public final void setHome5(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home5 = setValue;
    }
 
    @NotNull
@@ -89,9 +89,9 @@ public final class ProfileHomes {
       return this.home6;
    }
 
-   public final void setHome6(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home6 = <set-?>;
+   public final void setHome6(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home6 = setValue;
    }
 
    @NotNull
@@ -99,9 +99,9 @@ public final class ProfileHomes {
       return this.home7;
    }
 
-   public final void setHome7(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home7 = <set-?>;
+   public final void setHome7(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home7 = setValue;
    }
 
    @NotNull
@@ -109,9 +109,9 @@ public final class ProfileHomes {
       return this.home8;
    }
 
-   public final void setHome8(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home8 = <set-?>;
+   public final void setHome8(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home8 = setValue;
    }
 
    @NotNull
@@ -119,9 +119,9 @@ public final class ProfileHomes {
       return this.home9;
    }
 
-   public final void setHome9(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home9 = <set-?>;
+   public final void setHome9(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home9 = setValue;
    }
 
    @NotNull
@@ -129,9 +129,9 @@ public final class ProfileHomes {
       return this.home10;
    }
 
-   public final void setHome10(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.home10 = <set-?>;
+   public final void setHome10(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.home10 = setValue;
    }
 
    @NotNull

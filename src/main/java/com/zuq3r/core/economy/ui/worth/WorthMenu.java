@@ -124,9 +124,9 @@ public final class WorthMenu extends PaginatedMenu {
          return WorthMenu.currentSortType;
       }
 
-      public final void setCurrentSortType(@NotNull WorthSortType <set-?>) {
-         Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-         WorthMenu.currentSortType = <set-?>;
+      public final void setCurrentSortType(@NotNull WorthSortType setValue) {
+         Intrinsics.checkNotNullParameter(setValue, "setValue");
+         WorthMenu.currentSortType = setValue;
       }
 
       // $FF: synthetic method

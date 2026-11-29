@@ -38,16 +38,16 @@ public final class ProgressData {
       return this.currentLevel;
    }
 
-   public final void setCurrentLevel(int <set-?>) {
-      this.currentLevel = <set-?>;
+   public final void setCurrentLevel(int setValue) {
+      this.currentLevel = setValue;
    }
 
    public final double getEarned() {
       return this.earned;
    }
 
-   public final void setEarned(double <set-?>) {
-      this.earned = <set-?>;
+   public final void setEarned(double setValue) {
+      this.earned = setValue;
    }
 
    public final int component1() {

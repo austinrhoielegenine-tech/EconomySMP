@@ -39,9 +39,9 @@ public final class Bounty {
       return this.uuid;
    }
 
-   public final void setUuid(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.uuid = <set-?>;
+   public final void setUuid(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.uuid = setValue;
    }
 
    @NotNull
@@ -49,17 +49,17 @@ public final class Bounty {
       return this.username;
    }
 
-   public final void setUsername(@NotNull String <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.username = <set-?>;
+   public final void setUsername(@NotNull String setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.username = setValue;
    }
 
    public final double getPrice() {
       return this.price;
    }
 
-   public final void setPrice(double <set-?>) {
-      this.price = <set-?>;
+   public final void setPrice(double setValue) {
+      this.price = setValue;
    }
 
    @NotNull

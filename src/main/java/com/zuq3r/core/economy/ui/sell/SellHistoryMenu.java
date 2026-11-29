@@ -65,9 +65,9 @@ public final class SellHistoryMenu extends PaginatedMenu {
       return this.sortState;
    }
 
-   public final void setSortState(@NotNull SortState <set-?>) {
-      Intrinsics.checkNotNullParameter(<set-?>, "<set-?>");
-      this.sortState = <set-?>;
+   public final void setSortState(@NotNull SortState setValue) {
+      Intrinsics.checkNotNullParameter(setValue, "setValue");
+      this.sortState = setValue;
    }
 
    @NotNull
