@@ -354,7 +354,9 @@ public final class EconomyCommand {
                private Object L$0;
 
                public final Object invokeSuspend(Object param1) {
-                  // $FF: Couldn't be decompiled
+                  ResultKt.throwOnFailure(param1);
+                  player.sendMessage(CC.INSTANCE.translate("&cDatabase migration routine is unavailable in this reconstructed command."));
+                  return Unit.INSTANCE;
                }
 
                public final Continuation<Unit> create(Object value, Continuation<?> $completion) {
