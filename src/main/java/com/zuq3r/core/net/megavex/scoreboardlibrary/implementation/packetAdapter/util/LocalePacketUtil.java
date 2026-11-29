@@ -17,14 +17,14 @@ public final class LocalePacketUtil {
       if (!var1.isEmpty()) {
          if (var1.size() == 1) {
             Player var8 = (Player)var1.iterator().next();
-            Object var9 = var2.apply(LocaleProvider.locale(var8));
+            P var9 = var2.apply(LocaleProvider.locale(var8));
             var0.sendPacket(var8, var9);
          } else {
-            HashMap var3 = new HashMap(1);
+            HashMap<Locale, P> var3 = new HashMap<>(1);
 
             for(Player var5 : var1) {
                Locale var6 = LocaleProvider.locale(var5);
-               Object var7 = var3.computeIfAbsent(var6, (var2x) -> var2.apply(var6));
+               P var7 = var3.computeIfAbsent(var6, (var2x) -> var2.apply(var6));
                var0.sendPacket(var5, var7);
             }
 
