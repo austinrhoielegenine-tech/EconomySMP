@@ -65,48 +65,25 @@ public class MojangProfileProvider {
       }
    }
 
-   private JsonObject getJson(String var1) throws Exception {
-      URL var2 = new URL(var1);
-      HttpURLConnection var3 = (HttpURLConnection)var2.openConnection();
-      var3.setConnectTimeout(5000);
-      var3.setReadTimeout(5000);
-      var3.setRequestMethod("GET");
-      var3.setRequestProperty("User-Agent", "SkinAPI/1.3");
-      int var4 = var3.getResponseCode();
-      if (var4 != 204 && var4 != 404) {
-         JsonObject var10;
-         try {
-            Throwable var5 = null;
-            Object var6 = null;
+   private JsonObject getJson(String urlString) throws Exception {
+      HttpURLConnection connection = (HttpURLConnection)new URL(urlString).openConnection();
+      connection.setConnectTimeout(TIMEOUT_MS);
+      connection.setReadTimeout(TIMEOUT_MS);
+      connection.setRequestMethod("GET");
+      connection.setRequestProperty("User-Agent", "SkinAPI/1.3");
 
-            try {
-               InputStreamReader var7 = new InputStreamReader(var3.getInputStream());
-
-               try {
-                  JsonElement var8 = (new JsonParser()).parse(var7);
-                  var10 = var8.isJsonObject() ? var8.getAsJsonObject() : null;
-               } finally {
-                  if (var7 != null) {
-                     var7.close();
-                  }
-
-               }
-            } catch (Throwable var21) {
-               if (var5 == null) {
-                  var5 = var21;
-               } else if (var5 != var21) {
-                  var5.addSuppressed(var21);
-               }
-
-               throw var5;
-            }
-         } finally {
-            var3.disconnect();
+      try {
+         int responseCode = connection.getResponseCode();
+         if (responseCode == 204 || responseCode == 404) {
+            return null;
          }
 
-         return var10;
-      } else {
-         return null;
+         try (InputStreamReader reader = new InputStreamReader(connection.getInputStream())) {
+            JsonElement element = JsonParser.parseReader(reader);
+            return element.isJsonObject() ? element.getAsJsonObject() : null;
+         }
+      } finally {
+         connection.disconnect();
       }
    }
 
