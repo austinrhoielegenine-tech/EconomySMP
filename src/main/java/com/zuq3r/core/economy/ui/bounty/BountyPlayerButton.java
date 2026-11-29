@@ -85,7 +85,7 @@ public final class BountyPlayerButton extends Button {
       Collection $this$toTypedArray$iv = (Collection)lore;
       int $i$f$toTypedArray = 0;
       String[] $this$getButtonItem_u24lambda_u241 = (String[])$this$toTypedArray$iv.toArray(new String[0]);
-      ItemBuilder $this$getButtonItem_u24lambda_u241_88 = var26.addLore((String[])Arrays.copyOf($this$getButtonItem_u24lambda_u241_88, $this$getButtonItem_u24lambda_u241_88.length));
+      ItemBuilder $this$getButtonItem_u24lambda_u241_88 = var26.addLore((String[])Arrays.copyOf($this$getButtonItem_u24lambda_u241, $this$getButtonItem_u24lambda_u241.length));
       $i$f$toTypedArray = 0;
       if (material == Material.PLAYER_HEAD) {
          $this$getButtonItem_u24lambda_u241_88.meta(SkullMeta.class, (a0) -> BountyPlayerButton.getButtonItem$lambda$1$0(uuid, bountyName, a0));

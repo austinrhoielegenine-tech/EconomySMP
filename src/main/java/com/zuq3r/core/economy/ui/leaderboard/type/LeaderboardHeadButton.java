@@ -112,7 +112,7 @@ public final class LeaderboardHeadButton extends Button {
       String lore = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(loreFormat, "{value}", this.value, false, 4, (Object)null), "{position}", String.valueOf(this.position), false, 4, (Object)null), "{type}", displayType, false, 4, (Object)null);
       ItemBuilder var16 = (new ItemBuilder(material)).name(displayName);
       String[] $this$getButtonItem_u24lambda_u240 = new String[]{lore};
-      ItemBuilder $this$getButtonItem_u24lambda_u240_115 = var16.lore($this$getButtonItem_u24lambda_u240_115);
+      ItemBuilder $this$getButtonItem_u24lambda_u240_115 = var16.lore($this$getButtonItem_u24lambda_u240);
       int var10 = 0;
       if (material == Material.PLAYER_HEAD) {
          $this$getButtonItem_u24lambda_u240_115.meta(SkullMeta.class, (a0) -> LeaderboardHeadButton.getButtonItem$lambda$0$0(this, a0));

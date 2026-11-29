@@ -68,8 +68,9 @@ public final class RewardItemButton extends Button {
          int var15 = 0;
          Intrinsics.checkNotNull(enchantmentEntry);
          CharSequence var26 = (CharSequence)enchantmentEntry;
-         String enchantmentName = new String[]{":"};
-         List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var26, enchantmentName, false, 0, 6, (Object)null);
+         String[] enchantmentName_arr70 = new String[]{":"};
+         String enchantmentName;
+         List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var26, enchantmentName_arr70, false, 0, 6, (Object)null);
          if (parts.size() == 2) {
             String var27 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
             Intrinsics.checkNotNullExpressionValue(var27, "toUpperCase(...)");

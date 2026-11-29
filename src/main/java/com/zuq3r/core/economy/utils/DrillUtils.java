@@ -549,8 +549,9 @@ public final class DrillUtils {
          for(String enchStr : (Iterable<String>)(Iterable)enchantStrings) {
             Intrinsics.checkNotNull(enchStr);
             CharSequence var55 = (CharSequence)enchStr;
-            String enchName = new String[]{":"};
-            List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var55, enchName, false, 0, 6, (Object)null);
+            String[] enchName_arr551 = new String[]{":"};
+            String enchName;
+            List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var55, enchName_arr551, false, 0, 6, (Object)null);
             if (parts.size() == 2) {
                String var56 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
                Intrinsics.checkNotNullExpressionValue(var56, "toUpperCase(...)");

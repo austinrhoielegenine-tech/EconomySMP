@@ -59,7 +59,7 @@ final class LeaderboardOwnButton extends Button {
 
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
-      Object var22 = null;
+      int var22 = 0;
       String var21 = null;
       String var24 = null;
       Object displayType = null;
@@ -75,7 +75,7 @@ final class LeaderboardOwnButton extends Button {
          label103: {
             Profile profile = var20;
             buttonSection = this.getMenusConfig().getConfigurationSection("LEADERBOARDS-MENU.TYPE-MENU.BUTTON");
-            switch ($this$indexOfFirst$iv) {
+            switch (this.type) {
                case "moneyMade":
                 var21 = PlayerUtils.INSTANCE.getNicestInteger(profile.getMoneyMade());
                   break label103;

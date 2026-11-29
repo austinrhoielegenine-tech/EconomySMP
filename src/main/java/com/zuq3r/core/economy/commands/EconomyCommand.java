@@ -374,6 +374,7 @@ public final class EconomyCommand {
          ItemStack var10000 = player.getInventory().getItemInMainHand();
          Intrinsics.checkNotNullExpressionValue(var10000, "getItemInMainHand(...)");
          ItemStack item = var10000;
+         String name = item.getType().name();
          if (Intrinsics.areEqual(item.getType().name(), "AIR")) {
             player.sendMessage(CC.INSTANCE.translate("&cHold an item in your hand."));
          } else {

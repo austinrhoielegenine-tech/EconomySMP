@@ -289,7 +289,7 @@ public final class ProfileListener implements Listener {
    )
    public final void onPlayerDeath(@NotNull PlayerDeathEvent event) {
       EntityDamageEvent.DamageCause var23 = null;
-      Object var28 = null;
+      CC var28 = null;
       Intrinsics.checkNotNullParameter(event, "event");
       Player var10000 = event.getEntity();
       Intrinsics.checkNotNullExpressionValue(var10000, "getEntity(...)");

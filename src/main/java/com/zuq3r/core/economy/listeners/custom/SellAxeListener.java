@@ -239,14 +239,14 @@ public final class SellAxeListener implements Listener {
             Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
             Profile var21 = var20.getProfile(var10001);
             if (var21 != null) {
-               $this$all$iv = var21;
+               Profile profile = var21;
                this.processingPlayers.add(player.getUniqueId());
                AsyncSchedulerImplementation $this$sellChestItems_u24lambda_u241 = this.getPlugin().getFoliaScheduler().async();
                var6 = 0;
 
                try {
-                  SellResult sellResult = this.serviceManager.getSellProcessingService().processInventoryContents(inventory, $this$all$iv);
-                  this.serviceManager.getProgressUpdateService().updatePlayerStats($this$all$iv, sellResult.getStatCategoryEarnings());
+                  SellResult sellResult = this.serviceManager.getSellProcessingService().processInventoryContents(inventory, profile);
+                  this.serviceManager.getProgressUpdateService().updatePlayerStats(profile, sellResult.getStatCategoryEarnings());
                   com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                      int label;
 
@@ -256,7 +256,7 @@ public final class SellAxeListener implements Listener {
                            case 0:
                               ResultKt.throwOnFailure($result);
                               ProfileManager var10000 = SellAxeListener.this.getPlugin().getManagerHandler().getProfileManager();
-                              Profile var10001 = $this$all$iv;
+                              Profile var10001 = profile;
                               Continuation var10002 = (Continuation)this;
                               this.label = 1;
                               if (var10000.save(var10001, var10002) == var2) {

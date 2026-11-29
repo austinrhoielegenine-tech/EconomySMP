@@ -167,7 +167,7 @@ public final class TpaCommand {
                   Intrinsics.checkNotNullExpressionValue(var21, "getServer(...)");
                   Server p0_168 = var21;
                   int var14 = 0;
-                  var18 = p0_168.getPlayer(p0_168);
+                  var18 = p0_168.getPlayer(p0_164);
                } else {
                   var18 = null;
                }

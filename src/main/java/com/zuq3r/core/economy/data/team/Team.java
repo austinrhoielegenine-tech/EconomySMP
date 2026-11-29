@@ -207,7 +207,7 @@ public final class Team {
       for(Object element$iv : $this$map$iv) {
          Player player = (Player)element$iv;
          int var16 = 0;
-         Apollo.getPlayerManager().getPlayer(player.getUniqueId()).ifPresent((a0) -> Team.refreshLunarMembers$lambda$1$1(tmp0, a0));
+         Apollo.getPlayerManager().getPlayer(player.getUniqueId()).ifPresent((a0) -> Team.refreshLunarMembers$lambda$1$0(player, teammates, a0));
       }
 
    }

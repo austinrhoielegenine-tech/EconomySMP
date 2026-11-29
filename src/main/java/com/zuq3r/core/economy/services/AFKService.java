@@ -141,7 +141,7 @@ public final class AFKService {
    }
 
    private static final void teleportToAFK$lambda$0(Player $player, Location $location, String $message, TaskImplementation unusedVar) {
-      $player.teleportAsync($location).thenAccept((a0) -> AFKService.teleportToAFK$lambda$0$1(tmp0, a0));
+      $player.teleportAsync($location).thenAccept((a0) -> AFKService.teleportToAFK$lambda$0$0($message, $player, a0));
    }
 
    private static final Unit teleportToAFK$lambda$0$0(String $message, Player $player, Boolean success) {

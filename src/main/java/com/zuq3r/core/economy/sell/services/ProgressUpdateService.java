@@ -84,11 +84,13 @@ public final class ProgressUpdateService {
                   String var38 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(category, "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
                   Intrinsics.checkNotNullExpressionValue(var38, "toLowerCase(...)");
                   CharSequence var39 = (CharSequence)var38;
-                  String formattedMultiplier = new String[]{" "};
-                  String formattedCategory = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var39, formattedMultiplier, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)(x -> ProgressUpdateService.updatePlayerStats$lambda$1(x)), 30, (Object)null);
+                  String[] formattedMultiplier_arr86 = new String[]{" "};
+                  String formattedMultiplier;
+                  String formattedCategory = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var39, formattedMultiplier_arr86, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)(x -> ProgressUpdateService.updatePlayerStats$lambda$1(x)), 30, (Object)null);
                   String var18 = "%.1f";
-                  Iterable $this$map$iv = new Object[]{newMultiplier};
-                  String var40 = String.format(var18, Arrays.copyOf($this$map$iv, ((Object[])$this$map$iv).length));
+                  Object[] $this$map$iv_arr90 = new Object[]{newMultiplier};
+                  Iterable $this$map$iv;
+                  String var40 = String.format(var18, Arrays.copyOf($this$map$iv_arr90, ((Object[])$this$map$iv_arr90).length));
                   Intrinsics.checkNotNullExpressionValue(var40, "format(...)");
                   formattedMultiplier = var40;
                   $this$map$iv = (Iterable)rawMsgList;

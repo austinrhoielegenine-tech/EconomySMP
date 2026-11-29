@@ -106,8 +106,9 @@ public final class MainShopButton extends Button {
          String enchantmentEntry = (String)element$iv;
          int var14 = 0;
          CharSequence var10000 = (CharSequence)enchantmentEntry;
-         String enchantmentName = new String[]{":"};
-         List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var10000, enchantmentName, false, 0, 6, (Object)null);
+         String[] enchantmentName_arr108 = new String[]{":"};
+         String enchantmentName;
+         List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var10000, enchantmentName_arr108, false, 0, 6, (Object)null);
          if (parts.size() == 2) {
             String var45 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
             Intrinsics.checkNotNullExpressionValue(var45, "toUpperCase(...)");
