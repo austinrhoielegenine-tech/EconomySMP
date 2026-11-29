@@ -1,7 +1,7 @@
 package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.objective;
 
 import java.util.Collection;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.Component;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective.ObjectiveDisplaySlot;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective.ObjectiveRenderType;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective.ScoreFormat;

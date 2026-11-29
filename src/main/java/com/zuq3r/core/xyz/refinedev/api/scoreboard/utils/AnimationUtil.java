@@ -3,7 +3,7 @@ package com.zuq3r.core.xyz.refinedev.api.scoreboard.utils;
 import java.util.ArrayList;
 import java.util.List;
 import lombok.Generated;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.Component;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.sidebar.component.animation.CollectionSidebarAnimation;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.sidebar.component.animation.FramedSidebarAnimation;
 import org.bukkit.entity.Player;

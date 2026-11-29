@@ -1,7 +1,7 @@
 package com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective;
 
 import com.google.common.base.Preconditions;
-import com.zuq3r.core.net.kyori.adventure.text.format.NamedTextColor;
+import net.kyori.adventure.text.format.NamedTextColor;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.ApiStatus.NonExtendable;
 

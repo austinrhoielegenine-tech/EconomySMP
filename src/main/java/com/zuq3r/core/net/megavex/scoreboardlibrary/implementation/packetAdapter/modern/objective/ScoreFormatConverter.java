@@ -2,7 +2,7 @@ package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapte
 
 import java.util.Locale;
 import java.util.Optional;
-import com.zuq3r.core.net.kyori.adventure.text.serializer.gson.GsonComponentSerializer;
+import net.kyori.adventure.text.serializer.gson.GsonComponentSerializer;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective.ScoreFormat;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.modern.PacketAccessors;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.modern.RelocatedGson;

@@ -3,7 +3,7 @@ package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapte
 import java.util.Collection;
 import java.util.Collections;
 import java.util.Optional;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.Component;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.ImmutableTeamProperties;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.modern.PacketAccessors;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.modern.PacketAdapterProviderImpl;

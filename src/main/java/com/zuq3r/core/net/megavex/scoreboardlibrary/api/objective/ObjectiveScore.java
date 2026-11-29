@@ -1,8 +1,8 @@
 package com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective;
 
 import java.util.Objects;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
-import com.zuq3r.core.net.kyori.adventure.text.ComponentLike;
+import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.ComponentLike;
 import org.jetbrains.annotations.Nullable;
 
 public final class ObjectiveScore {

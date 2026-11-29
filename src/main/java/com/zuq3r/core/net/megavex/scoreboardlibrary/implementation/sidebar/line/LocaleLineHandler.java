@@ -2,7 +2,7 @@ package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.sidebar.line
 
 import java.util.Collections;
 import java.util.Locale;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.Component;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.commons.LineRenderingStrategy;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.sidebar.AbstractSidebar;
 import org.bukkit.entity.Player;

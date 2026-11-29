@@ -3,7 +3,7 @@ package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapte
 import java.lang.invoke.MethodHandle;
 import java.lang.invoke.MethodHandles;
 import java.lang.reflect.Method;
-import com.zuq3r.core.net.kyori.adventure.text.format.NamedTextColor;
+import net.kyori.adventure.text.format.NamedTextColor;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.util.reflect.ReflectUtil;
 import org.jetbrains.annotations.NotNull;
 

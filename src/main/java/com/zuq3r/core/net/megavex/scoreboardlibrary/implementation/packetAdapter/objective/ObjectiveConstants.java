@@ -1,6 +1,6 @@
 package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.objective;
 
-import com.zuq3r.core.net.kyori.adventure.text.format.NamedTextColor;
+import net.kyori.adventure.text.format.NamedTextColor;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective.ObjectiveDisplaySlot;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.commons.LegacyFormatUtil;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.PropertiesPacketType;

@@ -1,6 +1,6 @@
 package com.zuq3r.core.net.megavex.scoreboardlibrary.api.sidebar.component;
 
-import com.zuq3r.core.net.kyori.adventure.text.ComponentLike;
+import net.kyori.adventure.text.ComponentLike;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective.ScoreFormat;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;

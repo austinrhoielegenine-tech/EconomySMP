@@ -17,7 +17,7 @@ import kotlin.jvm.internal.MutablePropertyReference0Impl;
 import kotlin.jvm.internal.SourceDebugExtension;
 import kotlin.reflect.KMutableProperty0;
 import kotlin.text.StringsKt;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.Component;
 import org.bukkit.Material;
 import org.bukkit.Sound;
 import org.bukkit.configuration.ConfigurationSection;

@@ -1,8 +1,8 @@
 package com.zuq3r.core.xyz.refinedev.api.tablist.adapter;
 
 import java.util.List;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
-import com.zuq3r.core.net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
+import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 import org.bukkit.entity.Player;
 import com.zuq3r.core.xyz.refinedev.api.tablist.setup.TabEntry;
 

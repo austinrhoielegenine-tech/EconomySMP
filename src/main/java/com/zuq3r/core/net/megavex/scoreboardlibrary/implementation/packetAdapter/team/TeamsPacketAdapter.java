@@ -1,6 +1,6 @@
 package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.team;
 
-import com.zuq3r.core.net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.Component;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.ImmutableTeamProperties;
 import org.jetbrains.annotations.NotNull;
 

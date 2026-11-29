@@ -6,11 +6,11 @@ import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;
 import kotlin.jvm.internal.SourceDebugExtension;
 import org.jetbrains.annotations.NotNull;
-import com.zuq3r.core.revxrsal.commands.Lamp;
-import com.zuq3r.core.revxrsal.commands.autocomplete.SuggestionProvider;
-import com.zuq3r.core.revxrsal.commands.autocomplete.SuggestionProviders;
-import com.zuq3r.core.revxrsal.commands.bukkit.BukkitLamp;
-import com.zuq3r.core.revxrsal.commands.bukkit.actor.BukkitCommandActor;
+import revxrsal.commands.Lamp;
+import revxrsal.commands.autocomplete.SuggestionProvider;
+import revxrsal.commands.autocomplete.SuggestionProviders;
+import revxrsal.commands.bukkit.BukkitLamp;
+import revxrsal.commands.bukkit.actor.BukkitCommandActor;
 import com.zuq3r.core.economy.EconomyPlugin;
 import com.zuq3r.core.economy.commands.EconomyCommand;
 import com.zuq3r.core.economy.commands.admin.BountyManagerCommand;
@@ -66,7 +66,7 @@ import com.zuq3r.core.economy.commands.warp.WarpCommand;
    k = 1,
    xi = 48,
    d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005R\u0014\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\b0\u0007X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\t"},
-   d2 = {"Lcom/zuq3r/core/economy/handlers/CommandHandler;", "", "plugin", "Lcom/zuq3r/core/economy/EconomyPlugin;", "<init>", "(Lcom/zuq3r/core/economy/EconomyPlugin;)V", "lamp", "Lcom/zuq3r/core/revxrsal/commands/Lamp;", "Lcom/zuq3r/core/revxrsal/commands/bukkit/actor/BukkitCommandActor;", "Economy"}
+   d2 = {"Lcom/zuq3r/core/economy/handlers/CommandHandler;", "", "plugin", "Lcom/zuq3r/core/economy/EconomyPlugin;", "<init>", "(Lcom/zuq3r/core/economy/EconomyPlugin;)V", "lamp", "Lrevxrsal/commands/Lamp;", "Lrevxrsal/commands/bukkit/actor/BukkitCommandActor;", "Economy"}
 )
 @SourceDebugExtension({"SMAP\nCommandHandler.kt\nKotlin\n*S Kotlin\n*F\n+ 1 CommandHandler.kt\ncom/zuq3r/core/economy/handlers/CommandHandler\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,205:1\n1869#2,2:206\n*S KotlinDebug\n*F\n+ 1 CommandHandler.kt\ncom/zuq3r/core/economy/handlers/CommandHandler\n*L\n202#1:206,2\n*E\n"})
 public final class CommandHandler {

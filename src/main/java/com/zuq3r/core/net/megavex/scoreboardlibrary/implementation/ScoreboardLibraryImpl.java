@@ -48,7 +48,7 @@ public final class ScoreboardLibraryImpl implements ScoreboardLibrary {
       Preconditions.checkNotNull(var1, "plugin");
 
       try {
-         Class.forName("com.zuq3r.core.net.kyori.adventure.Adventure");
+         Class.forName("net.kyori.adventure.Adventure");
       } catch (ClassNotFoundException var5) {
          throw new IllegalStateException("Adventure is not in the classpath");
       }

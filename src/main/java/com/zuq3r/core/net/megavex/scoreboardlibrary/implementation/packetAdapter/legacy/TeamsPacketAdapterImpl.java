@@ -3,8 +3,8 @@ package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapte
 import com.google.common.collect.ImmutableList;
 import java.util.Collection;
 import java.util.Locale;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
-import com.zuq3r.core.net.kyori.adventure.text.format.NamedTextColor;
+import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.format.NamedTextColor;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.commons.LegacyFormatUtil;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.ImmutableTeamProperties;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapter.PropertiesPacketType;

@@ -3,8 +3,8 @@ package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.sidebar.line
 import java.util.Collection;
 import java.util.HashSet;
 import java.util.Set;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
-import com.zuq3r.core.net.kyori.adventure.translation.GlobalTranslator;
+import net.kyori.adventure.text.Component;
+import net.kyori.adventure.translation.GlobalTranslator;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.commons.LineRenderingStrategy;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.sidebar.line.locale.LegacyLocaleLine;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.sidebar.line.locale.LocaleLine;

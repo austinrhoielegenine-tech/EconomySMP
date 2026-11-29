@@ -1,8 +1,8 @@
 package com.zuq3r.core.xyz.refinedev.api.scoreboard.utils;
 
 import lombok.Generated;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
-import com.zuq3r.core.net.kyori.adventure.text.minimessage.MiniMessage;
+import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.minimessage.MiniMessage;
 import org.bukkit.Bukkit;
 
 public final class ColorUtil {

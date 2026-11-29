@@ -2,8 +2,8 @@ package com.zuq3r.core.net.megavex.scoreboardlibrary.api.sidebar;
 
 import java.util.Collection;
 import java.util.Locale;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
-import com.zuq3r.core.net.kyori.adventure.text.ComponentLike;
+import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.ComponentLike;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective.ScoreFormat;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;

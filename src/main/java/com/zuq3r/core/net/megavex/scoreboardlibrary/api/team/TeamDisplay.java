@@ -1,9 +1,9 @@
 package com.zuq3r.core.net.megavex.scoreboardlibrary.api.team;
 
 import java.util.Collection;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
-import com.zuq3r.core.net.kyori.adventure.text.ComponentLike;
-import com.zuq3r.core.net.kyori.adventure.text.format.NamedTextColor;
+import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.ComponentLike;
+import net.kyori.adventure.text.format.NamedTextColor;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.team.enums.CollisionRule;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.team.enums.NameTagVisibility;
 import org.jetbrains.annotations.NotNull;

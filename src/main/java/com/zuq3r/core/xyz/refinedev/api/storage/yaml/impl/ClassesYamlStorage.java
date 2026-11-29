@@ -11,7 +11,7 @@ import com.zuq3r.core.xyz.refinedev.api.storage.annotations.Create;
 import com.zuq3r.core.xyz.refinedev.api.storage.annotations.Ignore;
 import com.zuq3r.core.xyz.refinedev.api.storage.utils.ReflectionUtils;
 import com.zuq3r.core.xyz.refinedev.api.storage.yaml.YamlStorage;
-import com.zuq3r.core.xyz.refinedev.libs.org.simpleyaml.configuration.ConfigurationSection;
+import org.simpleyaml.configuration.ConfigurationSection;
 
 public abstract class ClassesYamlStorage extends YamlStorage {
    protected static final Logger LOGGER = LogManager.getLogger(ClassesYamlStorage.class);

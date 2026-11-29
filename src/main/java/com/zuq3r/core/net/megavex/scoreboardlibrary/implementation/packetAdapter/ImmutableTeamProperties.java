@@ -2,7 +2,7 @@ package com.zuq3r.core.net.megavex.scoreboardlibrary.implementation.packetAdapte
 
 import com.google.common.collect.ImmutableList;
 import java.util.Collection;
-import com.zuq3r.core.net.kyori.adventure.text.format.NamedTextColor;
+import net.kyori.adventure.text.format.NamedTextColor;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.team.enums.CollisionRule;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.team.enums.NameTagVisibility;
 import org.jetbrains.annotations.NotNull;

@@ -1,8 +1,8 @@
 package com.zuq3r.core.net.megavex.scoreboardlibrary.api.sidebar.component;
 
 import com.google.common.base.Preconditions;
-import com.zuq3r.core.net.kyori.adventure.text.Component;
-import com.zuq3r.core.net.kyori.adventure.text.ComponentLike;
+import net.kyori.adventure.text.Component;
+import net.kyori.adventure.text.ComponentLike;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.objective.ScoreFormat;
 import com.zuq3r.core.net.megavex.scoreboardlibrary.api.sidebar.Sidebar;
 import org.jetbrains.annotations.NotNull;

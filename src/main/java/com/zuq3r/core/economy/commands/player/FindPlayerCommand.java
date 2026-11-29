@@ -10,7 +10,7 @@ import org.bukkit.Location;
 import org.bukkit.World.Environment;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
-import com.zuq3r.core.revxrsal.commands.annotation.Command;
+import revxrsal.commands.annotation.Command;
 import com.zuq3r.core.economy.EconomyPlugin;
 import com.zuq3r.core.economy.data.cuboid.Cuboid;
 import com.zuq3r.core.economy.managers.CuboidManager;
