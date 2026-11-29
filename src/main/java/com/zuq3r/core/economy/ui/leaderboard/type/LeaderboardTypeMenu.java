@@ -42,8 +42,8 @@ public final class LeaderboardTypeMenu extends PaginatedMenu {
       super();
       Intrinsics.checkNotNullParameter(type, "type");
       this.type = type;
-      this.leaderboardManager$delegate = LazyKt.lazy(LeaderboardTypeMenu::leaderboardManager_delegate$lambda$0);
-      this.menusConfig$delegate = LazyKt.lazy(LeaderboardTypeMenu::menusConfig_delegate$lambda$0);
+      this.leaderboardManager$delegate = LazyKt.lazy(() -> LeaderboardTypeMenu.leaderboardManager_delegate$lambda$0(this));
+      this.menusConfig$delegate = LazyKt.lazy(() -> LeaderboardTypeMenu.menusConfig_delegate$lambda$0(this));
    }
 
    private final LeaderboardManager getLeaderboardManager() {

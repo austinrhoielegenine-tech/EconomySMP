@@ -94,7 +94,7 @@ public final class TpaManager {
 
          player.sendMessage(var30.translate(var35));
       } else {
-         Object var10000 = this.tpaInvites.computeIfAbsent(target.getUniqueId(), TpaManager::addTpaInvite$lambda$1);
+         Object var10000 = this.tpaInvites.computeIfAbsent(target.getUniqueId(), (a0) -> TpaManager.addTpaInvite$lambda$1(tmp0, a0));
          Intrinsics.checkNotNullExpressionValue(var10000, "computeIfAbsent(...)");
          List invites = (List)var10000;
          if (invites.contains(player.getUniqueId())) {
@@ -109,7 +109,7 @@ public final class TpaManager {
                UUID var10001 = player.getUniqueId();
                Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
                invites.add(var10001);
-               var10000 = this.sentTpaInvites.computeIfAbsent(player.getUniqueId(), TpaManager::addTpaInvite$lambda$3);
+               var10000 = this.sentTpaInvites.computeIfAbsent(player.getUniqueId(), (a0) -> TpaManager.addTpaInvite$lambda$3(tmp0, a0));
                Intrinsics.checkNotNullExpressionValue(var10000, "computeIfAbsent(...)");
                List sent = (List)var10000;
                var10001 = target.getUniqueId();
@@ -136,7 +136,7 @@ public final class TpaManager {
             boolean inDuelsWorld = StringsKt.contains((CharSequence)var19, (CharSequence)"duels", true);
             boolean inCombat = this.getPlugin().getManagerHandler().getCombatManager().isInCombat(target);
             if (tpAutoEnabled && !inDuelsWorld && !inCombat) {
-               this.getPlugin().getManagerHandler().getTeleportManager().addTeleport(player, TpaManager::addTpaInvite$lambda$4, "TPA", 0L, TpaManager::addTpaInvite$lambda$5);
+               this.getPlugin().getManagerHandler().getTeleportManager().addTeleport(player, () -> TpaManager.addTpaInvite$lambda$4(target), "TPA", 0L, () -> TpaManager.addTpaInvite$lambda$5(target));
                CC var27 = CC.INSTANCE;
                String var32 = this.config.getString("YOUR-REQUEST-ACCEPTED", "&a{player} ʜᴀѕ ᴀᴄᴄᴇᴘᴛᴇᴅ ʏᴏᴜʀ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ.");
                Intrinsics.checkNotNull(var32);
@@ -206,7 +206,7 @@ public final class TpaManager {
 
          player.sendMessage(var19.translate(var22));
       } else {
-         Object var10000 = this.tpaHereInvites.computeIfAbsent(target.getUniqueId(), TpaManager::addTpaHereInvite$lambda$1);
+         Object var10000 = this.tpaHereInvites.computeIfAbsent(target.getUniqueId(), (a0) -> TpaManager.addTpaHereInvite$lambda$1(tmp0, a0));
          Intrinsics.checkNotNullExpressionValue(var10000, "computeIfAbsent(...)");
          List invites = (List)var10000;
          if (invites.contains(player.getUniqueId())) {
@@ -220,7 +220,7 @@ public final class TpaManager {
             UUID var10001 = player.getUniqueId();
             Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
             invites.add(var10001);
-            var10000 = this.sentTpaHereInvites.computeIfAbsent(player.getUniqueId(), TpaManager::addTpaHereInvite$lambda$3);
+            var10000 = this.sentTpaHereInvites.computeIfAbsent(player.getUniqueId(), (a0) -> TpaManager.addTpaHereInvite$lambda$3(tmp0, a0));
             Intrinsics.checkNotNullExpressionValue(var10000, "computeIfAbsent(...)");
             List sent = (List)var10000;
             var10001 = target.getUniqueId();
@@ -303,7 +303,7 @@ public final class TpaManager {
             this.sentTpaInvites.remove(target.getUniqueId());
          }
 
-         this.getPlugin().getManagerHandler().getTeleportManager().addTeleport(target, TpaManager::acceptTpaInvite$lambda$0, "TPA", 0L, TpaManager::acceptTpaInvite$lambda$1);
+         this.getPlugin().getManagerHandler().getTeleportManager().addTeleport(target, () -> TpaManager.acceptTpaInvite$lambda$0(player), "TPA", 0L, () -> TpaManager.acceptTpaInvite$lambda$1(player));
          CC var10001 = CC.INSTANCE;
          String var10002 = this.config.getString("ACCEPTED", "&aʏᴏᴜ ʜᴀᴠᴇ ᴀᴄᴄᴇᴘᴛᴇᴅ ᴛʜᴇ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a{player}.");
          Intrinsics.checkNotNull(var10002);
@@ -353,7 +353,7 @@ public final class TpaManager {
             this.sentTpaHereInvites.remove(target.getUniqueId());
          }
 
-         this.getPlugin().getManagerHandler().getTeleportManager().addTeleport(player, TpaManager::acceptTpaHereInvite$lambda$0, "TPA", 0L, TpaManager::acceptTpaHereInvite$lambda$1);
+         this.getPlugin().getManagerHandler().getTeleportManager().addTeleport(player, () -> TpaManager.acceptTpaHereInvite$lambda$0(target), "TPA", 0L, () -> TpaManager.acceptTpaHereInvite$lambda$1(target));
          CC var10001 = CC.INSTANCE;
          String var10002 = this.config.getString("ACCEPTED-HERE", "&aʏᴏᴜ ʜᴀᴠᴇ ᴀᴄᴄᴇᴘᴛᴇᴅ ᴛʜᴇ ᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a{player}.");
          Intrinsics.checkNotNull(var10002);

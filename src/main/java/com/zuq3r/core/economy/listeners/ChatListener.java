@@ -124,7 +124,7 @@ public final class ChatListener implements Listener {
                   }
 
                   List hoverLore = (List)var32;
-                  String it = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)hoverLore, (CharSequence)"\n", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, ChatListener::onPlayerChat$lambda$1, 30, (Object)null);
+                  String it = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)hoverLore, (CharSequence)"\n", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (a0) -> ChatListener.onPlayerChat$lambda$1(prefix, player, profile, this, a0), 30, (Object)null);
                   int var16 = 0;
                   TextComponent var33 = this.legacySerializer.deserialize(it);
                   Intrinsics.checkNotNullExpressionValue(var33, "let(...)");
@@ -148,7 +148,7 @@ public final class ChatListener implements Listener {
                   Intrinsics.checkNotNullExpressionValue(var36, "clickEvent(...)");
                   TextComponent finalComponent = (TextComponent)var36;
                   event.getRecipients().clear();
-                  this.getPlugin().getFoliaScheduler().global().run(ChatListener::onPlayerChat$lambda$3);
+                  this.getPlugin().getFoliaScheduler().global().run((a0) -> ChatListener.onPlayerChat$lambda$3(finalComponent, a0));
                }
             }
          }

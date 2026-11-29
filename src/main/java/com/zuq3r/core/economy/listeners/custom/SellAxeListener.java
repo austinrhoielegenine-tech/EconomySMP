@@ -274,9 +274,9 @@ public final class SellAxeListener implements Listener {
                      }
                   }, 3, (Object)null);
                   double finalTotalWorth = sellResult.getTotalWorth();
-                  TaskImplementation var17 = this.getPlugin().getFoliaScheduler().entity((Entity)player).run(SellAxeListener::sellChestItems$lambda$1$0);
+                  TaskImplementation var17 = this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> SellAxeListener.sellChestItems$lambda$1$0(finalTotalWorth, this, sellResult, inventory, player, profile, a0));
                } catch (Exception e) {
-                  TaskImplementation sellResult = this.getPlugin().getFoliaScheduler().entity((Entity)player).run(SellAxeListener::sellChestItems$lambda$1$1);
+                  TaskImplementation sellResult = this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> SellAxeListener.sellChestItems$lambda$1$1(this, player, inventory, e, a0));
                }
 
             }

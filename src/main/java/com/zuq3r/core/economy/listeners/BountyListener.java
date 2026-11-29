@@ -43,7 +43,7 @@ public final class BountyListener implements Listener {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(BountyListener::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy bountyManager$delegate = LazyKt.lazy(BountyListener::bountyManager_delegate$lambda$0);
+   private final Lazy bountyManager$delegate = LazyKt.lazy(() -> BountyListener.bountyManager_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

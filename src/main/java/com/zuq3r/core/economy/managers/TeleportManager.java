@@ -65,7 +65,7 @@ public final class TeleportManager {
       Intrinsics.checkNotNullParameter(location, "location");
       Intrinsics.checkNotNullParameter(type, "type");
       Intrinsics.checkNotNullParameter(validator, "validator");
-      this.addTeleport(player, TeleportManager::addTeleport$lambda$1, type, cooldownSeconds, validator);
+      this.addTeleport(player, () -> TeleportManager.addTeleport$lambda$1(location), type, cooldownSeconds, validator);
    }
 
    // $FF: synthetic method
@@ -197,7 +197,7 @@ public final class TeleportManager {
                   countdown.element = var10001;
                }
 
-               TaskImplementation var30 = this.getPlugin().getFoliaScheduler().global().runAtFixedRate(TeleportManager::addTeleport$lambda$5, 1L, 20L);
+               TaskImplementation var30 = this.getPlugin().getFoliaScheduler().global().runAtFixedRate((a0) -> TeleportManager.addTeleport$lambda$5(player, this, uuid, countdown, locationProvider, validator, cooldownSeconds, type, a0), 1L, 20L);
                Intrinsics.checkNotNullExpressionValue(var30, "runAtFixedRate(...)");
                TaskImplementation task = var30;
                ((Map)this.tasks).put(uuid, task);
@@ -238,7 +238,7 @@ public final class TeleportManager {
    }
 
    private final boolean cancelTeleport(UUID uuid) {
-      return this.tasks.computeIfPresent(uuid, TeleportManager::cancelTeleport$lambda$1) != null;
+      return this.tasks.computeIfPresent(uuid, (a0, a1) -> TeleportManager.cancelTeleport$lambda$1(tmp0, a0, a1)) != null;
    }
 
    private final String getMessage(String key, Pair<String, String>... replacements) {
@@ -293,7 +293,7 @@ public final class TeleportManager {
                return;
             }
 
-            this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run(TeleportManager::addTeleport$lambda$5$0);
+            this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run((a0) -> TeleportManager.addTeleport$lambda$5$0(player, destination, this, cooldownSeconds, type, a0));
             this$0.tasks.remove($uuid);
             it.cancel();
          } else {

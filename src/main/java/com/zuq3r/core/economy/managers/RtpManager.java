@@ -43,9 +43,9 @@ public final class RtpManager {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(RtpManager::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy config$delegate = LazyKt.lazy(RtpManager::config_delegate$lambda$0);
+   private final Lazy config$delegate = LazyKt.lazy(() -> RtpManager.config_delegate$lambda$0(this));
    @NotNull
-   private final Lazy teleportManager$delegate = LazyKt.lazy(RtpManager::teleportManager_delegate$lambda$0);
+   private final Lazy teleportManager$delegate = LazyKt.lazy(() -> RtpManager.teleportManager_delegate$lambda$0(this));
    @NotNull
    private final AtomicInteger activeRtpCount = new AtomicInteger(0);
    @NotNull
@@ -170,7 +170,7 @@ public final class RtpManager {
    private final void attemptTeleport(Player player, int attempt, World world) {
       int maxAttempts = this.getConfig().getConfig().getInt("SETTINGS.MAX-ATTEMPTS", 16);
       if (attempt >= maxAttempts) {
-         this.getPlugin().getFoliaScheduler().entity((Entity)player).run(RtpManager::attemptTeleport$lambda$0);
+         this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> RtpManager.attemptTeleport$lambda$0(player, this, maxAttempts, a0));
       } else {
          ConfigurationSection worldSettings = this.getConfig().getConfig().getConfigurationSection("WORLD-SETTINGS." + world.getName());
          int var10000;
@@ -211,7 +211,7 @@ public final class RtpManager {
          Pair yRange = var17;
          int chunkX = x >> 4;
          int chunkZ = z >> 4;
-         world.getChunkAtAsync(chunkX, chunkZ, true).thenAccept(RtpManager::attemptTeleport$lambda$2);
+         world.getChunkAtAsync(chunkX, chunkZ, true).thenAccept((a0) -> RtpManager.attemptTeleport$lambda$2(tmp0, a0));
       }
    }
 
@@ -297,7 +297,7 @@ public final class RtpManager {
          Location location = new Location($world, (double)$x + (double)0.5F, (double)y, (double)$z + (double)0.5F);
          Pair safetyResult = RTPUtils.INSTANCE.checkSafety(location);
          if ((Boolean)safetyResult.getFirst()) {
-            this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run(RtpManager::attemptTeleport$lambda$1$0);
+            this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run((a0) -> RtpManager.attemptTeleport$lambda$1$0(this, location, player, world, a0));
          } else {
             this$0.getPlugin().getCUY().getLogger().info("Location rejected (attempt " + $attempt + "): X:" + $x + " Y:" + y + " Z:" + $z + " - Reason: " + safetyResult.getSecond());
             this$0.attemptTeleport($player, $attempt + 1, $world);

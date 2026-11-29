@@ -48,7 +48,7 @@ public final class TeamManagerCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(TeamManagerCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy teamManager$delegate = LazyKt.lazy(TeamManagerCommand::teamManager_delegate$lambda$0);
+   private final Lazy teamManager$delegate = LazyKt.lazy(() -> TeamManagerCommand.teamManager_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

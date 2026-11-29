@@ -49,9 +49,9 @@ public final class MoneyManagerCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(MoneyManagerCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy economyManager$delegate = LazyKt.lazy(MoneyManagerCommand::economyManager_delegate$lambda$0);
+   private final Lazy economyManager$delegate = LazyKt.lazy(() -> MoneyManagerCommand.economyManager_delegate$lambda$0(this));
    @NotNull
-   private final Lazy profileManager$delegate = LazyKt.lazy(MoneyManagerCommand::profileManager_delegate$lambda$0);
+   private final Lazy profileManager$delegate = LazyKt.lazy(() -> MoneyManagerCommand.profileManager_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;
@@ -310,7 +310,7 @@ public final class MoneyManagerCommand {
    }
 
    private final Object getPlayerSafely(final CommandSender sender, final String playerName, Continuation<? super OfflinePlayer> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<OfflinePlayer>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<OfflinePlayer>((Continuation)null) {
          Object L$0;
          Object L$1;
          int label;

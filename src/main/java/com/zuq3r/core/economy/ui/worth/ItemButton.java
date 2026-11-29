@@ -55,7 +55,7 @@ public final class ItemButton extends Button {
       this.cachedName = cachedName;
       this.enchants = enchants;
       this.potionType = potionType;
-      this.cachedItem$delegate = LazyKt.lazy(ItemButton::cachedItem_delegate$lambda$0);
+      this.cachedItem$delegate = LazyKt.lazy(() -> ItemButton.cachedItem_delegate$lambda$0(this));
    }
 
    // $FF: synthetic method

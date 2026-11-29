@@ -37,7 +37,7 @@ import com.zuq3r.core.economy.utils.menu.Menu;
 @SourceDebugExtension({"SMAP\nRtpMenu.kt\nKotlin\n*S Kotlin\n*F\n+ 1 RtpMenu.kt\ncom/zuq3r/core/economy/ui/rtp/RtpMenu\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,100:1\n1869#2,2:101\n*S KotlinDebug\n*F\n+ 1 RtpMenu.kt\ncom/zuq3r/core/economy/ui/rtp/RtpMenu\n*L\n32#1:101,2\n*E\n"})
 public final class RtpMenu extends Menu {
    @NotNull
-   private final Lazy config$delegate = LazyKt.lazy(RtpMenu::config_delegate$lambda$0);
+   private final Lazy config$delegate = LazyKt.lazy(() -> RtpMenu.config_delegate$lambda$0(this));
 
    public RtpMenu() {
       this.setPlaceholder(this.getConfig().getBoolean("RTP-MENU.PLACEHOLDER", true));

@@ -59,7 +59,7 @@ public final class ShardsEverywhereService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().global().runAtFixedRate(ShardsEverywhereService::init$lambda$0, 20L, (long)(20 * this.time * 60));
+      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> ShardsEverywhereService.init$lambda$0(this, a0), 20L, (long)(20 * this.time * 60));
    }
 
    private final void shards() {

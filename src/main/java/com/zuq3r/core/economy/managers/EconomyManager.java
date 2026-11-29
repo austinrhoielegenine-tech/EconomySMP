@@ -36,7 +36,7 @@ public final class EconomyManager {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(EconomyManager::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy profileManager$delegate = LazyKt.lazy(EconomyManager::profileManager_delegate$lambda$0);
+   private final Lazy profileManager$delegate = LazyKt.lazy(() -> EconomyManager.profileManager_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;
@@ -54,22 +54,22 @@ public final class EconomyManager {
 
    @Nullable
    public final Object addMoney(@NotNull OfflinePlayer player, double amount, @NotNull Continuation<? super Boolean> $completion) {
-      return amount <= (double)0.0F ? Boxing.boxBoolean(false) : this.modifyMoney(player, EconomyManager::addMoney$lambda$0, $completion);
+      return amount <= (double)0.0F ? Boxing.boxBoolean(false) : this.modifyMoney(player, (a0) -> EconomyManager.addMoney$lambda$0(amount, a0), $completion);
    }
 
    @Nullable
    public final Object removeMoney(@NotNull OfflinePlayer player, double amount, @NotNull Continuation<? super Boolean> $completion) {
-      return amount <= (double)0.0F ? Boxing.boxBoolean(false) : this.modifyMoney(player, EconomyManager::removeMoney$lambda$0, $completion);
+      return amount <= (double)0.0F ? Boxing.boxBoolean(false) : this.modifyMoney(player, (a0) -> EconomyManager.removeMoney$lambda$0(amount, a0), $completion);
    }
 
    @Nullable
    public final Object setMoney(@NotNull OfflinePlayer player, double amount, @NotNull Continuation<? super Boolean> $completion) {
-      return amount < (double)0.0F ? Boxing.boxBoolean(false) : this.modifyMoney(player, EconomyManager::setMoney$lambda$0, $completion);
+      return amount < (double)0.0F ? Boxing.boxBoolean(false) : this.modifyMoney(player, (a0) -> EconomyManager.setMoney$lambda$0(amount, a0), $completion);
    }
 
    @Nullable
    public final Object getMoney(@NotNull final OfflinePlayer player, @NotNull Continuation<? super Double> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Double>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Double>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -116,7 +116,7 @@ public final class EconomyManager {
    }
 
    private final Object modifyMoney(final OfflinePlayer player, final Function1<? super Double, Double> operation, Continuation<? super Boolean> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Boolean>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Boolean>((Continuation)null) {
          Object L$0;
          double D$0;
          int label;

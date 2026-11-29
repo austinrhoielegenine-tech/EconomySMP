@@ -58,7 +58,7 @@ public final class ShardManagerCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(ShardManagerCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy profileManager$delegate = LazyKt.lazy(ShardManagerCommand::profileManager_delegate$lambda$0);
+   private final Lazy profileManager$delegate = LazyKt.lazy(() -> ShardManagerCommand.profileManager_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

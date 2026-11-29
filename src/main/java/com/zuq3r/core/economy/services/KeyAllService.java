@@ -86,7 +86,7 @@ public final class KeyAllService {
          for(Object element$iv : $this$forEach$iv) {
             Player player = (Player)element$iv;
             int var14 = 0;
-            INSTANCE.getPlugin().getFoliaScheduler().entity((Entity)player).run(KeyAllService::update$lambda$1$0);
+            INSTANCE.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> KeyAllService.update$lambda$1$0(messages, player, a0));
          }
 
       }

@@ -69,7 +69,7 @@ public final class MongoAdapter implements DatabaseAdapter {
    @Nullable
    public Object loadProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
       DebugUtils.INSTANCE.logDebug("MONGO", "Querying profile for " + uuid);
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
          int label;
          // $FF: synthetic field
          private Object L$0;
@@ -337,7 +337,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object loadStatsOnly(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -395,7 +395,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object playerExistsByUsername(@NotNull final String username, @NotNull Continuation<? super UUID> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UUID>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UUID>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -517,7 +517,7 @@ public final class MongoAdapter implements DatabaseAdapter {
       ((Map)$this$saveProfile_u24lambda_u240).put("settings", $this$saveProfile_u24lambda_u241);
       ((Map)$this$saveProfile_u24lambda_u240).put("sellHistory", $this$saveProfile_u24lambda_u242);
       ((Map)$this$saveProfile_u24lambda_u240).put("progress", $this$saveProfile_u24lambda_u243);
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -536,7 +536,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -588,7 +588,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object getRank(@NotNull final UUID uuid, @NotNull final String field, @NotNull Continuation<? super Integer> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Integer>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Integer>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -740,7 +740,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
       var17 = (List)destination$iv$iv;
       $this$saveTeam_u24lambda_u240.append(var8, var17);
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -759,7 +759,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteTeam(@NotNull final String id, @NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -793,7 +793,7 @@ public final class MongoAdapter implements DatabaseAdapter {
       int var6 = 0;
       $this$saveWarp_u24lambda_u240.append("name", warp.getName());
       $this$saveWarp_u24lambda_u240.append("location", warp.getLocation());
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -812,7 +812,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteWarp(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -835,7 +835,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @NotNull
    public List<Bounty> loadAllBounties() {
-      MongoIterable var10000 = this.handler.getBountyCollection().find().map(MongoAdapter::loadAllBounties$lambda$0);
+      MongoIterable var10000 = this.handler.getBountyCollection().find().map((a0) -> MongoAdapter.loadAllBounties$lambda$0(this, a0));
       Intrinsics.checkNotNullExpressionValue(var10000, "map(...)");
       return CollectionsKt.toList((Iterable)var10000);
    }
@@ -847,7 +847,7 @@ public final class MongoAdapter implements DatabaseAdapter {
       $this$saveBounty_u24lambda_u240.append("id", bounty.getId());
       $this$saveBounty_u24lambda_u240.append("uuid", bounty.getUuid());
       $this$saveBounty_u24lambda_u240.append("price", Boxing.boxDouble(bounty.getPrice()));
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -866,7 +866,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteBounty(@NotNull final String id, @NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -901,7 +901,7 @@ public final class MongoAdapter implements DatabaseAdapter {
       $this$saveCuboid_u24lambda_u240.append("name", cuboid.getName());
       $this$saveCuboid_u24lambda_u240.append("pos1", cuboid.getPos1());
       $this$saveCuboid_u24lambda_u240.append("pos2", cuboid.getPos2());
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -920,7 +920,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteCuboid(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -956,7 +956,7 @@ public final class MongoAdapter implements DatabaseAdapter {
       $this$saveBooster_u24lambda_u240.append("active", Boxing.boxBoolean(booster.getActive()));
       $this$saveBooster_u24lambda_u240.append("end", Boxing.boxLong(booster.getEnd()));
       $this$saveBooster_u24lambda_u240.append("multiplier", Boxing.boxInt(booster.getMultiplier()));
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -975,7 +975,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteBooster(@NotNull final UUID uuid, @NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -1011,7 +1011,7 @@ public final class MongoAdapter implements DatabaseAdapter {
       $this$savePortal_u24lambda_u240.append("pos1", portal.getPos1());
       $this$savePortal_u24lambda_u240.append("pos2", portal.getPos2());
       $this$savePortal_u24lambda_u240.append("destination", portal.getDestination());
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -1030,7 +1030,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deletePortal(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<DeleteResult>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -1053,7 +1053,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeProfiles(@NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -1073,7 +1073,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeTeams(@NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -1093,7 +1093,7 @@ public final class MongoAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeBounties(@NotNull Continuation<? super Unit> $completion) {
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {

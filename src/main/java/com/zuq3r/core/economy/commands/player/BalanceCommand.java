@@ -56,7 +56,7 @@ public final class BalanceCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(BalanceCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy economyManager$delegate = LazyKt.lazy(BalanceCommand::economyManager_delegate$lambda$0);
+   private final Lazy economyManager$delegate = LazyKt.lazy(() -> BalanceCommand.economyManager_delegate$lambda$0(this));
    @NotNull
    private final ConfigurationSection config;
 

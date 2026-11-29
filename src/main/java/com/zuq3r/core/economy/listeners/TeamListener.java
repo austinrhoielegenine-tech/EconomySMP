@@ -57,9 +57,9 @@ public final class TeamListener implements Listener {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(TeamListener::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy teamManager$delegate = LazyKt.lazy(TeamListener::teamManager_delegate$lambda$0);
+   private final Lazy teamManager$delegate = LazyKt.lazy(() -> TeamListener.teamManager_delegate$lambda$0(this));
    @NotNull
-   private final Lazy combatManager$delegate = LazyKt.lazy(TeamListener::combatManager_delegate$lambda$0);
+   private final Lazy combatManager$delegate = LazyKt.lazy(() -> TeamListener.combatManager_delegate$lambda$0(this));
    @NotNull
    private final Map<UUID, SourceRecord> crystalSources = (Map)(new LinkedHashMap());
    @NotNull

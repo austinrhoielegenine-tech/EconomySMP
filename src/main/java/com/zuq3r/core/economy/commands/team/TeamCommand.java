@@ -48,7 +48,7 @@ public final class TeamCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(TeamCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy teamManager$delegate = LazyKt.lazy(TeamCommand::teamManager_delegate$lambda$0);
+   private final Lazy teamManager$delegate = LazyKt.lazy(() -> TeamCommand.teamManager_delegate$lambda$0(this));
    @NotNull
    private final ConfigurationSection config;
 

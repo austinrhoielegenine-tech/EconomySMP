@@ -39,7 +39,7 @@ public final class LeaderboardService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().global().runAtFixedRate(LeaderboardService::init$lambda$0, 20L, (long)(20 * this.time * 60));
+      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> LeaderboardService.init$lambda$0(this, a0), 20L, (long)(20 * this.time * 60));
    }
 
    private final void update() {

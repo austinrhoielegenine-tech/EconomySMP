@@ -138,7 +138,7 @@ public final class CombatManager {
       Intrinsics.checkNotNullExpressionValue(var10000, "getUniqueId(...)");
       UUID uuid = var10000;
       this.cancelBar(uuid);
-      TaskImplementation var6 = this.getPlugin().getFoliaScheduler().global().runAtFixedRate(CombatManager::updateCombatBar$lambda$0, 1L, 20L);
+      TaskImplementation var6 = this.getPlugin().getFoliaScheduler().global().runAtFixedRate((a0) -> CombatManager.updateCombatBar$lambda$0(player, this, uuid, endTime, a0), 1L, 20L);
       Intrinsics.checkNotNullExpressionValue(var6, "runAtFixedRate(...)");
       TaskImplementation task = var6;
       ((Map)this.tasks).put(uuid, task);

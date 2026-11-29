@@ -34,7 +34,7 @@ public final class BountyManagerCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(BountyManagerCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy bountyManager$delegate = LazyKt.lazy(BountyManagerCommand::bountyManager_delegate$lambda$0);
+   private final Lazy bountyManager$delegate = LazyKt.lazy(() -> BountyManagerCommand.bountyManager_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

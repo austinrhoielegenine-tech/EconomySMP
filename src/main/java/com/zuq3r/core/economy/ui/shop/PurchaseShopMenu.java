@@ -110,7 +110,7 @@ public final class PurchaseShopMenu extends Menu {
    public Map<Integer, Button> getButtons(@NotNull Player player) {
       Intrinsics.checkNotNullParameter(player, "player");
       Map buttons = (Map)(new LinkedHashMap());
-      buttons.put(this.buttonsConfig.getInt("MAIN.SLOT"), new MainShopButton(this.displayName, this.price, (Function0)(new MutablePropertyReference0Impl(this) {
+      buttons.put(this.buttonsConfig.getInt("MAIN.SLOT"), new MainShopButton(this.displayName, this.price, (Function0)(new com.zuq3r.core.economy.utils.MutableProp(this) {
          public Object get() {
             return ((PurchaseShopMenu)this.receiver).quantity;
          }
@@ -128,7 +128,7 @@ public final class PurchaseShopMenu extends Menu {
          Integer var10001 = addButtons.getInt("ADD_1.SLOT");
          String var10004 = addButtons.getString("ADD_1.NAME");
          Intrinsics.checkNotNull(var10004);
-         buttons.put(var10001, new AddShopButton(var10004, addButtons.getInt("ADD_1.INCREMENT"), (KMutableProperty0)(new MutablePropertyReference0Impl(this) {
+         buttons.put(var10001, new AddShopButton(var10004, addButtons.getInt("ADD_1.INCREMENT"), (KMutableProperty0)(new com.zuq3r.core.economy.utils.MutableProp(this) {
             public Object get() {
                return ((PurchaseShopMenu)this.receiver).quantity;
             }
@@ -140,7 +140,7 @@ public final class PurchaseShopMenu extends Menu {
          var10001 = addButtons.getInt("ADD_10.SLOT");
          var10004 = addButtons.getString("ADD_10.NAME");
          Intrinsics.checkNotNull(var10004);
-         buttons.put(var10001, new AddShopButton(var10004, addButtons.getInt("ADD_10.INCREMENT"), (KMutableProperty0)(new MutablePropertyReference0Impl(this) {
+         buttons.put(var10001, new AddShopButton(var10004, addButtons.getInt("ADD_10.INCREMENT"), (KMutableProperty0)(new com.zuq3r.core.economy.utils.MutableProp(this) {
             public Object get() {
                return ((PurchaseShopMenu)this.receiver).quantity;
             }
@@ -152,7 +152,7 @@ public final class PurchaseShopMenu extends Menu {
          var10001 = addButtons.getInt("SET_64.SLOT");
          var10004 = addButtons.getString("SET_64.NAME");
          Intrinsics.checkNotNull(var10004);
-         buttons.put(var10001, new AddShopButton(var10004, addButtons.getInt("SET_64.INCREMENT"), (KMutableProperty0)(new MutablePropertyReference0Impl(this) {
+         buttons.put(var10001, new AddShopButton(var10004, addButtons.getInt("SET_64.INCREMENT"), (KMutableProperty0)(new com.zuq3r.core.economy.utils.MutableProp(this) {
             public Object get() {
                return ((PurchaseShopMenu)this.receiver).quantity;
             }
@@ -168,7 +168,7 @@ public final class PurchaseShopMenu extends Menu {
             var10001 = removeButtons.getInt("REMOVE_1.SLOT");
             var10004 = removeButtons.getString("REMOVE_1.NAME");
             Intrinsics.checkNotNull(var10004);
-            buttons.put(var10001, new RemoveShopButton(var10004, removeButtons.getInt("REMOVE_1.DECREMENT"), (KMutableProperty0)(new MutablePropertyReference0Impl(this) {
+            buttons.put(var10001, new RemoveShopButton(var10004, removeButtons.getInt("REMOVE_1.DECREMENT"), (KMutableProperty0)(new com.zuq3r.core.economy.utils.MutableProp(this) {
                public Object get() {
                   return ((PurchaseShopMenu)this.receiver).quantity;
                }
@@ -183,7 +183,7 @@ public final class PurchaseShopMenu extends Menu {
             var10001 = removeButtons.getInt("REMOVE_10.SLOT");
             var10004 = removeButtons.getString("REMOVE_10.NAME");
             Intrinsics.checkNotNull(var10004);
-            buttons.put(var10001, new RemoveShopButton(var10004, removeButtons.getInt("REMOVE_10.DECREMENT"), (KMutableProperty0)(new MutablePropertyReference0Impl(this) {
+            buttons.put(var10001, new RemoveShopButton(var10004, removeButtons.getInt("REMOVE_10.DECREMENT"), (KMutableProperty0)(new com.zuq3r.core.economy.utils.MutableProp(this) {
                public Object get() {
                   return ((PurchaseShopMenu)this.receiver).quantity;
                }
@@ -198,7 +198,7 @@ public final class PurchaseShopMenu extends Menu {
             var10001 = removeButtons.getInt("REMOVE_64.SLOT");
             var10004 = removeButtons.getString("REMOVE_64.NAME");
             Intrinsics.checkNotNull(var10004);
-            buttons.put(var10001, new RemoveShopButton(var10004, removeButtons.getInt("REMOVE_64.DECREMENT"), (KMutableProperty0)(new MutablePropertyReference0Impl(this) {
+            buttons.put(var10001, new RemoveShopButton(var10004, removeButtons.getInt("REMOVE_64.DECREMENT"), (KMutableProperty0)(new com.zuq3r.core.economy.utils.MutableProp(this) {
                public Object get() {
                   return ((PurchaseShopMenu)this.receiver).quantity;
                }

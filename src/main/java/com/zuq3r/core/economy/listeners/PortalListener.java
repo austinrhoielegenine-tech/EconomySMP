@@ -40,11 +40,11 @@ public final class PortalListener implements Listener {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(PortalListener::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy portalManager$delegate = LazyKt.lazy(PortalListener::portalManager_delegate$lambda$0);
+   private final Lazy portalManager$delegate = LazyKt.lazy(() -> PortalListener.portalManager_delegate$lambda$0(this));
    @NotNull
-   private final Lazy teleportManager$delegate = LazyKt.lazy(PortalListener::teleportManager_delegate$lambda$0);
+   private final Lazy teleportManager$delegate = LazyKt.lazy(() -> PortalListener.teleportManager_delegate$lambda$0(this));
    @NotNull
-   private final Lazy rtpManager$delegate = LazyKt.lazy(PortalListener::rtpManager_delegate$lambda$0);
+   private final Lazy rtpManager$delegate = LazyKt.lazy(() -> PortalListener.rtpManager_delegate$lambda$0(this));
    @NotNull
    private final ConcurrentHashMap<UUID, Long> portalCooldowns = new ConcurrentHashMap();
    private final Set<UUID> processingPlayers = Collections.newSetFromMap((Map)(new ConcurrentHashMap()));
@@ -138,7 +138,7 @@ public final class PortalListener implements Listener {
                         event.setTo(event.getFrom());
                         String destination = portal.getDestination();
                         this.getRtpManager().rtp(player, destination);
-                        this.getPlugin().getFoliaScheduler().entity((Entity)player).runDelayed(PortalListener::onPlayerMove$lambda$1, 200L);
+                        this.getPlugin().getFoliaScheduler().entity((Entity)player).runDelayed(() -> PortalListener.onPlayerMove$lambda$1(this, uuid), 200L);
                         return;
                      }
                   }

@@ -50,7 +50,7 @@ public final class ClearLagService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().global().runAtFixedRate(ClearLagService::init$lambda$0, 1L, (long)(20 * this.time * 60));
+      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> ClearLagService.init$lambda$0(this, a0), 1L, (long)(20 * this.time * 60));
    }
 
    private final void message() {
@@ -64,10 +64,10 @@ public final class ClearLagService {
             return;
          }
 
-         this.plugin.getFoliaScheduler().global().runDelayed(ClearLagService::message$lambda$0$0, (long)(20 * (this.time * 60 - seconds)));
+         this.plugin.getFoliaScheduler().global().runDelayed((a0) -> ClearLagService.message$lambda$0$0(this, seconds, a0), (long)(20 * (this.time * 60 - seconds)));
       }
 
-      this.plugin.getFoliaScheduler().global().runDelayed(ClearLagService::message$lambda$1, (long)(20 * this.time * 60));
+      this.plugin.getFoliaScheduler().global().runDelayed(() -> ClearLagService.message$lambda$1(this), (long)(20 * this.time * 60));
    }
 
    private final void clean() {
@@ -98,12 +98,12 @@ public final class ClearLagService {
                   Object element$iv = $this$forEach$iv[var14];
                   Chunk chunk = (Chunk)element$iv;
                   int var18 = 0;
-                  this.plugin.getFoliaScheduler().region(chunk).run(ClearLagService::clean$lambda$0$0$0);
+                  this.plugin.getFoliaScheduler().region(chunk).run((a0) -> ClearLagService.clean$lambda$0$0$0(chunk, totalEntities, droppedItems, animals, monsters, a0));
                }
             }
          }
 
-         this.plugin.getFoliaScheduler().global().run(ClearLagService::clean$lambda$1);
+         this.plugin.getFoliaScheduler().global().run((a0) -> ClearLagService.clean$lambda$1(this, totalEntities, a0));
       }
    }
 

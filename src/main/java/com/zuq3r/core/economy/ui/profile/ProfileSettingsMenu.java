@@ -68,7 +68,7 @@ public final class ProfileSettingsMenu extends Menu {
          return buttons;
       } else {
          Profile profile = var18;
-         Pair[] var5 = new Pair[]{TuplesKt.to("PAY_ALERTS", new MutablePropertyReference0Impl(profile.getSettings()) {
+         Pair[] var5 = new Pair[]{TuplesKt.to("PAY_ALERTS", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getPayAlerts();
             }
@@ -76,7 +76,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setPayAlerts((Boolean)value);
             }
-         }), TuplesKt.to("HOTBAR_MESSAGES", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("HOTBAR_MESSAGES", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getHotbarMessages();
             }
@@ -84,7 +84,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setHotbarMessages((Boolean)value);
             }
-         }), TuplesKt.to("CLEAR_ENTITIES_MESSAGES", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("CLEAR_ENTITIES_MESSAGES", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getClearEntitiesMessages();
             }
@@ -92,7 +92,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setClearEntitiesMessages((Boolean)value);
             }
-         }), TuplesKt.to("BOUNTY_ALERTS", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("BOUNTY_ALERTS", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getBountyAlerts();
             }
@@ -100,7 +100,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setBountyAlerts((Boolean)value);
             }
-         }), TuplesKt.to("CHAINMAIL_ON_RESPAWN", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("CHAINMAIL_ON_RESPAWN", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getChainmailOnRespawn();
             }
@@ -108,7 +108,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setChainmailOnRespawn((Boolean)value);
             }
-         }), TuplesKt.to("SCOREBOARD_VISIBILITY", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("SCOREBOARD_VISIBILITY", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getShowScoreboard();
             }
@@ -116,7 +116,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setShowScoreboard((Boolean)value);
             }
-         }), TuplesKt.to("TPA_CONFIRM_MENUS", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("TPA_CONFIRM_MENUS", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getTpaConfirmMenus();
             }
@@ -124,7 +124,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setTpaConfirmMenus((Boolean)value);
             }
-         }), TuplesKt.to("LUNAR_TEAMMATES", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("LUNAR_TEAMMATES", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getLunarTeammates();
             }
@@ -132,7 +132,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setLunarTeammates((Boolean)value);
             }
-         }), TuplesKt.to("TPA_REQUESTS", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("TPA_REQUESTS", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getTpaRequests();
             }
@@ -140,7 +140,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setTpaRequests((Boolean)value);
             }
-         }), TuplesKt.to("TPA_HERE_REQUESTS", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("TPA_HERE_REQUESTS", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getTpaHereRequests();
             }
@@ -148,7 +148,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setTpaHereRequests((Boolean)value);
             }
-         }), TuplesKt.to("TEAM_INVITES", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("TEAM_INVITES", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getTeamInvites();
             }
@@ -156,7 +156,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setTeamInvites((Boolean)value);
             }
-         }), TuplesKt.to("PAYMENTS", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("PAYMENTS", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getPayments();
             }
@@ -164,7 +164,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setPayments((Boolean)value);
             }
-         }), TuplesKt.to("TEAM_CHAT", new MutablePropertyReference0Impl(profile) {
+         }), TuplesKt.to("TEAM_CHAT", new com.zuq3r.core.economy.utils.MutableProp(profile) {
             public Object get() {
                return ((Profile)this.receiver).getTeamChat();
             }
@@ -172,7 +172,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((Profile)this.receiver).setTeamChat((Boolean)value);
             }
-         }), TuplesKt.to("DISABLE_MOB_SPAWN", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("DISABLE_MOB_SPAWN", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getDisableMobSpawn();
             }
@@ -180,7 +180,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setDisableMobSpawn((Boolean)value);
             }
-         }), TuplesKt.to("DISABLE_PHANTOM_SPAWN", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("DISABLE_PHANTOM_SPAWN", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getDisablePhantomSpawn();
             }
@@ -188,7 +188,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setDisablePhantomSpawn((Boolean)value);
             }
-         }), TuplesKt.to("PAY_CONFIRM_MENUS", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("PAY_CONFIRM_MENUS", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getPayConfirmMenus();
             }
@@ -196,7 +196,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setPayConfirmMenus((Boolean)value);
             }
-         }), TuplesKt.to("TP_AUTO", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("TP_AUTO", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getTpAuto();
             }
@@ -204,7 +204,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setTpAuto((Boolean)value);
             }
-         }), TuplesKt.to("TOTEM_PARTICLES", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("TOTEM_PARTICLES", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getTotemParticles();
             }
@@ -212,7 +212,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setTotemParticles((Boolean)value);
             }
-         }), TuplesKt.to("FAST_CRYSTALS", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("FAST_CRYSTALS", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getFastCrystals();
             }
@@ -220,7 +220,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setFastCrystals((Boolean)value);
             }
-         }), TuplesKt.to("WORTH_DISPLAY", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("WORTH_DISPLAY", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getWorthDisplay();
             }
@@ -228,7 +228,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setWorthDisplay((Boolean)value);
             }
-         }), TuplesKt.to("NIGHT_VISION", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("NIGHT_VISION", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getNightVision();
             }
@@ -236,7 +236,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setNightVision((Boolean)value);
             }
-         }), TuplesKt.to("DESTROY_PEARL_ON_DEATH", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("DESTROY_PEARL_ON_DEATH", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getDestroyPearlOnDeath();
             }
@@ -244,7 +244,7 @@ public final class ProfileSettingsMenu extends Menu {
             public void set(Object value) {
                ((ProfileSettings)this.receiver).setDestroyPearlOnDeath((Boolean)value);
             }
-         }), TuplesKt.to("RANDOMIZED_COORDS", new MutablePropertyReference0Impl(profile.getSettings()) {
+         }), TuplesKt.to("RANDOMIZED_COORDS", new com.zuq3r.core.economy.utils.MutableProp(profile.getSettings()) {
             public Object get() {
                return ((ProfileSettings)this.receiver).getRandomizedCoords();
             }

@@ -35,7 +35,7 @@ public final class WarpManagerCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(WarpManagerCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy warpManager$delegate = LazyKt.lazy(WarpManagerCommand::warpManager_delegate$lambda$0);
+   private final Lazy warpManager$delegate = LazyKt.lazy(() -> WarpManagerCommand.warpManager_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

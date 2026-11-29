@@ -55,7 +55,7 @@ public final class NPCLeaderboardService {
       super();
       Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
-      this.leaderboardManager$delegate = LazyKt.lazy(NPCLeaderboardService::leaderboardManager_delegate$lambda$0);
+      this.leaderboardManager$delegate = LazyKt.lazy(() -> NPCLeaderboardService.leaderboardManager_delegate$lambda$0(this));
       String[] var2 = new String[]{"top1", "top2", "top3"};
       this.npcNames = CollectionsKt.listOf(var2);
       this.time = this.plugin.getMainConfig().getConfig().getInt("LEADERBOARD.NPC-REFRESH", 1);
@@ -73,7 +73,7 @@ public final class NPCLeaderboardService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().global().runAtFixedRate(NPCLeaderboardService::init$lambda$0, 300L, (long)(20 * this.time * 60));
+      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> NPCLeaderboardService.init$lambda$0(this, a0), 300L, (long)(20 * this.time * 60));
    }
 
    private final void updateLeaderboards() {

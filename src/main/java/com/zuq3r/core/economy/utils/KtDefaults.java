@@ -30,6 +30,10 @@ public final class KtDefaults {
    private KtDefaults() {
    }
 
+   public static Object withContext(CoroutineContext ctx, Function2 block, kotlin.coroutines.Continuation completion) {
+      return BuildersKt.withContext(ctx, block, completion);
+   }
+
    public static String replace$default(String s, String oldValue, String newValue, boolean ignoreCase, int mask, Object marker) {
       return StringsKt.replace(s, oldValue, newValue, (mask & 8) != 0 ? false : ignoreCase);
    }

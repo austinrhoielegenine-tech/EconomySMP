@@ -48,7 +48,7 @@ public final class EnderChestListener implements Listener {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(EnderChestListener::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy extraKey$delegate = LazyKt.lazy(EnderChestListener::extraKey_delegate$lambda$0);
+   private final Lazy extraKey$delegate = LazyKt.lazy(() -> EnderChestListener.extraKey_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

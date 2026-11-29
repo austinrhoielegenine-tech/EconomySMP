@@ -86,7 +86,7 @@ public final class MongoHandler {
             String address = var25;
             int port = config.getInt("MONGODB.PORT", 27017);
             boolean authEnabled = config.getBoolean("MONGODB.AUTHENTICATION.ENABLED", false);
-            MongoClientSettings.Builder settingsBuilder = MongoClientSettings.builder().applyToClusterSettings(MongoHandler::_init_$lambda$1);
+            MongoClientSettings.Builder settingsBuilder = MongoClientSettings.builder().applyToClusterSettings((a0) -> MongoHandler._init_$lambda$1(address, port, a0));
             if (authEnabled) {
                var25 = config.getString("MONGODB.AUTHENTICATION.USERNAME");
                if (var25 == null) {

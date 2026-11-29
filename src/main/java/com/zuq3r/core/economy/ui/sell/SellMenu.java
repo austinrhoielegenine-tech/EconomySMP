@@ -137,11 +137,11 @@ public final class SellMenu extends Menu {
    }
 
    private final void handleSellCompletion(Player player, SellResult sellResult) {
-      this.getPlugin().getFoliaScheduler().entity((Entity)player).run(SellMenu::handleSellCompletion$lambda$0);
+      this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> SellMenu.handleSellCompletion$lambda$0(this, player, sellResult, a0));
    }
 
    private final void handleSellError(Player player, Exception exception) {
-      this.getPlugin().getFoliaScheduler().entity((Entity)player).run(SellMenu::handleSellError$lambda$0);
+      this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> SellMenu.handleSellError$lambda$0(this, player, exception, a0));
    }
 
    private final void returnBlockedItems(Player player, List<? extends ItemStack> itemsToReturn) {

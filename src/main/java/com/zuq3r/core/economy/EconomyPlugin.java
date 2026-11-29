@@ -575,7 +575,7 @@ public final class EconomyPlugin implements CuyLoader {
          CC.INSTANCE.console(" &eModules:");
          Ref.ObjectRef localDatabaseAdapter = new Ref.ObjectRef();
          Ref.ObjectRef localManagerHandler = new Ref.ObjectRef();
-         Pair[] var4 = new Pair[]{TuplesKt.to("MiscHandler", EconomyPlugin::onEnable$lambda$0), TuplesKt.to("DatabaseAdapter", EconomyPlugin::onEnable$lambda$1), TuplesKt.to("ManagerHandler", EconomyPlugin::onEnable$lambda$2), TuplesKt.to("PacketHandler", EconomyPlugin::onEnable$lambda$3), TuplesKt.to("ListenerHandler", EconomyPlugin::onEnable$lambda$4), TuplesKt.to("ServiceHandler", EconomyPlugin::onEnable$lambda$5), TuplesKt.to("CommandHandler", EconomyPlugin::onEnable$lambda$6)};
+         Pair[] var4 = new Pair[]{TuplesKt.to("MiscHandler", () -> EconomyPlugin.onEnable$lambda$0(this)), TuplesKt.to("DatabaseAdapter", () -> EconomyPlugin.onEnable$lambda$1(this, localDatabaseAdapter)), TuplesKt.to("ManagerHandler", () -> EconomyPlugin.onEnable$lambda$2(localManagerHandler)), TuplesKt.to("PacketHandler", () -> EconomyPlugin.onEnable$lambda$3(this)), TuplesKt.to("ListenerHandler", () -> EconomyPlugin.onEnable$lambda$4(this)), TuplesKt.to("ServiceHandler", () -> EconomyPlugin.onEnable$lambda$5(this)), TuplesKt.to("CommandHandler", () -> EconomyPlugin.onEnable$lambda$6(this))};
          List moduleLoadTimes = CollectionsKt.listOf(var4);
          Iterable $this$forEach$iv = (Iterable)moduleLoadTimes;
          int $i$f$forEach = 0;

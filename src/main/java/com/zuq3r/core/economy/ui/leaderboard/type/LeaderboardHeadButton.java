@@ -48,7 +48,7 @@ public final class LeaderboardHeadButton extends Button {
       this.value = value;
       this.position = position;
       this.type = type;
-      this.menusConfig$delegate = LazyKt.lazy(LeaderboardHeadButton::menusConfig_delegate$lambda$0);
+      this.menusConfig$delegate = LazyKt.lazy(() -> LeaderboardHeadButton.menusConfig_delegate$lambda$0(this));
    }
 
    private final FileConfiguration getMenusConfig() {
@@ -115,7 +115,7 @@ public final class LeaderboardHeadButton extends Button {
       ItemBuilder $this$getButtonItem_u24lambda_u240 = var16.lore($this$getButtonItem_u24lambda_u240);
       int var10 = 0;
       if (material == Material.PLAYER_HEAD) {
-         $this$getButtonItem_u24lambda_u240.meta(SkullMeta.class, LeaderboardHeadButton::getButtonItem$lambda$0$0);
+         $this$getButtonItem_u24lambda_u240.meta(SkullMeta.class, (a0) -> LeaderboardHeadButton.getButtonItem$lambda$0$0(this, a0));
          $this$getButtonItem_u24lambda_u240.data(3);
       }
 

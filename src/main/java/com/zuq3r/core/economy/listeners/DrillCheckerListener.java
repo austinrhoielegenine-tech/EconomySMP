@@ -42,7 +42,7 @@ public final class DrillCheckerListener implements Listener {
       Intrinsics.checkNotNullExpressionValue(var10000, "getPlayer(...)");
       Player player = var10000;
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
-         this.getPlugin().getFoliaScheduler().entity((Entity)player).run(DrillCheckerListener::onPlayerJoin$lambda$0);
+         this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> DrillCheckerListener.onPlayerJoin$lambda$0(player, a0));
       }
    }
 
@@ -57,7 +57,7 @@ public final class DrillCheckerListener implements Listener {
          if (var4 != null) {
             ItemStack item = var4;
             if (DrillUtils.INSTANCE.isAmethystTool(item)) {
-               this.getPlugin().getFoliaScheduler().entity((Entity)player).run(DrillCheckerListener::onItemHeld$lambda$0);
+               this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> DrillCheckerListener.onItemHeld$lambda$0(player, item, event, a0));
             }
 
          }

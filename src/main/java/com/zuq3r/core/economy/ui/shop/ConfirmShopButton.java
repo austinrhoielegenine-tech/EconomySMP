@@ -293,7 +293,7 @@ public final class ConfirmShopButton extends Button {
 
    private final void executeCommand(Player player) {
       if (((CharSequence)this.command).length() > 0) {
-         this.getPlugin().getFoliaScheduler().global().run(ConfirmShopButton::executeCommand$lambda$0);
+         this.getPlugin().getFoliaScheduler().global().run((a0) -> ConfirmShopButton.executeCommand$lambda$0(this, player, a0));
       }
 
    }

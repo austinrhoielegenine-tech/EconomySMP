@@ -34,7 +34,7 @@ public final class PortalCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(PortalCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy portalManager$delegate = LazyKt.lazy(PortalCommand::portalManager_delegate$lambda$0);
+   private final Lazy portalManager$delegate = LazyKt.lazy(() -> PortalCommand.portalManager_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

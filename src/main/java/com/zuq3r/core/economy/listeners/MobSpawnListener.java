@@ -45,7 +45,7 @@ public final class MobSpawnListener implements Listener {
    private final Lazy plugin$delegate = LazyKt.lazy(MobSpawnListener::plugin_delegate$lambda$0);
    private final int radius = this.getPlugin().getMainConfig().getConfig().getInt("SETTINGS.MOB-SPAWN-RADIUS", 50);
    @NotNull
-   private final Lazy blacklist$delegate = LazyKt.lazy(MobSpawnListener::blacklist_delegate$lambda$0);
+   private final Lazy blacklist$delegate = LazyKt.lazy(() -> MobSpawnListener.blacklist_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

@@ -149,7 +149,7 @@ public final class ProfileManagerCommand {
       Profile profile = var16;
       int var7 = 0;
       sender.sendMessage(CC.INSTANCE.translate("&eLoading " + profile.getUsername() + " profile..."));
-      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run(ProfileManagerCommand::onView$lambda$1$0);
+      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> ProfileManagerCommand.onView$lambda$1$0(it, sender, a0));
       return Unit.INSTANCE;
    }
 
@@ -244,7 +244,7 @@ public final class ProfileManagerCommand {
       Profile profile = var16;
       int var7 = 0;
       sender.sendMessage(CC.INSTANCE.translate("&eLoading " + profile.getUsername() + " sell history..."));
-      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run(ProfileManagerCommand::onSellHistory$lambda$1$0);
+      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> ProfileManagerCommand.onSellHistory$lambda$1$0(it, sender, a0));
       return Unit.INSTANCE;
    }
 
@@ -630,7 +630,7 @@ public final class ProfileManagerCommand {
          $continuation.L$5 = SpillingKt.nullOutSpilledVariable(sourceProfile);
          $continuation.L$6 = SpillingKt.nullOutSpilledVariable(targetProfile);
          $continuation.label = 5;
-         if (BuildersKt.withContext(var37, var10001, $continuation) == var16) {
+         if (com.zuq3r.core.economy.utils.KtDefaults.withContext(var37, var10001, $continuation) == var16) {
             return var16;
          }
       }
@@ -640,7 +640,7 @@ public final class ProfileManagerCommand {
    }
 
    private final Object handleOfflineProfile(final UUID uuid, Continuation<? super Profile> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -1068,7 +1068,7 @@ public final class ProfileManagerCommand {
          $continuation.L$5 = profile;
          $continuation.D$0 = value;
          $continuation.label = 2;
-         if (BuildersKt.withContext(var32, var34, $continuation) == var17) {
+         if (com.zuq3r.core.economy.utils.KtDefaults.withContext(var32, var34, $continuation) == var17) {
             return var17;
          }
       }

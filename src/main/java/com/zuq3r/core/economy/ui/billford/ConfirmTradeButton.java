@@ -161,7 +161,7 @@ public final class ConfirmTradeButton extends Button {
                String var10002 = player.getName();
                Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
                String formattedCommand = com.zuq3r.core.economy.utils.KtDefaults.replace$default(rewardCommand, "{player}", var10002, false, 4, (Object)null);
-               this.getPlugin().getFoliaScheduler().global().run(ConfirmTradeButton::clicked$lambda$1);
+               this.getPlugin().getFoliaScheduler().global().run((a0) -> ConfirmTradeButton.clicked$lambda$1(formattedCommand, a0));
             }
 
             for(String key : selectedSection.getKeys(false)) {

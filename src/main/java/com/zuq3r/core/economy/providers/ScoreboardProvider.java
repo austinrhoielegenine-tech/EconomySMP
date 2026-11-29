@@ -39,7 +39,7 @@ public final class ScoreboardProvider implements ScoreboardAdapter {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(ScoreboardProvider::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy hasPlaceholderAPI$delegate = LazyKt.lazy(ScoreboardProvider::hasPlaceholderAPI_delegate$lambda$0);
+   private final Lazy hasPlaceholderAPI$delegate = LazyKt.lazy(() -> ScoreboardProvider.hasPlaceholderAPI_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

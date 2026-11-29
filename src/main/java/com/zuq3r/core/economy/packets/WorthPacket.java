@@ -126,7 +126,7 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
 
          Player player = var10000;
          if (player.getGameMode() == GameMode.SURVIVAL) {
-            EconomyPlugin.Companion.getINSTANCE().getFoliaScheduler().global().runDelayed(WorthPacket::onPacketReceive$lambda$0, 3L);
+            EconomyPlugin.Companion.getINSTANCE().getFoliaScheduler().global().runDelayed((a0) -> WorthPacket.onPacketReceive$lambda$0(player, a0), 3L);
          }
       }
 

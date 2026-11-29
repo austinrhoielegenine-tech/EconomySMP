@@ -43,8 +43,8 @@ final class LeaderboardOwnButton extends Button {
       super();
       Intrinsics.checkNotNullParameter(type, "type");
       this.type = type;
-      this.menusConfig$delegate = LazyKt.lazy(LeaderboardOwnButton::menusConfig_delegate$lambda$0);
-      this.leaderboardManager$delegate = LazyKt.lazy(LeaderboardOwnButton::leaderboardManager_delegate$lambda$0);
+      this.menusConfig$delegate = LazyKt.lazy(() -> LeaderboardOwnButton.menusConfig_delegate$lambda$0(this));
+      this.leaderboardManager$delegate = LazyKt.lazy(() -> LeaderboardOwnButton.leaderboardManager_delegate$lambda$0(this));
    }
 
    private final FileConfiguration getMenusConfig() {

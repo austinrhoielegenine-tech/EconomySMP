@@ -230,7 +230,7 @@ public final class TeamEditMemberMenu extends Menu {
          var10004 = "Unknown";
       }
 
-      var32 = new TeamEditButton(com.zuq3r.core.economy.utils.KtDefaults.replace$default(title, "{player}", var10004, false, 4, (Object)null), lore, material, false, TeamEditMemberMenu::addPermissionButton$lambda$1, 8, (DefaultConstructorMarker)null);
+      var32 = new TeamEditButton(com.zuq3r.core.economy.utils.KtDefaults.replace$default(title, "{player}", var10004, false, 4, (Object)null), lore, material, false, () -> TeamEditMemberMenu.addPermissionButton$lambda$1(permission, team, this, teamPermission), 8, (DefaultConstructorMarker)null);
       TeamEditButton $this$mapTo$iv$iv = var32;
       buttons.put(var27, $this$mapTo$iv$iv);
    }
@@ -291,7 +291,7 @@ public final class TeamEditMemberMenu extends Menu {
       }
 
       List lore = var23;
-      buttons.put(slot, new TeamEditButton(title, lore, material, false, TeamEditMemberMenu::addKickButton$lambda$1));
+      buttons.put(slot, new TeamEditButton(title, lore, material, false, () -> TeamEditMemberMenu.addKickButton$lambda$1(this, player)));
    }
 
    private final void addBackButton(Map<Integer, Button> buttons, int defaultSlot) {

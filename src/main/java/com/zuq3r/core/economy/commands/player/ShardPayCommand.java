@@ -53,7 +53,7 @@ public final class ShardPayCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(ShardPayCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy profileManager$delegate = LazyKt.lazy(ShardPayCommand::profileManager_delegate$lambda$0);
+   private final Lazy profileManager$delegate = LazyKt.lazy(() -> ShardPayCommand.profileManager_delegate$lambda$0(this));
    @Nullable
    private final ConfigurationSection config = this.getPlugin().getMessagesConfig().getConfig().getConfigurationSection("SHARD_PAY");
    @NotNull

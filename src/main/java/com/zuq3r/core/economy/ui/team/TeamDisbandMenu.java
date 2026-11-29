@@ -51,9 +51,9 @@ public final class TeamDisbandMenu extends Menu {
       Intrinsics.checkNotNullParameter(player, "player");
       Map buttons = (Map)(new LinkedHashMap());
       int cancelSlot = this.getPlugin().getMenusConfig().getConfig().getInt("TEAM-MENUS.TEAM-DISBAND.CANCEL-BUTTON.SLOT", 11);
-      buttons.put(cancelSlot, this.createButton("CANCEL-BUTTON", TeamDisbandMenu::getButtons$lambda$0));
+      buttons.put(cancelSlot, this.createButton("CANCEL-BUTTON", (a0) -> TeamDisbandMenu.getButtons$lambda$0(player, a0)));
       int confirmSlot = this.getPlugin().getMenusConfig().getConfig().getInt("TEAM-MENUS.TEAM-DISBAND.CONFIRM-BUTTON.SLOT", 15);
-      buttons.put(confirmSlot, this.createButton("CONFIRM-BUTTON", TeamDisbandMenu::getButtons$lambda$1));
+      buttons.put(confirmSlot, this.createButton("CONFIRM-BUTTON", (a0) -> TeamDisbandMenu.getButtons$lambda$1(this, player, a0)));
       return buttons;
    }
 

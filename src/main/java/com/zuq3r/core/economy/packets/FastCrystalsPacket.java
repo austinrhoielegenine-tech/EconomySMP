@@ -80,7 +80,7 @@ public final class FastCrystalsPacket extends PacketListenerAbstract {
                            Vector var11 = eyeLoc.getDirection();
                            Intrinsics.checkNotNullExpressionValue(var11, "getDirection(...)");
                            Vector direction = var11;
-                           this.getPlugin().getFoliaScheduler().entity((Entity)player).run(FastCrystalsPacket::onPacketReceive$lambda$0);
+                           this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> FastCrystalsPacket.onPacketReceive$lambda$0(player, eyeLoc, direction, crystalType, this, a0));
                         }
                      }
                   }
@@ -124,7 +124,7 @@ public final class FastCrystalsPacket extends PacketListenerAbstract {
       Location newEyeLoc = var10000;
       if (Intrinsics.areEqual($eyeLoc.getWorld(), newEyeLoc.getWorld()) && !(newEyeLoc.distanceSquared($eyeLoc) > (double)100.0F)) {
          double interactionRange = $player.getGameMode() == GameMode.CREATIVE ? (double)5.0F : (double)4.5F;
-         RayTraceResult result = $eyeLoc.getWorld().rayTraceEntities($eyeLoc, $direction, interactionRange, (double)0.0F, FastCrystalsPacket::onPacketReceive$lambda$0$1);
+         RayTraceResult result = $eyeLoc.getWorld().rayTraceEntities($eyeLoc, $direction, interactionRange, (double)0.0F, (a0) -> FastCrystalsPacket.onPacketReceive$lambda$0$1(tmp0, a0));
          if (result != null) {
             Entity var14 = result.getHitEntity();
             if (var14 != null) {

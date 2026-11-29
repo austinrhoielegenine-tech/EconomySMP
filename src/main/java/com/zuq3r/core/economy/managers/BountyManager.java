@@ -236,7 +236,7 @@ public final class BountyManager {
       $this$save_u24lambda_u240.append("id", bounty.getId());
       $this$save_u24lambda_u240.append("uuid", bounty.getUuid());
       $this$save_u24lambda_u240.append("price", Boxing.boxDouble(bounty.getPrice()));
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {

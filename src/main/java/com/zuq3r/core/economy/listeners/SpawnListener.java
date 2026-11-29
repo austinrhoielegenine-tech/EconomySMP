@@ -67,7 +67,7 @@ public final class SpawnListener implements Listener {
             if (var5 != null) {
                Location loc = var5;
                int var4 = 0;
-               this.getPlugin().getFoliaScheduler().entity((Entity)player).run(SpawnListener::onPlayerPortal$lambda$0$0);
+               this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> SpawnListener.onPlayerPortal$lambda$0$0(player, loc, a0));
             }
          }
 

@@ -111,7 +111,7 @@ public final class RTPZoneService {
                   Location var44 = location.clone().add(offsetX, (double)0.0F, offsetZ);
                   Intrinsics.checkNotNullExpressionValue(var44, "add(...)");
                   Location targetLocation = var44;
-                  INSTANCE.getPlugin().getFoliaScheduler().region(targetLocation).run(RTPZoneService::update$lambda$1$0);
+                  INSTANCE.getPlugin().getFoliaScheduler().region(targetLocation).run((a0) -> RTPZoneService.update$lambda$1$0(targetLocation, player, a0));
                }
             }
 
@@ -229,7 +229,7 @@ public final class RTPZoneService {
          Pair yRange = var15;
          int chunkX = x >> 4;
          int chunkZ = z >> 4;
-         world.getChunkAtAsync(chunkX, chunkZ, true).thenAccept(RTPZoneService::findSharedSafeLocation$lambda$1);
+         world.getChunkAtAsync(chunkX, chunkZ, true).thenAccept((a0) -> RTPZoneService.findSharedSafeLocation$lambda$1(tmp0, a0));
       }
    }
 
@@ -246,7 +246,7 @@ public final class RTPZoneService {
          $targetLocation.setY((double)$targetLocation.getWorld().getHighestBlockYAt($targetLocation) + (double)1.0F);
       }
 
-      INSTANCE.getPlugin().getFoliaScheduler().entity((Entity)$player).run(RTPZoneService::update$lambda$1$0$0);
+      INSTANCE.getPlugin().getFoliaScheduler().entity((Entity)$player).run((a0) -> RTPZoneService.update$lambda$1$0$0(player, targetLocation, a0));
    }
 
    private static final void update$lambda$1$0$0(Player $player, Location $targetLocation, TaskImplementation it) {
@@ -277,7 +277,7 @@ public final class RTPZoneService {
          Location location = new Location($world, (double)$x + (double)0.5F, (double)y, (double)$z + (double)0.5F);
          Pair safetyResult = RTPUtils.INSTANCE.checkSafety(location);
          if ((Boolean)safetyResult.getFirst()) {
-            TaskImplementation var9 = INSTANCE.getPlugin().getFoliaScheduler().global().run(RTPZoneService::findSharedSafeLocation$lambda$0$0);
+            TaskImplementation var9 = INSTANCE.getPlugin().getFoliaScheduler().global().run((a0) -> RTPZoneService.findSharedSafeLocation$lambda$0$0(location, a0));
             Intrinsics.checkNotNull(var9);
          } else {
             INSTANCE.findSharedSafeLocation($attempt + 1, $world);

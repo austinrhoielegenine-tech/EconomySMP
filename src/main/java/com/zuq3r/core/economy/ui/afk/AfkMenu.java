@@ -33,7 +33,7 @@ import com.zuq3r.core.economy.utils.menu.Menu;
 @SourceDebugExtension({"SMAP\nAfkMenu.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AfkMenu.kt\ncom/zuq3r/core/economy/ui/afk/AfkMenu\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n+ 3 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,158:1\n1869#2:159\n1870#2:161\n1#3:160\n*S KotlinDebug\n*F\n+ 1 AfkMenu.kt\ncom/zuq3r/core/economy/ui/afk/AfkMenu\n*L\n24#1:159\n24#1:161\n*E\n"})
 public final class AfkMenu extends Menu {
    @NotNull
-   private final Lazy config$delegate = LazyKt.lazy(AfkMenu::config_delegate$lambda$0);
+   private final Lazy config$delegate = LazyKt.lazy(() -> AfkMenu.config_delegate$lambda$0(this));
 
    private final FileConfiguration getConfig() {
       Lazy var1 = this.config$delegate;

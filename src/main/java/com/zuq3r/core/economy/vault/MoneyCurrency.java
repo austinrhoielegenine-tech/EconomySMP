@@ -47,7 +47,7 @@ public final class MoneyCurrency extends AbstractEconomy {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(MoneyCurrency::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy profileManager$delegate = LazyKt.lazy(MoneyCurrency::profileManager_delegate$lambda$0);
+   private final Lazy profileManager$delegate = LazyKt.lazy(() -> MoneyCurrency.profileManager_delegate$lambda$0(this));
    @NotNull
    private final EconomyResponse notImpl;
 

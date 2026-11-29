@@ -239,7 +239,7 @@ public final class TeamManager {
    public final void addInvite(@NotNull Player player, @NotNull Team team) {
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(team, "team");
-      ((List)this.teamInvites.computeIfAbsent(player.getUniqueId(), TeamManager::addInvite$lambda$1)).add(team.getId());
+      ((List)this.teamInvites.computeIfAbsent(player.getUniqueId(), (a0) -> TeamManager.addInvite$lambda$1(tmp0, a0))).add(team.getId());
       Player adventure = player.getPlayer();
       String command = "/team join " + team.getName();
       String var10001 = this.getPlugin().getMessagesConfig().getConfig().getString("TEAM.INVITED-TO-JOIN");
@@ -683,7 +683,7 @@ public final class TeamManager {
 
       var17 = (List)destination$iv$iv;
       $this$save_u24lambda_u240.append(var8, var17);
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {

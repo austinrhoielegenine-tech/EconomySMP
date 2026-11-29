@@ -200,7 +200,7 @@ public final class ProfileManager {
                   };
                   Continuation var10002 = (Continuation)this;
                   this.label = 1;
-                  if (BuildersKt.withContext(var10000, var10001, var10002) == var2) {
+                  if (com.zuq3r.core.economy.utils.KtDefaults.withContext(var10000, var10001, var10002) == var2) {
                      return var2;
                   }
                   break;
@@ -359,7 +359,7 @@ public final class ProfileManager {
    @Nullable
    public final Object loadOfflineProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
       Profile cached = (Profile)this.profiles.get(uuid);
-      return cached != null ? cached : BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
+      return cached != null ? cached : com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -397,7 +397,7 @@ public final class ProfileManager {
 
    @Nullable
    public final Object loadStatsOnly(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Profile>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -430,7 +430,7 @@ public final class ProfileManager {
 
    @Nullable
    public final Object playerExistsInDatabase(@NotNull final String username, @NotNull Continuation<? super UUID> $completion) {
-      return BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UUID>((Continuation)null) {
+      return com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UUID>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -572,7 +572,7 @@ public final class ProfileManager {
                   };
                   $continuation.L$0 = profile;
                   $continuation.label = 1;
-                var11 = BuildersKt.withContext(var10, var13, $continuation);
+                var11 = com.zuq3r.core.economy.utils.KtDefaults.withContext(var10, var13, $continuation);
                } catch (Exception var8) {
                   var10000 = var8;
                   boolean var12 = false;
@@ -711,7 +711,7 @@ public final class ProfileManager {
          ((Map)$this$save_u24lambda_u240).put("settings", $this$save_u24lambda_u241);
          ((Map)$this$save_u24lambda_u240).put("sellHistory", $this$save_u24lambda_u242);
          ((Map)$this$save_u24lambda_u240).put("progress", $this$save_u24lambda_u243);
-         Object var37 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
+         Object var37 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {

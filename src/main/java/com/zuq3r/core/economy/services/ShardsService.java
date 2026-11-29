@@ -61,7 +61,7 @@ public final class ShardsService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().global().runAtFixedRate(ShardsService::init$lambda$0, 20L, 20L);
+      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> ShardsService.init$lambda$0(this, a0), 20L, 20L);
    }
 
    private final void update() {

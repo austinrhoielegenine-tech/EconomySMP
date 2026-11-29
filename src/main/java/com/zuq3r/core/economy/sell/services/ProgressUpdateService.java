@@ -105,7 +105,7 @@ public final class ProgressUpdateService {
                   }
 
                   List finalLines = (List)destination$iv$iv;
-                  this.getPlugin().getFoliaScheduler().entity((Entity)player).run(ProgressUpdateService::updatePlayerStats$lambda$3);
+                  this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> ProgressUpdateService.updatePlayerStats$lambda$3(finalLines, player, a0));
                }
             }
          }

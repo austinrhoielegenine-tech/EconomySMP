@@ -34,7 +34,7 @@ public final class CuboidCommand {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(CuboidCommand::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy cuboidManager$delegate = LazyKt.lazy(CuboidCommand::cuboidManager_delegate$lambda$0);
+   private final Lazy cuboidManager$delegate = LazyKt.lazy(() -> CuboidCommand.cuboidManager_delegate$lambda$0(this));
 
    private final EconomyPlugin getPlugin() {
       Lazy var1 = this.plugin$delegate;

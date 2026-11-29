@@ -235,7 +235,7 @@ public final class BoosterManager {
       $this$save_u24lambda_u240.append("active", Boxing.boxBoolean(booster.getActive()));
       $this$save_u24lambda_u240.append("end", Boxing.boxLong(booster.getEnd()));
       $this$save_u24lambda_u240.append("multiplier", Boxing.boxInt(booster.getMultiplier()));
-      Object var10000 = BuildersKt.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
+      Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
