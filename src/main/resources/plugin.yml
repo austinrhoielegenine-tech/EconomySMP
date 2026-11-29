@@ -2,7 +2,7 @@ main: com.zuq3r.core.CuyPlugin
 name: Cuy
 version: 5.0
 api-version: 1.20
-author: Pi3ro
+author: Zuq3r_
 folia-supported: true
 depend: [Vault, packetevents]
 libraries:
