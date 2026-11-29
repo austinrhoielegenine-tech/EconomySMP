@@ -8,6 +8,7 @@ import java.lang.reflect.Type;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
+import java.sql.SQLException;
 import java.sql.Statement;
 import java.util.ArrayList;
 import java.util.Collection;
@@ -174,6 +175,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -226,6 +228,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -353,6 +356,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -421,6 +425,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -547,6 +552,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -587,6 +593,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(username);
@@ -712,6 +719,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -832,6 +840,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(profile);
@@ -957,6 +966,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -1011,6 +1021,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -1140,6 +1151,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -1200,6 +1212,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(field);
@@ -1331,6 +1344,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -1397,6 +1411,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -1669,6 +1684,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -1820,6 +1836,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(team);
@@ -1945,6 +1962,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -1984,6 +2002,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(id);
@@ -2190,6 +2209,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -2232,6 +2252,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(warp);
@@ -2357,6 +2378,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -2396,6 +2418,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(name);
@@ -2611,6 +2634,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -2654,6 +2678,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(bounty);
@@ -2779,6 +2804,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -2818,6 +2844,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(id);
@@ -3026,6 +3053,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -3069,6 +3097,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(cuboid);
@@ -3194,6 +3223,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -3233,6 +3263,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(name);
@@ -3441,6 +3472,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -3485,6 +3517,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(booster);
@@ -3655,6 +3688,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -3694,6 +3728,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -3904,6 +3939,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -3948,6 +3984,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(portal);
@@ -4073,6 +4110,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -4112,6 +4150,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(name);
@@ -4268,6 +4307,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -4319,6 +4359,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = $this$withLock_u24default$iv;
@@ -4439,6 +4480,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -4476,6 +4518,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = $this$withLock_u24default$iv;
@@ -4596,6 +4639,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   public final Object invokeSuspend(Object $result) {
                      IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                     try {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
@@ -4633,6 +4677,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
+                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = $this$withLock_u24default$iv;
