@@ -169,7 +169,7 @@ public abstract class ClassesYamlStorage extends YamlStorage {
                }
             }
 
-            Class var12 = (Class)Arrays.stream(var3.getDeclaredClasses()).filter((var1x) -> var1x.getSimpleName().equalsIgnoreCase(ReflectionUtils.toFieldName(var5[0]))).findFirst().orElse((Object)null);
+            Class<?> var12 = Arrays.stream(var3.getDeclaredClasses()).filter((var1x) -> var1x.getSimpleName().equalsIgnoreCase(ReflectionUtils.toFieldName(var5[0]))).findFirst().orElse(null);
 
             try {
                Field var13 = var3.getDeclaredField(ReflectionUtils.toFieldName(var1[0]));
