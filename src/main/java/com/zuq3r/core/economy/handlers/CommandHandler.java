@@ -79,7 +79,7 @@ public final class CommandHandler {
       Lamp var10001 = BukkitLamp.builder(plugin.getCUY()).suggestionProviders(CommandHandler::lamp$lambda$0).build();
       Intrinsics.checkNotNullExpressionValue(var10001, "build(...)");
       this.lamp = var10001;
-      Iterable $this$forEach$iv = new Object[]{new EconomyCommand(), new MoneyManagerCommand(), new BalanceCommand(), new ShardManagerCommand(), new ProfileManagerCommand(), new TeamManagerCommand(), new WarpManagerCommand(), new BountyManagerCommand()};
+      Object[] $this$forEach$iv = new Object[]{new EconomyCommand(), new MoneyManagerCommand(), new BalanceCommand(), new ShardManagerCommand(), new ProfileManagerCommand(), new TeamManagerCommand(), new WarpManagerCommand(), new BountyManagerCommand()};
       List commands = CollectionsKt.mutableListOf($this$forEach$iv);
       if (plugin.getMainConfig().getConfig().getBoolean("COMMANDS.BOUNTY", true)) {
          commands.add(new BountyCommand());

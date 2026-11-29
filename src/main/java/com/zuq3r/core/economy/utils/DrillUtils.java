@@ -728,7 +728,7 @@ public final class DrillUtils {
    }
 
    public final long parseTimeToMillis(@NotNull String input) {
-      long var11 = null;
+      long var11 = 0L;
       String var10 = null;
       Intrinsics.checkNotNullParameter(input, "input");
       Regex regex = new Regex("(\\d+)([smhd])");
