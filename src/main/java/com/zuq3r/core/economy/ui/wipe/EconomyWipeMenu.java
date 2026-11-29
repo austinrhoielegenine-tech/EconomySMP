@@ -47,15 +47,15 @@ public final class EconomyWipeMenu extends Menu {
       int currentBounties = this.getPlugin().getDatabaseAdapter().countBounties();
       Integer var7 = 11;
       String[] var8 = new String[]{"&7There are &a" + currentProfiles + " &7profiles", "&7in the database.", "", "&aClick to delete all profiles."};
-      WipeButton var11 = new WipeButton("&eᴘʀᴏꜰɪʟᴇ ᴅᴏᴄᴜᴍᴇɴᴛѕ", CollectionsKt.listOf(var8), Material.SKELETON_SKULL, EconomyWipeMenu::getButtons$lambda$0);
+      WipeButton var11 = new WipeButton("&eᴘʀᴏꜰɪʟᴇ ᴅᴏᴄᴜᴍᴇɴᴛѕ", CollectionsKt.listOf(var8), Material.SKELETON_SKULL, () -> getButtons$lambda$0(currentProfiles, this, player));
       buttons.put(var7, var11);
       var7 = 13;
       String[] var12 = new String[]{"&7There are &a" + currentBounties + " &7bounties", "&7in the database.", "", "&aClick to delete all bounties."};
-      WipeButton var13 = new WipeButton("&cʙᴏᴜɴᴛɪᴇѕ ᴅᴏᴄᴜᴍᴇɴᴛѕ", CollectionsKt.listOf(var12), Material.PAPER, EconomyWipeMenu::getButtons$lambda$1);
+      WipeButton var13 = new WipeButton("&cʙᴏᴜɴᴛɪᴇѕ ᴅᴏᴄᴜᴍᴇɴᴛѕ", CollectionsKt.listOf(var12), Material.PAPER, () -> getButtons$lambda$1(currentBounties, this, player));
       buttons.put(var7, var13);
       var7 = 15;
       String[] var14 = new String[]{"&7There are &a" + currentTeams + " &7teams", "&7in the database.", "", "&aClick to delete all teams."};
-      WipeButton var15 = new WipeButton("&dᴛᴇᴀᴍ ᴅᴏᴄᴜᴍᴇɴᴛѕ", CollectionsKt.listOf(var14), Material.CYAN_BANNER, EconomyWipeMenu::getButtons$lambda$2);
+      WipeButton var15 = new WipeButton("&dᴛᴇᴀᴍ ᴅᴏᴄᴜᴍᴇɴᴛѕ", CollectionsKt.listOf(var14), Material.CYAN_BANNER, () -> getButtons$lambda$2(currentTeams, this, player));
       buttons.put(var7, var15);
       return buttons;
    }
