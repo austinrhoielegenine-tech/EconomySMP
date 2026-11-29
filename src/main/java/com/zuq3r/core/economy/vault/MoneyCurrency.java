@@ -114,7 +114,7 @@ public final class MoneyCurrency extends AbstractEconomy {
    }
 
    private final <T> T blockingFallback(final Function1<? super Continuation<? super T>, ? extends Object> block) {
-      return (T)BuildersKt.runBlocking((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<T>((Continuation)null) {
+      return (T)com.zuq3r.core.economy.utils.KtDefaults.runBlockingSafe((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<T>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {

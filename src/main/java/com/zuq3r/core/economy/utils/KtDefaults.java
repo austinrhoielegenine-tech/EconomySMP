@@ -109,8 +109,18 @@ public final class KtDefaults {
          (mask & 2) != 0 || start == null ? CoroutineStart.DEFAULT : start, block);
    }
 
+   @SuppressWarnings("unchecked")
+   public static <T> T runBlockingSafe(CoroutineContext ctx, Function2 block) {
+      try {
+         return (T)BuildersKt.runBlocking(ctx, block);
+      } catch (InterruptedException e) {
+         Thread.currentThread().interrupt();
+         throw new RuntimeException(e);
+      }
+   }
+
    public static Object runBlocking$default(@Nullable CoroutineContext ctx, Function2 block, int mask, Object marker) {
-      return BuildersKt.runBlocking((mask & 1) != 0 || ctx == null ? EmptyCoroutineContext.INSTANCE : ctx, block);
+      return runBlockingSafe((mask & 1) != 0 || ctx == null ? EmptyCoroutineContext.INSTANCE : ctx, block);
    }
 
    public static CompletableJob SupervisorJob$default(@Nullable Job parent, int mask, Object marker) {
