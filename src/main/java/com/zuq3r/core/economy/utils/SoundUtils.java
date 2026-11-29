@@ -39,7 +39,7 @@ public final class SoundUtils {
       Intrinsics.checkNotNullExpressionValue(var10001, "toUpperCase(...)");
       String configValue = var10000.getString(var10001);
       if (configValue != null && ((CharSequence)configValue).length() != 0) {
-         String[] splitParts = configValue.split("\\\\|", -1);\n         List parts = java.util.Arrays.asList(splitParts);\n         String soundName;\n         if (!parts.isEmpty()) {
+         String[] splitParts = configValue.split("\\|", -1);\n         List parts = java.util.Arrays.asList(splitParts);\n         String soundName;\n         if (!parts.isEmpty()) {
             label51: {
                soundName = (String)parts.get(0);
                String var15 = (String)CollectionsKt.getOrNull(parts, 1);
