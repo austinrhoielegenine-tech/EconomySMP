@@ -15,6 +15,10 @@ jobs:
           distribution: temurin
           java-version: '21'
           cache: maven
+      - name: Probe repos
+        continue-on-error: true
+        run: |
+          for u in https://repo.fancyplugins.de/releases/de/oliver/FancyHolograms/ https://repo.fancyplugins.de/releases/de/oliver/FancyNpcs/ https://maven.canvasmc.io/snapshots/io/canvasmc/canvas-api/ https://maven.canvasmc.io/snapshots/io/canvasmc/ https://repo.fancyplugins.de/releases/de/oliver/ ; do echo "== $u"; curl -sL "$u" | head -c 1500; echo; curl -sL "${u}maven-metadata.xml" | head -c 800; echo; done
       - run: mvn -B clean package
       - uses: actions/upload-artifact@v4
         with:
