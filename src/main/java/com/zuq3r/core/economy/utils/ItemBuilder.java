@@ -67,26 +67,26 @@ public final class ItemBuilder {
    @NotNull
    public final ItemBuilder meta(@NotNull Consumer<ItemMeta> metaConsumer) {
       Intrinsics.checkNotNullParameter(metaConsumer, "metaConsumer");
-      return this.edit(ItemBuilder::meta$lambda$0);
+      return this.edit(item -> meta$lambda$0(metaConsumer, item));
    }
 
    @NotNull
    public final ItemBuilder setLocalizedName(@NotNull String localizedName) {
       Intrinsics.checkNotNullParameter(localizedName, "localizedName");
-      return this.meta(ItemBuilder::setLocalizedName$lambda$0);
+      return this.meta(meta -> setLocalizedName$lambda$0(localizedName, meta));
    }
 
    @NotNull
    public final <T extends ItemMeta> ItemBuilder meta(@NotNull Class<T> metaClass, @NotNull Consumer<T> metaConsumer) {
       Intrinsics.checkNotNullParameter(metaClass, "metaClass");
       Intrinsics.checkNotNullParameter(metaConsumer, "metaConsumer");
-      return this.meta(ItemBuilder::meta$lambda$1);
+      return this.meta(itemMeta -> meta$lambda$1(metaClass, metaConsumer, itemMeta));
    }
 
    @NotNull
    public final ItemBuilder type(@NotNull Material material) {
       Intrinsics.checkNotNullParameter(material, "material");
-      return this.edit(ItemBuilder::type$lambda$0);
+      return this.edit(it -> type$lambda$0(material, it));
    }
 
    @NotNull
@@ -96,18 +96,18 @@ public final class ItemBuilder {
 
    @NotNull
    public final ItemBuilder durability(short durability) {
-      return this.edit(ItemBuilder::durability$lambda$0);
+      return this.edit(it -> durability$lambda$0(durability, it));
    }
 
    @NotNull
    public final ItemBuilder amount(int amount) {
-      return this.edit(ItemBuilder::amount$lambda$0);
+      return this.edit(it -> amount$lambda$0(amount, it));
    }
 
    @NotNull
    public final ItemBuilder enchant(@NotNull Enchantment enchantment, int level) {
       Intrinsics.checkNotNullParameter(enchantment, "enchantment");
-      return this.meta(ItemBuilder::enchant$lambda$0);
+      return this.meta(meta -> enchant$lambda$0(enchantment, level, meta));
    }
 
    // $FF: synthetic method
@@ -123,24 +123,24 @@ public final class ItemBuilder {
    public final ItemBuilder upgrade(@NotNull TrimPattern pattern, @NotNull TrimMaterial material) {
       Intrinsics.checkNotNullParameter(pattern, "pattern");
       Intrinsics.checkNotNullParameter(material, "material");
-      return this.meta(ItemBuilder::upgrade$lambda$0);
+      return this.meta(meta -> upgrade$lambda$0(material, pattern, meta));
    }
 
    @NotNull
    public final ItemBuilder removeEnchant(@NotNull Enchantment enchantment) {
       Intrinsics.checkNotNullParameter(enchantment, "enchantment");
-      return this.meta(ItemBuilder::removeEnchant$lambda$0);
+      return this.meta(meta -> removeEnchant$lambda$0(enchantment, meta));
    }
 
    @NotNull
    public final ItemBuilder removeEnchants() {
-      return this.meta(ItemBuilder::removeEnchants$lambda$0);
+      return this.meta(meta -> removeEnchants$lambda$0(meta));
    }
 
    @NotNull
    public final ItemBuilder name(@NotNull String name) {
       Intrinsics.checkNotNullParameter(name, "name");
-      return this.meta(ItemBuilder::name$lambda$0);
+      return this.meta(meta -> name$lambda$0(name, meta));
    }
 
    @NotNull
@@ -152,7 +152,7 @@ public final class ItemBuilder {
    @NotNull
    public final ItemBuilder lore(@NotNull List<String> lore) {
       Intrinsics.checkNotNullParameter(lore, "lore");
-      return this.meta(ItemBuilder::lore$lambda$0);
+      return this.meta(meta -> lore$lambda$0(lore, meta));
    }
 
    @NotNull
@@ -176,7 +176,7 @@ public final class ItemBuilder {
    @NotNull
    public final ItemBuilder addLore(@NotNull List<String> lines) {
       Intrinsics.checkNotNullParameter(lines, "lines");
-      return this.meta(ItemBuilder::addLore$lambda$1);
+      return this.meta(meta -> addLore$lambda$1(lines, meta));
    }
 
    @NotNull
@@ -227,7 +227,7 @@ public final class ItemBuilder {
 
    @NotNull
    public final ItemBuilder removeStoredEnchants() {
-      return this.meta(EnchantmentStorageMeta.class, ItemBuilder::removeStoredEnchants$lambda$0);
+      return this.meta(EnchantmentStorageMeta.class, meta -> removeStoredEnchants$lambda$0(meta));
    }
 
    @NotNull
