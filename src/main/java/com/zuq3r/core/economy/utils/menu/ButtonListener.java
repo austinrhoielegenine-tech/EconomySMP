@@ -133,7 +133,7 @@ public final class ButtonListener implements Listener {
                      }
 
                      if (event.isCancelled()) {
-                        this.plugin.getFoliaScheduler().entity((Entity)player).run(ButtonListener::onButtonPress$lambda$0$1);
+                        this.plugin.getFoliaScheduler().entity((Entity)player).run((java.util.function.Consumer<TaskImplementation<Void>>) task -> player.updateInventory());
                      }
                   }
 
@@ -181,7 +181,7 @@ public final class ButtonListener implements Listener {
                   throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
 
-            ButtonListener.this.plugin.getFoliaScheduler().entity((Entity)player).run(it -> invokeSuspend$lambda$0(player, it));
+            ButtonListener.this.plugin.getFoliaScheduler().entity((Entity)player).run((java.util.function.Consumer<TaskImplementation<Void>>) it -> invokeSuspend$lambda$0(player, it));
             return Unit.INSTANCE;
          }
 
