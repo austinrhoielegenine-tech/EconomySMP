@@ -69,7 +69,7 @@ public final class TpaManager {
    }
 
    public final void addTpaInvite(@NotNull Player player, @NotNull Player target) {
-      Object var18 = null;
+      boolean var18 = false;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(target, "target");
       List hereInvites = (List)this.tpaHereInvites.get(target.getUniqueId());
@@ -404,7 +404,7 @@ public final class TpaManager {
       List sentTpa = this.getSentTpaInvites(player);
       List sentTpaHere = this.getSentTpaHereInvites(player);
 
-      for(UUID targetUUID : sentTpa) {
+      for(UUID targetUUID : (Iterable<UUID>)(Iterable)sentTpa) {
          List var10000 = (List)this.tpaInvites.get(targetUUID);
          if (var10000 != null) {
             var10000.remove(player.getUniqueId());
@@ -416,7 +416,7 @@ public final class TpaManager {
          }
       }
 
-      for(UUID targetUUID : sentTpaHere) {
+      for(UUID targetUUID : (Iterable<UUID>)(Iterable)sentTpaHere) {
          List var10 = (List)this.tpaHereInvites.get(targetUUID);
          if (var10 != null) {
             var10.remove(player.getUniqueId());

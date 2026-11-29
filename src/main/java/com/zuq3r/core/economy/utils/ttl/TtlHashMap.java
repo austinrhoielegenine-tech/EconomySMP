@@ -73,7 +73,7 @@ public final class TtlHashMap<K, V> implements Map<K, V>, TtlHandler<K>, KMutabl
    public void putAll(@NotNull Map<? extends K, ? extends V> from) {
       Intrinsics.checkNotNullParameter(from, "from");
 
-      for(Map.Entry var3 : from.entrySet()) {
+      for(Map.Entry var3 : (Iterable<Map.Entry>)(Iterable)from.entrySet()) {
          Object key = var3.getKey();
          Object value = var3.getValue();
          this.put(key, value);

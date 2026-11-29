@@ -35,7 +35,7 @@ public final class TeamRefreshButton extends Button {
 
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
-      Object var21 = null;
+      String var21 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       ConfigurationSection var10000 = this.getPlugin().getMenusConfig().getConfig().getConfigurationSection("TEAM-MENUS.TEAM.REFRESH-BUTTON");
       if (var10000 == null) {

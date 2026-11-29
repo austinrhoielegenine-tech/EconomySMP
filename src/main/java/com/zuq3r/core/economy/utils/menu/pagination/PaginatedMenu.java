@@ -67,7 +67,7 @@ public abstract class PaginatedMenu extends Menu {
       Map $this$forEach$iv = this.getAllPagesButtons(player);
       int $i$f$forEach = 0;
 
-      for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+      for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
          int var10 = 0;
          int ind = ((Number)element$iv.getKey()).intValue();
          Button button = (Button)element$iv.getValue();

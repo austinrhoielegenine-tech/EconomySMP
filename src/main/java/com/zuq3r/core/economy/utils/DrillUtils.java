@@ -363,7 +363,7 @@ public final class DrillUtils {
    @Nullable
    public final ItemStack createAmethystItem(@NotNull String item, long expirationTime, @NotNull String timeString) {
       Object var52 = null;
-      Object var54 = null;
+      List var54 = null;
       Intrinsics.checkNotNullParameter(item, "item");
       Intrinsics.checkNotNullParameter(timeString, "timeString");
       String var10000 = item.toLowerCase(Locale.ROOT);
@@ -546,7 +546,7 @@ public final class DrillUtils {
       List enchantStrings = section != null ? section.getStringList("ENCHANTMENTS") : null;
       List enchantments = (List)(new ArrayList());
       if (enchantStrings != null) {
-         for(String enchStr : enchantStrings) {
+         for(String enchStr : (Iterable<String>)(Iterable)enchantStrings) {
             Intrinsics.checkNotNull(enchStr);
             CharSequence var55 = (CharSequence)enchStr;
             String enchName = new String[]{":"};
@@ -671,7 +671,7 @@ public final class DrillUtils {
          var10000 = CollectionsKt.listOf(name);
       }
 
-      for(String searchName : var10000) {
+      for(String searchName : (Iterable<String>)(Iterable)var10000) {
          Enchantment ench = Enchantment.getByName(searchName);
          if (ench != null) {
             return ench;
@@ -728,7 +728,7 @@ public final class DrillUtils {
 
    public final long parseTimeToMillis(@NotNull String input) {
       Object var11 = null;
-      Object var10 = null;
+      String var10 = null;
       Intrinsics.checkNotNullParameter(input, "input");
       Regex regex = new Regex("(\\d+)([smhd])");
       String var10001 = input.toLowerCase(Locale.ROOT);
@@ -844,8 +844,8 @@ public final class DrillUtils {
    }
 
    public final boolean updateAmethystToolTime(@NotNull ItemStack item) {
-      Object var30 = null;
-      Object var33 = null;
+      int var30 = 0;
+      int var33 = 0;
       Intrinsics.checkNotNullParameter(item, "item");
       ItemMeta var10000 = item.getItemMeta();
       if (var10000 == null) {

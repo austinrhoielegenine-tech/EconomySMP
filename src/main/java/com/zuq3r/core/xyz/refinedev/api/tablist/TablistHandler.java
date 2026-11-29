@@ -90,7 +90,7 @@ public class TablistHandler {
          this.listener = null;
       }
 
-      for(Map.Entry var1 : this.layoutMapping.entrySet()) {
+      for(Map.Entry var1 : (Iterable<Map.Entry>)(Iterable)this.layoutMapping.entrySet()) {
          UUID var3 = (UUID)var1.getKey();
          ((TabLayout)var1.getValue()).cleanup();
          Player var4 = Bukkit.getPlayer(var3);

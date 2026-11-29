@@ -48,7 +48,7 @@ public final class BillfordService {
    }
 
    public final void updateBillford() {
-      Object var16 = null;
+      int var16 = 0;
       FileConfiguration config = this.getPlugin().getBillfordConfig().getConfig();
       if (config.getBoolean("COUNTDOWN.ENABLED", false)) {
          String var10000 = config.getString("COUNTDOWN.START_DATE");

@@ -379,7 +379,7 @@ public final class PickaxeDrillListener implements Listener {
    }
 
    private final boolean updatePickaxeUses(ItemStack item) {
-      Object var20 = null;
+      int var20 = 0;
       ItemMeta var10000 = item.getItemMeta();
       if (var10000 == null) {
          return true;

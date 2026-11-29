@@ -154,7 +154,7 @@ public final class MoneyManagerCommand {
                      } else {
                         int count = 0;
 
-                        for(Player player : players) {
+                        for(Player player : (Iterable<Player>)(Iterable)players) {
                            ProfileManager var8 = MoneyManagerCommand.this.getProfileManager();
                            UUID var10001 = player.getUniqueId();
                            Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");

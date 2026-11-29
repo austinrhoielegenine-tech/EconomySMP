@@ -1078,7 +1078,7 @@ public final class ProfileManagerCommand {
    }
 
    private final String getStatValue(Profile profile, String stat) {
-      Object var3 = null;
+      String var3 = null;
       String var10000 = stat.toLowerCase(Locale.ROOT);
       Intrinsics.checkNotNullExpressionValue(var10000, "toLowerCase(...)");
       switch (var3) {

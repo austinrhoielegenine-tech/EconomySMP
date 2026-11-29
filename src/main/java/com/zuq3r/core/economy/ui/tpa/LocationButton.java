@@ -48,8 +48,8 @@ public final class LocationButton extends Button {
    public ItemStack getButtonItem(@NotNull Player player) {
       Object builder = null;
       Object var29 = null;
-      Object var34 = null;
-      Object var32 = null;
+      List var34 = null;
+      List var32 = null;
       String it = null;
       String var25;
       label109: {

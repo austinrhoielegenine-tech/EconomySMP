@@ -107,7 +107,7 @@ public final class ProfileStatsMenu extends Menu {
    private final Button createStatsButton(final String buttonKey, final ConfigurationSection section) {
       return new Button() {
          public ItemStack getButtonItem(Player player) {
-            Object var3 = null;
+            String var3 = null;
             String var10000;
             label88: {
                Intrinsics.checkNotNullParameter(player, "player");

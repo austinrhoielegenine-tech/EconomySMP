@@ -140,7 +140,7 @@ public final class ShardManagerCommand {
                      } else {
                         int count = 0;
 
-                        for(Player player : players) {
+                        for(Player player : (Iterable<Player>)(Iterable)players) {
                            ProfileManager var8 = ShardManagerCommand.this.getProfileManager();
                            UUID var10001 = player.getUniqueId();
                            Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");

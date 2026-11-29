@@ -60,8 +60,8 @@ final class LeaderboardOwnButton extends Button {
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
       Object var22 = null;
-      Object var21 = null;
-      Object var24 = null;
+      String var21 = null;
+      String var24 = null;
       Object displayType = null;
       Intrinsics.checkNotNullParameter(player, "player");
       ProfileManager var10000 = this.getPlugin().getManagerHandler().getProfileManager();

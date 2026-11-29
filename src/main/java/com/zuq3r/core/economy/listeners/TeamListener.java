@@ -378,7 +378,7 @@ public final class TeamListener implements Listener {
    }
 
    private final Player getDamagerPlayer(Entity damager) {
-      Object var10000 = null;
+      EnderCrystal var10000 = null;
       if (damager instanceof Player var10000) {
          ;
       } else if (damager instanceof Projectile) {

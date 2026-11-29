@@ -36,9 +36,9 @@ public final class FindPlayerCommand {
 
    @Command({"findplayer", "fp"})
    public final void onFindPlayer(@NotNull Player player, @NotNull Player target) {
-      Object var13 = null;
+      String var13 = null;
       Object location = null;
-      Object var14 = null;
+      String var14 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(target, "target");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {

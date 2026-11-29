@@ -290,7 +290,7 @@ public final class MongoAdapter implements DatabaseAdapter {
                      Map $this$forEach$iv = (Map)sold;
                      int $i$f$forEach = 0;
 
-                     for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+                     for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
                         int var14 = 0;
                         String material = (String)element$iv.getKey();
                         Object data = element$iv.getValue();
@@ -307,7 +307,7 @@ public final class MongoAdapter implements DatabaseAdapter {
                      Map $this$forEach$iv = (Map)progress;
                      int $i$f$forEach = 0;
 
-                     for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+                     for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
                         int var31 = 0;
                         String key = (String)element$iv.getKey();
                         Object value = element$iv.getValue();
@@ -488,7 +488,7 @@ public final class MongoAdapter implements DatabaseAdapter {
       Map $this$forEach$iv = profile.getSellHistory().getSoldItems();
       int $i$f$forEach = 0;
 
-      for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+      for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
          int var15 = 0;
          String material = (String)element$iv.getKey();
          Document data = (Document)element$iv.getValue();
@@ -501,7 +501,7 @@ public final class MongoAdapter implements DatabaseAdapter {
       Map $this$forEach$iv = profile.getStats();
       int $i$f$forEach = 0;
 
-      for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+      for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
          int var34 = 0;
          String key = (String)element$iv.getKey();
          ProgressData statData = (ProgressData)element$iv.getValue();
@@ -628,7 +628,7 @@ public final class MongoAdapter implements DatabaseAdapter {
       List keys = com.zuq3r.core.economy.utils.KtDefaults.split$default(var10000, var4, false, 0, 6, (Object)null);
       Object current = document;
 
-      for(String key : keys) {
+      for(String key : (Iterable<String>)(Iterable)keys) {
          current = current instanceof Document ? ((Document)current).get(key) : null;
          if (current == null) {
             break;

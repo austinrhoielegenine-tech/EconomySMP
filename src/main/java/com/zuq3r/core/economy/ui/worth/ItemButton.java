@@ -110,7 +110,7 @@ public final class ItemButton extends Button {
          Map $this$forEach$iv = this$0.enchants;
          int $i$f$forEach = 0;
 
-         for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+         for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
             int var11 = 0;
             Enchantment enchant = (Enchantment)element$iv.getKey();
             int level = ((Number)element$iv.getValue()).intValue();

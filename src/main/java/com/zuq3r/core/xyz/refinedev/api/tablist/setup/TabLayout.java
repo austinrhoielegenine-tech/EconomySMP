@@ -197,7 +197,7 @@ public class TabLayout {
          TabEntry[] var3 = new TabEntry[80];
          HashSet var4 = new HashSet();
 
-         for(TabEntry var5 : var2) {
+         for(TabEntry var5 : (Iterable<TabEntry>)(Iterable)var2) {
             if (var5 != null) {
                int var7 = var5.getX();
                if (var7 < 3 || !PacketUtils.isLegacyClient(this.player)) {
@@ -216,7 +216,7 @@ public class TabLayout {
          this.deactivateSlots(var14);
          boolean var15 = this.isFirstJoin;
 
-         for(int var16 : var4) {
+         for(int var16 : (Iterable<int>)(Iterable)var4) {
             this.ensureSlotActive(var16);
             TabEntry var18 = var3[var16];
 

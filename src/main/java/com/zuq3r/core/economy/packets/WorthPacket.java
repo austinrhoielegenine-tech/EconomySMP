@@ -75,7 +75,7 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
    }
 
    public void onPacketSend(@NotNull PacketSendEvent event) {
-      Object var8 = null;
+      boolean var8 = false;
       Intrinsics.checkNotNullParameter(event, "event");
       Player var10000 = (Player)event.getPlayer();
       if (var10000 != null) {
@@ -138,7 +138,7 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
          List items = wrapper.getItems();
          List newItems = (List)(new ArrayList());
 
-         for(ItemStack packetItem : items) {
+         for(ItemStack packetItem : (Iterable<ItemStack>)(Iterable)items) {
             Intrinsics.checkNotNull(packetItem);
             ItemStack processedItem = this.processPacketItem(packetItem, worthLine);
             newItems.add(processedItem);

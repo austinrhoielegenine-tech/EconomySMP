@@ -203,7 +203,7 @@ public final class ObjectiveManagerImpl implements ObjectiveManager, PlayerDispl
             for(ScoreboardObjectiveImpl var5 : this.objectives.values()) {
                var5.sendProperties(var3, PropertiesPacketType.UPDATE);
 
-               for(Map.Entry var7 : var5.scores().entrySet()) {
+               for(Map.Entry var7 : (Iterable<Map.Entry>)(Iterable)var5.scores().entrySet()) {
                   ObjectiveScore var8 = (ObjectiveScore)var7.getValue();
                   var5.packetAdapter().sendScore(var3, (String)var7.getKey(), var8.value(), var8.displayName(), var8.format());
                }
@@ -220,14 +220,14 @@ public final class ObjectiveManagerImpl implements ObjectiveManager, PlayerDispl
          if (var4.wasDisplayed()) {
             var4.sendProperties(var2, PropertiesPacketType.CREATE);
 
-            for(Map.Entry var6 : var4.scores().entrySet()) {
+            for(Map.Entry var6 : (Iterable<Map.Entry>)(Iterable)var4.scores().entrySet()) {
                ObjectiveScore var7 = (ObjectiveScore)var6.getValue();
                var4.packetAdapter().sendScore(var2, (String)var6.getKey(), var7.value(), var7.displayName(), var7.format());
             }
          }
       }
 
-      for(Map.Entry var9 : this.displaySlots.entrySet()) {
+      for(Map.Entry var9 : (Iterable<Map.Entry>)(Iterable)this.displaySlots.entrySet()) {
          if (((ScoreboardObjectiveImpl)var9.getValue()).wasDisplayed()) {
             ((ScoreboardObjectiveImpl)var9.getValue()).packetAdapter().display(var2, (ObjectiveDisplaySlot)var9.getKey());
          }

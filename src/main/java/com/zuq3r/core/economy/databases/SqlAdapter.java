@@ -792,7 +792,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               Map $this$forEach$iv = var4.getSellHistory().getSoldItems();
                               int $i$f$forEach = 0;
 
-                              for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+                              for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
                                  int var17 = 0;
                                  String material = (String)element$iv.getKey();
                                  Document doc = (Document)element$iv.getValue();
@@ -4354,7 +4354,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeTeams(@NotNull Continuation<? super Unit> $completion) {
-      Object var25 = null;
+      Map var25 = null;
       class $Cont21_55168 extends ContinuationImpl {
          $Cont21_55168(Continuation<Object> c) {
             super(c);
@@ -4511,7 +4511,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeBounties(@NotNull Continuation<? super Unit> $completion) {
-      Object var25 = null;
+      Map var25 = null;
       class $Cont22_81419 extends ContinuationImpl {
          $Cont22_81419(Continuation<Object> c) {
             super(c);
@@ -4804,7 +4804,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          Map map = var25;
          int $i$f$forEach = 0;
 
-         for(Map.Entry element$iv : map.entrySet()) {
+         for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)map.entrySet()) {
             int var11 = 0;
             String k = (String)element$iv.getKey();
             Object v = element$iv.getValue();

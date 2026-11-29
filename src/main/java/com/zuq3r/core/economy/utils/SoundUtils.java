@@ -30,7 +30,7 @@ public final class SoundUtils {
    }
 
    public final void playSound(@NotNull Player player, @NotNull String configPath, @Nullable Sound defaultSound, float defaultVolume, float defaultPitch) {
-      Object var20 = null;
+      float var20 = 0.0f;
       Object var17 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(configPath, "configPath");

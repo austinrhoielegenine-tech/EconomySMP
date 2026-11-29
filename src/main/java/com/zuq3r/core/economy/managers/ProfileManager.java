@@ -682,7 +682,7 @@ public final class ProfileManager {
          Map $this$forEach$iv = profile.getSellHistory().getSoldItems();
          int $i$f$forEach = 0;
 
-         for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+         for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
             int var16 = 0;
             String material = (String)element$iv.getKey();
             Document data = (Document)element$iv.getValue();
@@ -695,7 +695,7 @@ public final class ProfileManager {
          Map $this$forEach$iv = profile.getStats();
          int $i$f$forEach = 0;
 
-         for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+         for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
             int var35 = 0;
             String key = (String)element$iv.getKey();
             ProgressData statData = (ProgressData)element$iv.getValue();

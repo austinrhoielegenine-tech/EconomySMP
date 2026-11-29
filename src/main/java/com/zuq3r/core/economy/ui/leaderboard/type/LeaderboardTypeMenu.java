@@ -116,7 +116,7 @@ public final class LeaderboardTypeMenu extends PaginatedMenu {
    }
 
    private final String formatValue(Object value) {
-      Object var2 = null;
+      String var2 = null;
       String var10000;
       label35: {
          switch (var2) {

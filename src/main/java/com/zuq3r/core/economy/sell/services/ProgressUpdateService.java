@@ -50,7 +50,7 @@ public final class ProgressUpdateService {
       if (enabled) {
          Player player = Bukkit.getPlayer(profile.getUuid());
 
-         for(Map.Entry var6 : statCategoryEarnings.entrySet()) {
+         for(Map.Entry var6 : (Iterable<Map.Entry>)(Iterable)statCategoryEarnings.entrySet()) {
             String category = (String)var6.getKey();
             double earnings = ((Number)var6.getValue()).doubleValue();
             Map $this$getOrPut$iv = profile.getStats();

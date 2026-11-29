@@ -288,7 +288,7 @@ public final class ProfileListener implements Listener {
       priority = EventPriority.HIGHEST
    )
    public final void onPlayerDeath(@NotNull PlayerDeathEvent event) {
-      Object var23 = null;
+      EntityDamageEvent.DamageCause var23 = null;
       Object var28 = null;
       Intrinsics.checkNotNullParameter(event, "event");
       Player var10000 = event.getEntity();
@@ -323,7 +323,7 @@ public final class ProfileListener implements Listener {
             if (playerProfile.getSettings().getDestroyPearlOnDeath()) {
                Set pearls = (Set)this.activePearls.remove(player.getUniqueId());
                if (pearls != null) {
-                  for(UUID uuid : pearls) {
+                  for(UUID uuid : (Iterable<UUID>)(Iterable)pearls) {
                      Entity entity = Bukkit.getEntity(uuid);
                      if (entity != null && entity.isValid()) {
                         entity.remove();

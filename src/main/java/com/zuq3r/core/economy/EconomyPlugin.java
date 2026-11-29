@@ -669,7 +669,6 @@ public final class EconomyPlugin implements CuyLoader {
    }
 
    private static final Unit onEnable$lambda$1(EconomyPlugin this$0, Ref.ObjectRef $localDatabaseAdapter) {
-      Object selected = null;
       String var7;
       label31: {
          FileConfiguration cfg = this$0.getDatabaseConfig().getConfig();
@@ -685,6 +684,7 @@ public final class EconomyPlugin implements CuyLoader {
          var7 = "MONGO";
       }
 
+      String selected = var7;
       DatabaseAdapter var10001;
       label26: {
          switch (selected) {

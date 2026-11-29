@@ -67,7 +67,7 @@ public final class RtpManager {
    }
 
    public final void rtp(@NotNull Player player, @Nullable String world) {
-      Object var20 = null;
+      String var20 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       if (!this.getConfig().getConfig().getBoolean("ENABLED", true)) {
          CC var23 = CC.INSTANCE;

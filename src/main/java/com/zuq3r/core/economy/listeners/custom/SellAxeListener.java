@@ -207,7 +207,7 @@ public final class SellAxeListener implements Listener {
    }
 
    private final void sellChestItems(Player player, Inventory inventory) {
-      Object var19 = null;
+      boolean var19 = false;
       ItemStack[] var10000 = inventory.getContents();
       Intrinsics.checkNotNullExpressionValue(var10000, "getContents(...)");
       final Object[] $this$all$iv = var10000;
@@ -285,7 +285,7 @@ public final class SellAxeListener implements Listener {
    }
 
    private final boolean updateAxeUses(ItemStack item) {
-      Object var20 = null;
+      int var20 = 0;
       ItemMeta var10000 = item.getItemMeta();
       if (var10000 == null) {
          return true;

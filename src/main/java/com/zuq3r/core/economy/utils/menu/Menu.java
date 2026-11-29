@@ -165,7 +165,7 @@ public abstract class Menu {
          Map $this$forEach$iv = this.buttons;
          int $i$f$forEach = 0;
 
-         for(Map.Entry element$iv : $this$forEach$iv.entrySet()) {
+         for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
             int var11 = 0;
             int key = ((Number)element$iv.getKey()).intValue();
             Button button = (Button)element$iv.getValue();

@@ -40,9 +40,9 @@ public final class RegionButton extends Button {
 
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
-      Object var26 = null;
-      Object var28 = null;
-      Object var23 = null;
+      List var26 = null;
+      List var28 = null;
+      String var23 = null;
       String var19;
       label61: {
          Intrinsics.checkNotNullParameter(player, "player");

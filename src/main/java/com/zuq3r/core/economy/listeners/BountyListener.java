@@ -78,7 +78,7 @@ public final class BountyListener implements Listener {
 
                      public final Object invokeSuspend(Object $result) {
                         Object var18 = null;
-                        Object var21 = null;
+                        String var21 = null;
                         Exception var10000;
                         label75: {
                            Bounty bounty;

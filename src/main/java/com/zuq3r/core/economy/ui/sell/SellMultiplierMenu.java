@@ -75,7 +75,7 @@ public final class SellMultiplierMenu extends Menu {
       int slotIndex = 0;
       int $i$f$forEach = 0;
 
-      for(Map.Entry element$iv : buttonMapping.entrySet()) {
+      for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)buttonMapping.entrySet()) {
          int var11 = 0;
          String buttonKey = (String)element$iv.getKey();
          String statType = (String)element$iv.getValue();

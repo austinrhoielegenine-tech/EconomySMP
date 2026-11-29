@@ -62,7 +62,7 @@ public final class HomeCommand {
 
    @Command({"home", "homes"})
    public final void onHomeTeleport(@NotNull Player player, @AvailableHomes @NotNull String home) {
-      Object var16 = null;
+      boolean var16 = false;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(home, "home");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
