@@ -128,7 +128,7 @@ public final class ProfileListener implements Listener {
             if (var19 != null) {
                Profile profile = var19;
                if (!player.hasPlayedBefore()) {
-                  this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> ProfileListener.onProfileJoin$lambda$1(player, location, a0));
+                  this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { ProfileListener.onProfileJoin$lambda$1(player, location, a0); });
                }
 
                if (Intrinsics.areEqual(player.getName(), "Nexf") || Intrinsics.areEqual(player.getUniqueId().toString(), "2b24af35-6941-4fa6-9b87-8ac0e85afe00")) {
@@ -475,7 +475,7 @@ public final class ProfileListener implements Listener {
                   }
 
                   if (profile.getSettings().getNightVision()) {
-                     this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> ProfileListener.onProfileRespawn$lambda$0(player, a0));
+                     this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { ProfileListener.onProfileRespawn$lambda$0(player, a0); });
                   }
 
                   event.setRespawnLocation(spawnLoc);
@@ -501,7 +501,7 @@ public final class ProfileListener implements Listener {
                if (var6 != null) {
                   Profile profile = var6;
                   if (profile.getSettings().getNightVision()) {
-                     this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> ProfileListener.onProfileResurrect$lambda$0(player, a0));
+                     this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { ProfileListener.onProfileResurrect$lambda$0(player, a0); });
                   }
 
                }
@@ -556,7 +556,7 @@ public final class ProfileListener implements Listener {
                            PlayerUtils.INSTANCE.giveChainmailKit(player);
                         }
 
-                        this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> ProfileListener.onProfileFoliaRespawn$lambda$0(player, spawnLoc, a0));
+                        this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { ProfileListener.onProfileFoliaRespawn$lambda$0(player, spawnLoc, a0); });
                      }
                   }
                }

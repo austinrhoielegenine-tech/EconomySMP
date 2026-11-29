@@ -697,8 +697,8 @@ public final class EconomyPlugin implements CuyLoader {
                var10001 = new MongoAdapter(this$0.getMongoHandler());
                break label26;
             case "MYSQL":
-               SqlHandler sqlHandler = new SqlHandler(this$0, DatabaseType.MYSQL);
-               var10001 = new SqlAdapter(sqlHandler);
+               SqlHandler sqlHandler_700 = new SqlHandler(this$0, DatabaseType.MYSQL);
+               var10001 = new SqlAdapter(sqlHandler_700);
                break label26;
          }
 

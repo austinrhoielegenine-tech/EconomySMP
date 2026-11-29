@@ -49,11 +49,7 @@ public final class TeamEditButton extends Button {
 
    // $FF: synthetic method
    public TeamEditButton(String var1, List var2, Material var3, boolean var4, Function0 var5, int var6, DefaultConstructorMarker var7) {
-      if ((var6 & 8) != 0) {
-         var4 = true;
-      }
-
-      this(var1, var2, var3, var4, var5);
+      this(var1, var2, var3, (((var6 & 8) != 0) ? true : var4), var5);
    }
 
    @NotNull

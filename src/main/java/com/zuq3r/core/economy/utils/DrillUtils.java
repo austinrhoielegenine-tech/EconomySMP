@@ -518,24 +518,24 @@ public final class DrillUtils {
              var54 = CollectionsKt.listOf(it);
                break label259;
             case "shovel":
-               String[] it = new String[]{"&79 Blocks Per Break", "&8Self Destruct", "&8{time}"};
-             var54 = CollectionsKt.listOf(it);
+               String[] it_521 = new String[]{"&79 Blocks Per Break", "&8Self Destruct", "&8{time}"};
+             var54 = CollectionsKt.listOf(it_521);
                break label259;
             case "pickaxe":
-               String[] it = new String[]{"&79 Blocks Per Break", "&8Self Destruct", "&8{time}"};
-             var54 = CollectionsKt.listOf(it);
+               String[] it_525 = new String[]{"&79 Blocks Per Break", "&8Self Destruct", "&8{time}"};
+             var54 = CollectionsKt.listOf(it_525);
                break label259;
             case "axe":
-               String[] it = new String[]{"&7Breaks Trees Instantly", "&8Self Destruct", "&8{time}"};
-             var54 = CollectionsKt.listOf(it);
+               String[] it_529 = new String[]{"&7Breaks Trees Instantly", "&8Self Destruct", "&8{time}"};
+             var54 = CollectionsKt.listOf(it_529);
                break label259;
             case "booster":
-               String[] it = new String[]{"&7" + boosterMultiplier + "x Shard Production for 24 hours", "&8Self Destruct", "&8{time}"};
-             var54 = CollectionsKt.listOf(it);
+               String[] it_533 = new String[]{"&7" + boosterMultiplier + "x Shard Production for 24 hours", "&8Self Destruct", "&8{time}"};
+             var54 = CollectionsKt.listOf(it_533);
                break label259;
             case "sellaxe":
-               String[] it = new String[]{"&7Instantly Sells All Items in A Chest", "&8Self Destruct", "&8{time}"};
-             var54 = CollectionsKt.listOf(it);
+               String[] it_537 = new String[]{"&7Instantly Sells All Items in A Chest", "&8Self Destruct", "&8{time}"};
+             var54 = CollectionsKt.listOf(it_537);
                break label259;
          }
 
@@ -711,8 +711,8 @@ public final class DrillUtils {
       int $i$f$toTypedArray = 0;
       String[] item = (String[])$this$toTypedArray$iv.toArray(new String[0]);
       itemBuilder.addLore((String[])Arrays.copyOf(item, item.length));
-      ItemStack item = itemBuilder.build();
-      ItemMeta var10000 = item.getItemMeta();
+      ItemStack item_714 = itemBuilder.build();
+      ItemMeta var10000 = item_714.getItemMeta();
       Intrinsics.checkNotNull(var10000);
       ItemMeta meta = var10000;
       meta.getPersistentDataContainer().set(expirationKey, PersistentDataType.LONG, expirationTime);
@@ -722,8 +722,8 @@ public final class DrillUtils {
       String var10003 = type.toLowerCase(Locale.ROOT);
       Intrinsics.checkNotNullExpressionValue(var10003, "toLowerCase(...)");
       var22.set(var10001, var10002, var10003);
-      item.setItemMeta(meta);
-      return item;
+      item_714.setItemMeta(meta);
+      return item_714;
    }
 
    public final long parseTimeToMillis(@NotNull String input) {

@@ -97,12 +97,12 @@ public class SkinAPI {
       } else {
          BiConsumer var4 = (var2x, var3x) -> {
             if (var2x != null && !var2x.getProperties().isEmpty()) {
-               Optional var4 = getTextureProperty(var2x);
-               if (!var4.isPresent()) {
+               Optional var4_100 = getTextureProperty(var2x);
+               if (!var4_100.isPresent()) {
                   var2.accept(DEFAULT);
                } else {
-                  String var5 = ((Property)var4.get()).getValue();
-                  String var6 = ((Property)var4.get()).getSignature();
+                  String var5 = ((Property)var4_100.get()).getValue();
+                  String var6 = ((Property)var4_100.get()).getSignature();
                   CachedSkin var7 = new CachedSkin(var1, var5, var6);
                   var2.accept(var7);
                }

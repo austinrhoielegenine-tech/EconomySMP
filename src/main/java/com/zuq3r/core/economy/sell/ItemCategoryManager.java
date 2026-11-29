@@ -58,17 +58,17 @@ public final class ItemCategoryManager {
             ConfigurationSection var26 = typeSection.getConfigurationSection(category);
             if (var26 == null) {
                ItemCategoryManager $this$loadItemCategories_u24lambda_u241_u240 = this;
-               int element$iv = 0;
+               int element$iv_61 = 0;
                $this$loadItemCategories_u24lambda_u241_u240.plugin.getCUY().getLogger().warning("Invalid category section: " + category);
             } else {
                ConfigurationSection categorySection = var26;
                Set var27 = categorySection.getKeys(false);
                Intrinsics.checkNotNullExpressionValue(var27, "getKeys(...)");
-               Iterable $this$forEach$iv = (Iterable)var27;
-               int $i$f$forEach = 0;
+               Iterable $this$forEach$iv_67 = (Iterable)var27;
+               int $i$f$forEach_68 = 0;
 
-               for(Object element$iv : $this$forEach$iv) {
-                  String itemKey = (String)element$iv;
+               for(Object element$iv_70 : $this$forEach$iv_67) {
+                  String itemKey = (String)element$iv_70;
                   int var15 = 0;
 
                   try {

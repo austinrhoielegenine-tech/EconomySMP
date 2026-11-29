@@ -45,7 +45,7 @@ public final class SaveProfileService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().async().runAtFixedRate((a0) -> SaveProfileService.init$lambda$0(this, a0), 20L, (long)(20 * this.time * 60));
+      this.plugin.getFoliaScheduler().async().runAtFixedRate((a0) -> { SaveProfileService.init$lambda$0(this, a0); }, 20L, (long)(20 * this.time * 60));
    }
 
    private final void update() {

@@ -82,7 +82,7 @@ public final class CanvasListener implements Listener {
                }
 
                if (profile.getSettings().getNightVision()) {
-                  this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> CanvasListener.onCanvasRespawn$lambda$0(player, a0));
+                  this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { CanvasListener.onCanvasRespawn$lambda$0(player, a0); });
                }
 
                event.setRespawnLocation(spawnLoc);

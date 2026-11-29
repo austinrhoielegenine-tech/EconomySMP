@@ -147,10 +147,10 @@ public final class MainShopButton extends Button {
                }
             }
 
-            Iterable $this$forEach$iv = (Iterable)potionEffects;
-            int $i$f$forEach = 0;
+            Iterable $this$forEach$iv_150 = (Iterable)potionEffects;
+            int $i$f$forEach_151 = 0;
 
-            for(Object element$iv : $this$forEach$iv) {
+            for(Object element$iv : $this$forEach$iv_150) {
                String effectEntry = (String)element$iv;
                int var41 = 0;
                CharSequence var48 = (CharSequence)effectEntry;

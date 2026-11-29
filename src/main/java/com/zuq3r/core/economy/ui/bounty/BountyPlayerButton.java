@@ -85,14 +85,14 @@ public final class BountyPlayerButton extends Button {
       Collection $this$toTypedArray$iv = (Collection)lore;
       int $i$f$toTypedArray = 0;
       String[] $this$getButtonItem_u24lambda_u241 = (String[])$this$toTypedArray$iv.toArray(new String[0]);
-      ItemBuilder $this$getButtonItem_u24lambda_u241 = var26.addLore((String[])Arrays.copyOf($this$getButtonItem_u24lambda_u241, $this$getButtonItem_u24lambda_u241.length));
+      ItemBuilder $this$getButtonItem_u24lambda_u241_88 = var26.addLore((String[])Arrays.copyOf($this$getButtonItem_u24lambda_u241_88, $this$getButtonItem_u24lambda_u241_88.length));
       $i$f$toTypedArray = 0;
       if (material == Material.PLAYER_HEAD) {
-         $this$getButtonItem_u24lambda_u241.meta(SkullMeta.class, (a0) -> BountyPlayerButton.getButtonItem$lambda$1$0(uuid, bountyName, a0));
-         $this$getButtonItem_u24lambda_u241.data(3);
+         $this$getButtonItem_u24lambda_u241_88.meta(SkullMeta.class, (a0) -> BountyPlayerButton.getButtonItem$lambda$1$0(uuid, bountyName, a0));
+         $this$getButtonItem_u24lambda_u241_88.data(3);
       }
 
-      return $this$getButtonItem_u24lambda_u241.build();
+      return $this$getButtonItem_u24lambda_u241_88.build();
    }
 
    private static final void getButtonItem$lambda$1$0(UUID $uuid, String $bountyName, SkullMeta meta) {

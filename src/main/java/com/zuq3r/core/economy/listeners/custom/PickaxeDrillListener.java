@@ -301,10 +301,10 @@ public final class PickaxeDrillListener implements Listener {
             case 6:
                BlockFace var10000 = player.getFacing();
                Intrinsics.checkNotNullExpressionValue(var10000, "getFacing(...)");
-               BlockFace horizontalFacing = var10000;
+               BlockFace horizontalFacing_304 = var10000;
 
                for(int dy = 0; dy < 2; ++dy) {
-                  if (horizontalFacing != BlockFace.NORTH && horizontalFacing != BlockFace.SOUTH) {
+                  if (horizontalFacing_304 != BlockFace.NORTH && horizontalFacing_304 != BlockFace.SOUTH) {
                      for(int dz = -1; dz < 2; ++dz) {
                         Block var27 = centerBlock.getWorld().getBlockAt(x, y - dy, z + dz);
                         Intrinsics.checkNotNullExpressionValue(var27, "getBlockAt(...)");

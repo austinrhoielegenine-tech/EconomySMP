@@ -53,11 +53,7 @@ public final class SellHistoryMenu extends PaginatedMenu {
 
    // $FF: synthetic method
    public SellHistoryMenu(Profile var1, int var2, DefaultConstructorMarker var3) {
-      if ((var2 & 1) != 0) {
-         var1 = null;
-      }
-
-      this(var1);
+      this((((var2 & 1) != 0) ? null : var1));
    }
 
    @NotNull

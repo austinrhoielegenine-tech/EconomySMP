@@ -124,7 +124,7 @@ public final class HomeRenameListener implements Listener {
                String successMsg = var12;
                String formattedMsg = CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(successMsg, "{name}", newName, false, 4, (Object)null));
                player.sendMessage(formattedMsg);
-               this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> HomeRenameListener.onChat$lambda$0(profile, player, a0));
+               this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { HomeRenameListener.onChat$lambda$0(profile, player, a0); });
             }
          }
       }

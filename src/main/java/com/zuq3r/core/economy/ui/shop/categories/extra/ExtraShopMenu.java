@@ -45,11 +45,7 @@ public final class ExtraShopMenu extends Menu {
 
    // $FF: synthetic method
    public ExtraShopMenu(int var1, int var2, DefaultConstructorMarker var3) {
-      if ((var2 & 1) != 0) {
-         var1 = 1;
-      }
-
-      this(var1);
+      this((((var2 & 1) != 0) ? 1 : var1));
    }
 
    @NotNull

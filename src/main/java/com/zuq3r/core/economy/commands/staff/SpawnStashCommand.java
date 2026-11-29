@@ -78,7 +78,7 @@ public final class SpawnStashCommand {
          byte var8 = 1;
          if (type != null) {
             if (type == var8) {
-               TaskImplementation var17 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> SpawnStashCommand.onDefault$lambda$0(baseBlock, player, type, a0));
+               TaskImplementation var17 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> { SpawnStashCommand.onDefault$lambda$0(baseBlock, player, type, a0); });
                Intrinsics.checkNotNull(var17);
                return;
             }
@@ -87,7 +87,7 @@ public final class SpawnStashCommand {
          var8 = 2;
          if (type != null) {
             if (type == var8) {
-               TaskImplementation var16 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> SpawnStashCommand.onDefault$lambda$1(player, type, baseBlock, right, forward, a0));
+               TaskImplementation var16 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> { SpawnStashCommand.onDefault$lambda$1(player, type, baseBlock, right, forward, a0); });
                Intrinsics.checkNotNull(var16);
                return;
             }
@@ -96,7 +96,7 @@ public final class SpawnStashCommand {
          var8 = 3;
          if (type != null) {
             if (type == var8) {
-               TaskImplementation var15 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> SpawnStashCommand.onDefault$lambda$2(player, type, baseBlock, right, forward, a0));
+               TaskImplementation var15 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> { SpawnStashCommand.onDefault$lambda$2(player, type, baseBlock, right, forward, a0); });
                Intrinsics.checkNotNull(var15);
                return;
             }
@@ -105,7 +105,7 @@ public final class SpawnStashCommand {
          var8 = 4;
          if (type != null) {
             if (type == var8) {
-               TaskImplementation var14 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> SpawnStashCommand.onDefault$lambda$3(forward, player, type, baseBlock, right, a0));
+               TaskImplementation var14 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> { SpawnStashCommand.onDefault$lambda$3(forward, player, type, baseBlock, right, a0); });
                Intrinsics.checkNotNull(var14);
                return;
             }
@@ -114,7 +114,7 @@ public final class SpawnStashCommand {
          var8 = 5;
          if (type != null) {
             if (type == var8) {
-               TaskImplementation var13 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> SpawnStashCommand.onDefault$lambda$4(player, type, baseBlock, right, forward, a0));
+               TaskImplementation var13 = this.getPlugin().getFoliaScheduler().region(loc).run((a0) -> { SpawnStashCommand.onDefault$lambda$4(player, type, baseBlock, right, forward, a0); });
                Intrinsics.checkNotNull(var13);
                return;
             }
@@ -185,7 +185,7 @@ public final class SpawnStashCommand {
          }
       }
 
-      Function2 setChest = (a0, a1) -> SpawnStashCommand.onDefault$lambda$1$0(forward, baseBlock, right, a0, a1);
+      Function2 setChest = (a0, a1) -> SpawnStashCommand.onDefault$lambda$1$0($forward, $baseBlock, $right, a0, a1);
       setChest.invoke(-1, Type.RIGHT);
       setChest.invoke(0, Type.LEFT);
       setChest.invoke(1, Type.RIGHT);
@@ -233,7 +233,7 @@ public final class SpawnStashCommand {
          state.update(true, false);
       }
 
-      Function1 setChest = (a0) -> SpawnStashCommand.onDefault$lambda$2$0(forward, baseBlock, right, a0);
+      Function1 setChest = (a0) -> SpawnStashCommand.onDefault$lambda$2$0($forward, $baseBlock, $right, a0);
       setChest.invoke(-1);
       setChest.invoke(1);
       onDefault$getBlock($baseBlock, $right, $forward, 1, 1, 2).setType(Material.GOLD_ORE);
@@ -321,7 +321,7 @@ public final class SpawnStashCommand {
          }
       }
 
-      Function1 setChest = (a0) -> SpawnStashCommand.onDefault$lambda$4$0(forward, baseBlock, right, a0);
+      Function1 setChest = (a0) -> SpawnStashCommand.onDefault$lambda$4$0($forward, $baseBlock, $right, a0);
       setChest.invoke(-1);
       setChest.invoke(1);
       onDefault$getBlock($baseBlock, $right, $forward, 0, 0, 2).setType(Material.BUDDING_AMETHYST);

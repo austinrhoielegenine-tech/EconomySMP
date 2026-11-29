@@ -105,7 +105,7 @@ public final class ProgressUpdateService {
                   }
 
                   List finalLines = (List)destination$iv$iv;
-                  this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> ProgressUpdateService.updatePlayerStats$lambda$3(finalLines, player, a0));
+                  this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { ProgressUpdateService.updatePlayerStats$lambda$3(finalLines, player, a0); });
                }
             }
          }
@@ -146,9 +146,9 @@ public final class ProgressUpdateService {
       int $i$f$forEach = 0;
 
       for(Object element$iv : $this$forEach$iv) {
-         String it = (String)element$iv;
+         String it_149 = (String)element$iv;
          int var8 = 0;
-         $player.sendMessage(it);
+         $player.sendMessage(it_149);
       }
 
    }

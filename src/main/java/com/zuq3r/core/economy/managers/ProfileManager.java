@@ -642,18 +642,18 @@ public final class ProfileManager {
          $this$save_u24lambda_u240.append("mobsKilled", Boxing.boxInt(profile.getMobsKilled()));
          $this$save_u24lambda_u240.append("moneySpent", Boxing.boxDouble(profile.getMoneySpent()));
          $this$save_u24lambda_u240.append("moneyMade", Boxing.boxDouble(profile.getMoneyMade()));
-         Document $this$save_u24lambda_u240 = new Document();
+         Document $this$save_u24lambda_u240_645 = new Document();
          int soldItems = 0;
-         $this$save_u24lambda_u240.append("home1", profile.getHomes().getHome1());
-         $this$save_u24lambda_u240.append("home2", profile.getHomes().getHome2());
-         $this$save_u24lambda_u240.append("home3", profile.getHomes().getHome3());
-         $this$save_u24lambda_u240.append("home4", profile.getHomes().getHome4());
-         $this$save_u24lambda_u240.append("home5", profile.getHomes().getHome5());
-         $this$save_u24lambda_u240.append("home6", profile.getHomes().getHome6());
-         $this$save_u24lambda_u240.append("home7", profile.getHomes().getHome7());
-         $this$save_u24lambda_u240.append("home8", profile.getHomes().getHome8());
-         $this$save_u24lambda_u240.append("home9", profile.getHomes().getHome9());
-         $this$save_u24lambda_u240.append("home10", profile.getHomes().getHome10());
+         $this$save_u24lambda_u240_645.append("home1", profile.getHomes().getHome1());
+         $this$save_u24lambda_u240_645.append("home2", profile.getHomes().getHome2());
+         $this$save_u24lambda_u240_645.append("home3", profile.getHomes().getHome3());
+         $this$save_u24lambda_u240_645.append("home4", profile.getHomes().getHome4());
+         $this$save_u24lambda_u240_645.append("home5", profile.getHomes().getHome5());
+         $this$save_u24lambda_u240_645.append("home6", profile.getHomes().getHome6());
+         $this$save_u24lambda_u240_645.append("home7", profile.getHomes().getHome7());
+         $this$save_u24lambda_u240_645.append("home8", profile.getHomes().getHome8());
+         $this$save_u24lambda_u240_645.append("home9", profile.getHomes().getHome9());
+         $this$save_u24lambda_u240_645.append("home10", profile.getHomes().getHome10());
          Document $this$save_u24lambda_u241 = new Document();
          int progressDocument = 0;
          $this$save_u24lambda_u241.append("showScoreboard", Boxing.boxBoolean(profile.getSettings().getShowScoreboard()));
@@ -676,8 +676,8 @@ public final class ProfileManager {
          $this$save_u24lambda_u241.append("fastCrystals", Boxing.boxBoolean(profile.getSettings().getFastCrystals()));
          $this$save_u24lambda_u241.append("worthDisplay", Boxing.boxBoolean(profile.getSettings().getWorthDisplay()));
          $this$save_u24lambda_u241.append("nightVision", Boxing.boxBoolean(profile.getSettings().getNightVision()));
-         Document $this$save_u24lambda_u242 = new Document();
-         Document $this$save_u24lambda_u243 = $this$save_u24lambda_u242;
+         Document $this$save_u24lambda_u242_679 = new Document();
+         Document $this$save_u24lambda_u243 = $this$save_u24lambda_u242_679;
          int var10 = 0;
          Map $this$forEach$iv = profile.getSellHistory().getSoldItems();
          int $i$f$forEach = 0;
@@ -692,10 +692,10 @@ public final class ProfileManager {
          $this$save_u24lambda_u243 = new Document();
          Document $this$save_u24lambda_u244 = $this$save_u24lambda_u243;
          int var31 = 0;
-         Map $this$forEach$iv = profile.getStats();
-         int $i$f$forEach = 0;
+         Map $this$forEach$iv_695 = profile.getStats();
+         int $i$f$forEach_696 = 0;
 
-         for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
+         for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv_695.entrySet()) {
             int var35 = 0;
             String key = (String)element$iv.getKey();
             ProgressData statData = (ProgressData)element$iv.getValue();
@@ -707,10 +707,10 @@ public final class ProfileManager {
             $this$save_u24lambda_u244.append(key, var20);
          }
 
-         ((Map)$this$save_u24lambda_u240).put("homes", $this$save_u24lambda_u240);
-         ((Map)$this$save_u24lambda_u240).put("settings", $this$save_u24lambda_u241);
-         ((Map)$this$save_u24lambda_u240).put("sellHistory", $this$save_u24lambda_u242);
-         ((Map)$this$save_u24lambda_u240).put("progress", $this$save_u24lambda_u243);
+         ((Map)$this$save_u24lambda_u240_645).put("homes", $this$save_u24lambda_u240_645);
+         ((Map)$this$save_u24lambda_u240_645).put("settings", $this$save_u24lambda_u241);
+         ((Map)$this$save_u24lambda_u240_645).put("sellHistory", $this$save_u24lambda_u242_679);
+         ((Map)$this$save_u24lambda_u240_645).put("progress", $this$save_u24lambda_u243);
          Object var37 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<Unit>((Continuation)null) {
             int label;
 

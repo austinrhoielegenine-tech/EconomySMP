@@ -84,12 +84,12 @@ public final class AfkMenu extends Menu {
                Object $this$getButtons_u24lambda_u240_u240;
                try {
                   Result.Companion var42 = Result.Companion;
-                  AfkMenu $this$getButtons_u24lambda_u240_u240 = var13;
+                  AfkMenu $this$getButtons_u24lambda_u240_u240_87 = var13;
                   int var15 = 0;
-                  $this$getButtons_u24lambda_u240_u240 = Result.constructor-impl(Material.valueOf(materialName));
+                  $this$getButtons_u24lambda_u240_u240_87 = Result.constructor-impl(Material.valueOf(materialName));
                } catch (Throwable var19) {
                   Result.Companion var41 = Result.Companion;
-                  $this$getButtons_u24lambda_u240_u240 = Result.constructor-impl(ResultKt.createFailure(var19));
+                  $this$getButtons_u24lambda_u240_u240_87 = Result.constructor-impl(ResultKt.createFailure(var19));
                }
 
                Object var43;
@@ -139,12 +139,12 @@ public final class AfkMenu extends Menu {
             Object $this$getButtons_u24lambda_u241;
             try {
                Result.Companion var49 = Result.Companion;
-               AfkMenu $this$getButtons_u24lambda_u241 = displayName;
+               AfkMenu $this$getButtons_u24lambda_u241_142 = displayName;
                int var29 = 0;
-               $this$getButtons_u24lambda_u241 = Result.constructor-impl(Material.valueOf(materialName));
+               $this$getButtons_u24lambda_u241_142 = Result.constructor-impl(Material.valueOf(materialName));
             } catch (Throwable var18) {
                Result.Companion var48 = Result.Companion;
-               $this$getButtons_u24lambda_u241 = Result.constructor-impl(ResultKt.createFailure(var18));
+               $this$getButtons_u24lambda_u241_142 = Result.constructor-impl(ResultKt.createFailure(var18));
             }
 
             Object var50;
@@ -161,7 +161,7 @@ public final class AfkMenu extends Menu {
                var51 = "afk";
             }
 
-            String displayName = var51;
+            String displayName_164 = var51;
             Collection var31 = (Collection)randomSection.getStringList("LORE");
             Object var52;
             if (var31.isEmpty()) {
@@ -172,7 +172,7 @@ public final class AfkMenu extends Menu {
             }
 
             List lore = (List)var52;
-            buttons.put($i$f$forEach, new RandomAfkButton(material, displayName, lore));
+            buttons.put($i$f$forEach, new RandomAfkButton(material, displayName_164, lore));
          }
 
          return buttons;

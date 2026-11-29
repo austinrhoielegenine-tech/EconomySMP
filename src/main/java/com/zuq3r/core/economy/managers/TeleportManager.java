@@ -197,7 +197,7 @@ public final class TeleportManager {
                   countdown.element = var10001;
                }
 
-               TaskImplementation var30 = this.getPlugin().getFoliaScheduler().global().runAtFixedRate((a0) -> TeleportManager.addTeleport$lambda$5(player, this, uuid, countdown, locationProvider, validator, cooldownSeconds, type, a0), 1L, 20L);
+               TaskImplementation var30 = this.getPlugin().getFoliaScheduler().global().runAtFixedRate((a0) -> { TeleportManager.addTeleport$lambda$5(player, this, uuid, countdown, locationProvider, validator, cooldownSeconds, type, a0); }, 1L, 20L);
                Intrinsics.checkNotNullExpressionValue(var30, "runAtFixedRate(...)");
                TaskImplementation task = var30;
                ((Map)this.tasks).put(uuid, task);
@@ -255,9 +255,9 @@ public final class TeleportManager {
          for(int var7 = replacements.length; var6 < var7; ++var6) {
             Object element$iv = $this$forEach$iv[var6];
             int var10 = 0;
-            String key = (String)((Pair)element$iv).component1();
+            String key_258 = (String)((Pair)element$iv).component1();
             String value = (String)((Pair)element$iv).component2();
-            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key, value, false, 4, (Object)null);
+            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key_258, value, false, 4, (Object)null);
          }
 
          return CC.INSTANCE.translate(var13);
@@ -293,7 +293,7 @@ public final class TeleportManager {
                return;
             }
 
-            this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run((a0) -> TeleportManager.addTeleport$lambda$5$0(player, destination, this, cooldownSeconds, type, a0));
+            this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run((a0) -> { TeleportManager.addTeleport$lambda$5$0($player, destination, this$0, $cooldownSeconds, $type, a0); });
             this$0.tasks.remove($uuid);
             it.cancel();
          } else {

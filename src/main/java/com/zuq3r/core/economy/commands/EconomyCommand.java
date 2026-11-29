@@ -368,7 +368,6 @@ public final class EconomyCommand {
 
    @Subcommand({"setWorth"})
    public final void onSetWorth(@NotNull Player player, double price, @NotNull String type) {
-      Object name = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(type, "type");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
@@ -379,7 +378,7 @@ public final class EconomyCommand {
             player.sendMessage(CC.INSTANCE.translate("&cHold an item in your hand."));
          } else {
             label41: {
-               switch (name) {
+               switch (item.getType().name()) {
                   case "POTION":
                   case "LINGERING_POTION":
                   case "TIPPED_ARROW":

@@ -79,11 +79,11 @@ public final class RTPZoneService {
             for(Object element$iv : $this$forEach$iv) {
                Player player = (Player)element$iv;
                int var7 = 0;
-               Iterable $this$forEach$iv = (Iterable)INSTANCE.getPlugin().getManagerHandler().getCuboidManager().getAllCuboids();
-               int $i$f$forEach = 0;
+               Iterable $this$forEach$iv_82 = (Iterable)INSTANCE.getPlugin().getManagerHandler().getCuboidManager().getAllCuboids();
+               int $i$f$forEach_83 = 0;
 
-               for(Object element$iv : $this$forEach$iv) {
-                  Cuboid cuboid = (Cuboid)element$iv;
+               for(Object element$iv_85 : $this$forEach$iv_82) {
+                  Cuboid cuboid = (Cuboid)element$iv_85;
                   int var13 = 0;
                   if (StringsKt.contains((CharSequence)cuboid.getName(), (CharSequence)"rtp", true)) {
                      CuboidUtils var43 = INSTANCE.getPlugin().getManagerHandler().getCuboidManager().getCuboidArea(cuboid);
@@ -100,10 +100,10 @@ public final class RTPZoneService {
             Location location = sharedLocation;
             if (location != null && !((Collection)playersToTeleport).isEmpty()) {
                ThreadLocalRandom random = ThreadLocalRandom.current();
-               Iterable $this$forEach$iv = (Iterable)playersToTeleport;
-               int $i$f$forEach = 0;
+               Iterable $this$forEach$iv_103 = (Iterable)playersToTeleport;
+               int $i$f$forEach_104 = 0;
 
-               for(Object element$iv : $this$forEach$iv) {
+               for(Object element$iv : $this$forEach$iv_103) {
                   Player player = (Player)element$iv;
                   int var33 = 0;
                   double offsetX = random.nextDouble((double)-5.0F, (double)5.0F);
@@ -111,7 +111,7 @@ public final class RTPZoneService {
                   Location var44 = location.clone().add(offsetX, (double)0.0F, offsetZ);
                   Intrinsics.checkNotNullExpressionValue(var44, "add(...)");
                   Location targetLocation = var44;
-                  INSTANCE.getPlugin().getFoliaScheduler().region(targetLocation).run((a0) -> RTPZoneService.update$lambda$1$0(targetLocation, player, a0));
+                  INSTANCE.getPlugin().getFoliaScheduler().region(targetLocation).run((a0) -> { RTPZoneService.update$lambda$1$0(targetLocation, player, a0); });
                }
             }
 
@@ -144,11 +144,11 @@ public final class RTPZoneService {
          for(Object element$iv : $this$forEach$iv) {
             Player player = (Player)element$iv;
             int var28 = 0;
-            Iterable $this$forEach$iv = (Iterable)INSTANCE.getPlugin().getManagerHandler().getCuboidManager().getAllCuboids();
-            int $i$f$forEach = 0;
+            Iterable $this$forEach$iv_147 = (Iterable)INSTANCE.getPlugin().getManagerHandler().getCuboidManager().getAllCuboids();
+            int $i$f$forEach_148 = 0;
 
-            for(Object element$iv : $this$forEach$iv) {
-               Cuboid cuboid = (Cuboid)element$iv;
+            for(Object element$iv_150 : $this$forEach$iv_147) {
+               Cuboid cuboid = (Cuboid)element$iv_150;
                int var39 = 0;
                if (StringsKt.contains((CharSequence)cuboid.getName(), (CharSequence)"rtp", true)) {
                   CuboidUtils var47 = INSTANCE.getPlugin().getManagerHandler().getCuboidManager().getCuboidArea(cuboid);
@@ -246,7 +246,7 @@ public final class RTPZoneService {
          $targetLocation.setY((double)$targetLocation.getWorld().getHighestBlockYAt($targetLocation) + (double)1.0F);
       }
 
-      INSTANCE.getPlugin().getFoliaScheduler().entity((Entity)$player).run((a0) -> RTPZoneService.update$lambda$1$0$0(player, targetLocation, a0));
+      INSTANCE.getPlugin().getFoliaScheduler().entity((Entity)$player).run((a0) -> { RTPZoneService.update$lambda$1$0$0($player, $targetLocation, a0); });
    }
 
    private static final void update$lambda$1$0$0(Player $player, Location $targetLocation, TaskImplementation it) {
@@ -277,7 +277,7 @@ public final class RTPZoneService {
          Location location = new Location($world, (double)$x + (double)0.5F, (double)y, (double)$z + (double)0.5F);
          Pair safetyResult = RTPUtils.INSTANCE.checkSafety(location);
          if ((Boolean)safetyResult.getFirst()) {
-            TaskImplementation var9 = INSTANCE.getPlugin().getFoliaScheduler().global().run((a0) -> RTPZoneService.findSharedSafeLocation$lambda$0$0(location, a0));
+            TaskImplementation var9 = INSTANCE.getPlugin().getFoliaScheduler().global().run((a0) -> { RTPZoneService.findSharedSafeLocation$lambda$0$0(location, a0); });
             Intrinsics.checkNotNull(var9);
          } else {
             INSTANCE.findSharedSafeLocation($attempt + 1, $world);

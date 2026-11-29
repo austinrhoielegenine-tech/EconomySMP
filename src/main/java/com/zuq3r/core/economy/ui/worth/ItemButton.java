@@ -60,15 +60,7 @@ public final class ItemButton extends Button {
 
    // $FF: synthetic method
    public ItemButton(Material var1, double var2, String var4, Map var5, PotionType var6, int var7, DefaultConstructorMarker var8) {
-      if ((var7 & 8) != 0) {
-         var5 = MapsKt.emptyMap();
-      }
-
-      if ((var7 & 16) != 0) {
-         var6 = null;
-      }
-
-      this(var1, var2, var4, var5, var6);
+      this(var1, var2, var4, (((var7 & 8) != 0) ? MapsKt.emptyMap() : var5), (((var7 & 16) != 0) ? null : var6));
    }
 
    public final double getPrice() {

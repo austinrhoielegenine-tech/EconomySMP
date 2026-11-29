@@ -44,11 +44,7 @@ public final class TpaConfirmMenu extends Menu {
 
    // $FF: synthetic method
    public TpaConfirmMenu(Player var1, boolean var2, String var3, int var4, DefaultConstructorMarker var5) {
-      if ((var4 & 2) != 0) {
-         var2 = false;
-      }
-
-      this(var1, var2, var3);
+      this(var1, (((var4 & 2) != 0) ? false : var2), var3);
    }
 
    @NotNull

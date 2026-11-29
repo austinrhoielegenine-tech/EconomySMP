@@ -161,7 +161,7 @@ public final class StatsCommand {
                            }
 
                            Profile statsProfile = var16;
-                           StatsCommand.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> invokeSuspend$lambda$0(statsProfile, player, it));
+                           StatsCommand.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> { invokeSuspend$lambda$0(statsProfile, player, it); });
                            return Unit.INSTANCE;
                         } catch (Exception var5) {
                            var10000 = var5;

@@ -64,7 +64,7 @@ public final class SetupListener implements Listener {
             Location location = LocationUtils.INSTANCE.getRandomLocation("LOCATIONS.SPAWN-LOCATION");
             if (location != null) {
                int var7 = 0;
-               EconomyPlugin.Companion.getINSTANCE().getFoliaScheduler().entity((Entity)player).run((a0) -> SetupListener.onSpawnVoid$lambda$0$0(player, location, a0));
+               EconomyPlugin.Companion.getINSTANCE().getFoliaScheduler().entity((Entity)player).run((a0) -> { SetupListener.onSpawnVoid$lambda$0$0(player, location, a0); });
             }
          }
 
@@ -84,7 +84,7 @@ public final class SetupListener implements Listener {
                Location location = LocationUtils.INSTANCE.getRandomLocation("LOCATIONS.AFK-LOCATION");
                if (location != null) {
                   int var5 = 0;
-                  EconomyPlugin.Companion.getINSTANCE().getFoliaScheduler().entity((Entity)player).run((a0) -> SetupListener.onPlayerPortal$lambda$0$0(player, location, a0));
+                  EconomyPlugin.Companion.getINSTANCE().getFoliaScheduler().entity((Entity)player).run((a0) -> { SetupListener.onPlayerPortal$lambda$0$0(player, location, a0); });
                }
             }
 

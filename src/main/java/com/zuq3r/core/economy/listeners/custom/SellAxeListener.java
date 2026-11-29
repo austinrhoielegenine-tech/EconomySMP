@@ -274,9 +274,9 @@ public final class SellAxeListener implements Listener {
                      }
                   }, 3, (Object)null);
                   double finalTotalWorth = sellResult.getTotalWorth();
-                  TaskImplementation var17 = this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> SellAxeListener.sellChestItems$lambda$1$0(finalTotalWorth, this, sellResult, inventory, player, profile, a0));
+                  TaskImplementation var17 = this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { SellAxeListener.sellChestItems$lambda$1$0(finalTotalWorth, this, sellResult, inventory, player, profile, a0); });
                } catch (Exception e) {
-                  TaskImplementation sellResult = this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> SellAxeListener.sellChestItems$lambda$1$1(this, player, inventory, e, a0));
+                  TaskImplementation sellResult = this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { SellAxeListener.sellChestItems$lambda$1$1(this, player, inventory, e, a0); });
                }
 
             }
@@ -388,7 +388,7 @@ public final class SellAxeListener implements Listener {
                               var10000.depositPlayer((OfflinePlayer)$player, $finalTotalWorth);
                            }
 
-                           this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run(it -> invokeSuspend$lambda$0(this$0, formattedWorth, $player, $profile, $finalTotalWorth, it));
+                           this$0.getPlugin().getFoliaScheduler().entity((Entity)$player).run(it -> { invokeSuspend$lambda$0(this$0, formattedWorth, $player, $profile, $finalTotalWorth, it); });
                         } catch (Exception e) {
                            e.printStackTrace();
                         }

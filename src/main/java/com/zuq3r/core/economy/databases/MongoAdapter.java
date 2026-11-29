@@ -446,18 +446,18 @@ public final class MongoAdapter implements DatabaseAdapter {
       $this$saveProfile_u24lambda_u240.append("moneyMade", Boxing.boxDouble(profile.getMoneyMade()));
       $this$saveProfile_u24lambda_u240.append("skinTexture", profile.getSkinTexture());
       $this$saveProfile_u24lambda_u240.append("skinSignature", profile.getSkinSignature());
-      Document $this$saveProfile_u24lambda_u240 = new Document();
+      Document $this$saveProfile_u24lambda_u240_449 = new Document();
       int soldItems = 0;
-      $this$saveProfile_u24lambda_u240.append("home1", profile.getHomes().getHome1());
-      $this$saveProfile_u24lambda_u240.append("home2", profile.getHomes().getHome2());
-      $this$saveProfile_u24lambda_u240.append("home3", profile.getHomes().getHome3());
-      $this$saveProfile_u24lambda_u240.append("home4", profile.getHomes().getHome4());
-      $this$saveProfile_u24lambda_u240.append("home5", profile.getHomes().getHome5());
-      $this$saveProfile_u24lambda_u240.append("home6", profile.getHomes().getHome6());
-      $this$saveProfile_u24lambda_u240.append("home7", profile.getHomes().getHome7());
-      $this$saveProfile_u24lambda_u240.append("home8", profile.getHomes().getHome8());
-      $this$saveProfile_u24lambda_u240.append("home9", profile.getHomes().getHome9());
-      $this$saveProfile_u24lambda_u240.append("home10", profile.getHomes().getHome10());
+      $this$saveProfile_u24lambda_u240_449.append("home1", profile.getHomes().getHome1());
+      $this$saveProfile_u24lambda_u240_449.append("home2", profile.getHomes().getHome2());
+      $this$saveProfile_u24lambda_u240_449.append("home3", profile.getHomes().getHome3());
+      $this$saveProfile_u24lambda_u240_449.append("home4", profile.getHomes().getHome4());
+      $this$saveProfile_u24lambda_u240_449.append("home5", profile.getHomes().getHome5());
+      $this$saveProfile_u24lambda_u240_449.append("home6", profile.getHomes().getHome6());
+      $this$saveProfile_u24lambda_u240_449.append("home7", profile.getHomes().getHome7());
+      $this$saveProfile_u24lambda_u240_449.append("home8", profile.getHomes().getHome8());
+      $this$saveProfile_u24lambda_u240_449.append("home9", profile.getHomes().getHome9());
+      $this$saveProfile_u24lambda_u240_449.append("home10", profile.getHomes().getHome10());
       Document $this$saveProfile_u24lambda_u241 = new Document();
       int progressDoc = 0;
       $this$saveProfile_u24lambda_u241.append("showScoreboard", Boxing.boxBoolean(profile.getSettings().getShowScoreboard()));
@@ -482,8 +482,8 @@ public final class MongoAdapter implements DatabaseAdapter {
       $this$saveProfile_u24lambda_u241.append("nightVision", Boxing.boxBoolean(profile.getSettings().getNightVision()));
       $this$saveProfile_u24lambda_u241.append("destroyPearlOnDeath", Boxing.boxBoolean(profile.getSettings().getDestroyPearlOnDeath()));
       $this$saveProfile_u24lambda_u241.append("randomizedCoords", Boxing.boxBoolean(profile.getSettings().getRandomizedCoords()));
-      Document $this$saveProfile_u24lambda_u242 = new Document();
-      Document $this$saveProfile_u24lambda_u243 = $this$saveProfile_u24lambda_u242;
+      Document $this$saveProfile_u24lambda_u242_485 = new Document();
+      Document $this$saveProfile_u24lambda_u243 = $this$saveProfile_u24lambda_u242_485;
       int var9 = 0;
       Map $this$forEach$iv = profile.getSellHistory().getSoldItems();
       int $i$f$forEach = 0;
@@ -498,10 +498,10 @@ public final class MongoAdapter implements DatabaseAdapter {
       $this$saveProfile_u24lambda_u243 = new Document();
       Document $this$saveProfile_u24lambda_u244 = $this$saveProfile_u24lambda_u243;
       int var30 = 0;
-      Map $this$forEach$iv = profile.getStats();
-      int $i$f$forEach = 0;
+      Map $this$forEach$iv_501 = profile.getStats();
+      int $i$f$forEach_502 = 0;
 
-      for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv.entrySet()) {
+      for(Map.Entry element$iv : (Iterable<Map.Entry>)(Iterable)$this$forEach$iv_501.entrySet()) {
          int var34 = 0;
          String key = (String)element$iv.getKey();
          ProgressData statData = (ProgressData)element$iv.getValue();
@@ -513,10 +513,10 @@ public final class MongoAdapter implements DatabaseAdapter {
          $this$saveProfile_u24lambda_u244.append(key, var19);
       }
 
-      ((Map)$this$saveProfile_u24lambda_u240).put("homes", $this$saveProfile_u24lambda_u240);
-      ((Map)$this$saveProfile_u24lambda_u240).put("settings", $this$saveProfile_u24lambda_u241);
-      ((Map)$this$saveProfile_u24lambda_u240).put("sellHistory", $this$saveProfile_u24lambda_u242);
-      ((Map)$this$saveProfile_u24lambda_u240).put("progress", $this$saveProfile_u24lambda_u243);
+      ((Map)$this$saveProfile_u24lambda_u240_449).put("homes", $this$saveProfile_u24lambda_u240_449);
+      ((Map)$this$saveProfile_u24lambda_u240_449).put("settings", $this$saveProfile_u24lambda_u241);
+      ((Map)$this$saveProfile_u24lambda_u240_449).put("sellHistory", $this$saveProfile_u24lambda_u242_485);
+      ((Map)$this$saveProfile_u24lambda_u240_449).put("progress", $this$saveProfile_u24lambda_u243);
       Object var10000 = com.zuq3r.core.economy.utils.KtDefaults.withContext((CoroutineContext)Dispatchers.getIO(), new SuspendFn2<UpdateResult>((Continuation)null) {
          int label;
 
@@ -525,7 +525,7 @@ public final class MongoAdapter implements DatabaseAdapter {
             switch (this.label) {
                case 0:
                   ResultKt.throwOnFailure($result);
-                  return MongoAdapter.this.handler.getProfileCollection().replaceOne(Filters.eq("uuid", profile.getUuid().toString()), $this$saveProfile_u24lambda_u240, (new ReplaceOptions()).upsert(true));
+                  return MongoAdapter.this.handler.getProfileCollection().replaceOne(Filters.eq("uuid", profile.getUuid().toString()), $this$saveProfile_u24lambda_u240_449, (new ReplaceOptions()).upsert(true));
                default:
                   throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }

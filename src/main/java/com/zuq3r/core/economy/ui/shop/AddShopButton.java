@@ -56,11 +56,7 @@ public final class AddShopButton extends Button {
 
    // $FF: synthetic method
    public AddShopButton(String var1, int var2, KMutableProperty0 var3, boolean var4, Material var5, int var6, DefaultConstructorMarker var7) {
-      if ((var6 & 8) != 0) {
-         var4 = false;
-      }
-
-      this(var1, var2, var3, var4, var5);
+      this(var1, var2, var3, (((var6 & 8) != 0) ? false : var4), var5);
    }
 
    @NotNull

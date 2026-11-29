@@ -61,7 +61,7 @@ public final class ShardsService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> ShardsService.init$lambda$0(this, a0), 20L, 20L);
+      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> { ShardsService.init$lambda$0(this, a0); }, 20L, 20L);
    }
 
    private final void update() {
@@ -75,11 +75,11 @@ public final class ShardsService {
             for(Object element$iv : $this$forEach$iv) {
                Player player = (Player)element$iv;
                int var6 = 0;
-               Iterable $this$forEach$iv = (Iterable)this.plugin.getManagerHandler().getCuboidManager().getAllCuboids();
-               int $i$f$forEach = 0;
+               Iterable $this$forEach$iv_78 = (Iterable)this.plugin.getManagerHandler().getCuboidManager().getAllCuboids();
+               int $i$f$forEach_79 = 0;
 
-               for(Object element$iv : $this$forEach$iv) {
-                  Cuboid cuboid = (Cuboid)element$iv;
+               for(Object element$iv_81 : $this$forEach$iv_78) {
+                  Cuboid cuboid = (Cuboid)element$iv_81;
                   int var12 = 0;
                   if (StringsKt.contains((CharSequence)cuboid.getName(), (CharSequence)"afk", true)) {
                      CuboidUtils var34 = this.plugin.getManagerHandler().getCuboidManager().getCuboidArea(cuboid);
@@ -124,11 +124,11 @@ public final class ShardsService {
          for(Object element$iv : $this$forEach$iv) {
             Player player = (Player)element$iv;
             int var26 = 0;
-            Iterable $this$forEach$iv = (Iterable)this.plugin.getManagerHandler().getCuboidManager().getAllCuboids();
-            int $i$f$forEach = 0;
+            Iterable $this$forEach$iv_127 = (Iterable)this.plugin.getManagerHandler().getCuboidManager().getAllCuboids();
+            int $i$f$forEach_128 = 0;
 
-            for(Object element$iv : $this$forEach$iv) {
-               Cuboid cuboid = (Cuboid)element$iv;
+            for(Object element$iv_130 : $this$forEach$iv_127) {
+               Cuboid cuboid = (Cuboid)element$iv_130;
                int var32 = 0;
                if (StringsKt.contains((CharSequence)cuboid.getName(), (CharSequence)"afk", true)) {
                   CuboidUtils var39 = this.plugin.getManagerHandler().getCuboidManager().getCuboidArea(cuboid);

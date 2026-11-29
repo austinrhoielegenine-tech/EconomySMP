@@ -79,9 +79,9 @@ public final class WarpCommand {
          int var6 = 0;
          Collection var3 = !it.isEmpty() ? it : null;
          if (var3 != null) {
-            String it = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)var3, (CharSequence)", ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, WarpCommand::showAvailableWarps$lambda$1, 30, (Object)null);
-            if (it != null) {
-               var10000 = it;
+            String it_82 = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)var3, (CharSequence)", ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, WarpCommand::showAvailableWarps$lambda$1, 30, (Object)null);
+            if (it_82 != null) {
+               var10000 = it_82;
                break label21;
             }
          }

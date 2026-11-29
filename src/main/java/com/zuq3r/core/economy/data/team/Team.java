@@ -92,51 +92,7 @@ public final class Team {
 
    // $FF: synthetic method
    public Team(String var1, String var2, UUID var3, String var4, String var5, boolean var6, Set var7, Set var8, Set var9, Set var10, Set var11, Set var12, int var13, DefaultConstructorMarker var14) {
-      if ((var13 & 2) != 0) {
-         var2 = null;
-      }
-
-      if ((var13 & 4) != 0) {
-         var3 = null;
-      }
-
-      if ((var13 & 8) != 0) {
-         var4 = null;
-      }
-
-      if ((var13 & 16) != 0) {
-         var5 = null;
-      }
-
-      if ((var13 & 32) != 0) {
-         var6 = false;
-      }
-
-      if ((var13 & 64) != 0) {
-         var7 = (Set)(new LinkedHashSet());
-      }
-
-      if ((var13 & 128) != 0) {
-         var8 = (Set)(new LinkedHashSet());
-      }
-
-      if ((var13 & 256) != 0) {
-         var9 = (Set)(new LinkedHashSet());
-      }
-
-      if ((var13 & 512) != 0) {
-         var10 = (Set)(new LinkedHashSet());
-      }
-
-      if ((var13 & 1024) != 0) {
-         var11 = (Set)(new LinkedHashSet());
-      }
-
-      if ((var13 & 2048) != 0) {
-         var12 = (Set)(new LinkedHashSet());
-      }
-
-      this(var1, var2, var3, var4, var5, var6, var7, var8, var9, var10, var11, var12);
+      this(var1, (((var13 & 2) != 0) ? null : var2), (((var13 & 4) != 0) ? null : var3), (((var13 & 8) != 0) ? null : var4), (((var13 & 16) != 0) ? null : var5), (((var13 & 32) != 0) ? false : var6), (((var13 & 64) != 0) ? (Set)(new LinkedHashSet()) : var7), (((var13 & 128) != 0) ? (Set)(new LinkedHashSet()) : var8), (((var13 & 256) != 0) ? (Set)(new LinkedHashSet()) : var9), (((var13 & 512) != 0) ? (Set)(new LinkedHashSet()) : var10), (((var13 & 1024) != 0) ? (Set)(new LinkedHashSet()) : var11), (((var13 & 2048) != 0) ? (Set)(new LinkedHashSet()) : var12));
    }
 
    @NotNull

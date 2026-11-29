@@ -973,7 +973,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  PreparedStatement ps = (PreparedStatement)var7;
                                  int var10 = 0;
                                  ps.setString(1, var3.toString());
-                                 int ps = ps.executeUpdate();
+                                 int ps_976 = ps_976.executeUpdate();
                               } catch (Throwable var31) {
                                  var8 = var31;
                                  throw var31;
@@ -4282,7 +4282,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               try {
                                  Statement it = (Statement)var6;
                                  int var9 = 0;
-                                 int it = it.executeUpdate("DELETE FROM profiles");
+                                 int it_4285 = it_4285.executeUpdate("DELETE FROM profiles");
                               } catch (Throwable var30) {
                                  var7 = var30;
                                  throw var30;
@@ -4855,12 +4855,12 @@ public final class SqlAdapter implements DatabaseAdapter {
             Object $this$fromJsonUUIDSet_u24lambda_u240_u240;
             try {
                Result.Companion var26 = Result.Companion;
-               SqlAdapter $this$fromJsonUUIDSet_u24lambda_u240_u240 = var17;
+               SqlAdapter $this$fromJsonUUIDSet_u24lambda_u240_u240_4858 = var17;
                int var19 = 0;
-               $this$fromJsonUUIDSet_u24lambda_u240_u240 = Result.constructor-impl(UUID.fromString(it));
+               $this$fromJsonUUIDSet_u24lambda_u240_u240_4858 = Result.constructor-impl(UUID.fromString(it));
             } catch (Throwable var22) {
                Result.Companion var25 = Result.Companion;
-               $this$fromJsonUUIDSet_u24lambda_u240_u240 = Result.constructor-impl(ResultKt.createFailure(var22));
+               $this$fromJsonUUIDSet_u24lambda_u240_u240_4858 = Result.constructor-impl(ResultKt.createFailure(var22));
             }
 
             UUID var27 = (UUID)(Result.isFailure-impl($this$fromJsonUUIDSet_u24lambda_u240_u240) ? null : $this$fromJsonUUIDSet_u24lambda_u240_u240);

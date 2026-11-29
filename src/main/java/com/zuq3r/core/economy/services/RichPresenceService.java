@@ -41,7 +41,7 @@ public final class RichPresenceService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> RichPresenceService.init$lambda$0(this, a0), 1L, (long)(20 * this.time * 60));
+      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> { RichPresenceService.init$lambda$0(this, a0); }, 1L, (long)(20 * this.time * 60));
    }
 
    private static final void init$lambda$0(RichPresenceService this$0, TaskImplementation it) {

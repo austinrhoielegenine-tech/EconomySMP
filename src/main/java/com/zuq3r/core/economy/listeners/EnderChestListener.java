@@ -88,10 +88,10 @@ public final class EnderChestListener implements Listener {
                   }
 
                   ItemStack[] extraContents = this.loadExtraContents(player);
-                  int i = 0;
+                  int i_91 = 0;
 
-                  for(int var8 = extraContents.length; i < var8; ++i) {
-                     inventory.setItem(i + 27, extraContents[i]);
+                  for(int var8 = extraContents.length; i_91 < var8; ++i_91) {
+                     inventory.setItem(i_91 + 27, extraContents[i_91]);
                   }
 
                   player.openInventory(inventory);

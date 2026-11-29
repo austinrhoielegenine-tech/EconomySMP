@@ -59,7 +59,7 @@ public final class ShardsEverywhereService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> ShardsEverywhereService.init$lambda$0(this, a0), 20L, (long)(20 * this.time * 60));
+      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> { ShardsEverywhereService.init$lambda$0(this, a0); }, 20L, (long)(20 * this.time * 60));
    }
 
    private final void shards() {
@@ -86,8 +86,8 @@ public final class ShardsEverywhereService {
                      break;
                   }
 
-                  Object element$iv = var9.next();
-                  String it = (String)element$iv;
+                  Object element$iv_89 = var9.next();
+                  String it = (String)element$iv_89;
                   int var12 = 0;
                   if (StringsKt.equals(it, player.getWorld().getName(), true)) {
                      var35 = true;
@@ -109,7 +109,7 @@ public final class ShardsEverywhereService {
                   int $i$f$mapNotNull = 0;
                   Collection destination$iv$iv = (Collection)(new ArrayList());
                   int $i$f$mapNotNullTo = 0;
-                  int $i$f$forEach = 0;
+                  int $i$f$forEach_112 = 0;
 
                   for(Object element$iv$iv$iv : $this$mapNotNull$iv) {
                      int var20 = 0;

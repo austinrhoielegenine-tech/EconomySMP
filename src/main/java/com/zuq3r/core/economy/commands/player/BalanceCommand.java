@@ -93,9 +93,9 @@ public final class BalanceCommand {
          for(int var7 = replacements.length; var6 < var7; ++var6) {
             Object element$iv = $this$forEach$iv[var6];
             int var10 = 0;
-            String key = (String)((Pair)element$iv).component1();
+            String key_96 = (String)((Pair)element$iv).component1();
             String value = (String)((Pair)element$iv).component2();
-            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key, value, false, 4, (Object)null);
+            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key_96, value, false, 4, (Object)null);
          }
 
          return CC.INSTANCE.translate(var13);
@@ -294,7 +294,7 @@ public final class BalanceCommand {
 
                   targetPlayer = Bukkit.getPlayer(targetUuid);
                   if (profile.getSettings().getPayConfirmMenus()) {
-                     BalanceCommand.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> invokeSuspend$lambda$1(targetName, targetUuid, amountFr, player, it));
+                     BalanceCommand.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> { invokeSuspend$lambda$1(targetName, targetUuid, amountFr, player, it); });
                      return Unit.INSTANCE;
                   }
 

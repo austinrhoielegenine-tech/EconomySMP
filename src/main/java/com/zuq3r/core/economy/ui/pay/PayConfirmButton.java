@@ -241,7 +241,7 @@ public final class PayConfirmButton extends Button {
                var25.sendActionBar(targetPlayer, var32.getMessage("PAY.SUCCESS-RECEIVER", var16));
             }
 
-            PayConfirmButton.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> invokeSuspend$lambda$1(player, it));
+            PayConfirmButton.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> { invokeSuspend$lambda$1(player, it); });
             return Unit.INSTANCE;
          }
 
@@ -270,9 +270,9 @@ public final class PayConfirmButton extends Button {
          for(int var7 = replacements.length; var6 < var7; ++var6) {
             Object element$iv = $this$forEach$iv[var6];
             int var10 = 0;
-            String key = (String)((Pair)element$iv).component1();
+            String key_273 = (String)((Pair)element$iv).component1();
             String value = (String)((Pair)element$iv).component2();
-            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key, value, false, 4, (Object)null);
+            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key_273, value, false, 4, (Object)null);
          }
 
          return CC.INSTANCE.translate(var13);

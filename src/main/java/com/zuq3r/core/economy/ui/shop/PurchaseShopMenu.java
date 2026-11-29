@@ -86,11 +86,7 @@ public final class PurchaseShopMenu extends Menu {
 
    // $FF: synthetic method
    public PurchaseShopMenu(String var1, Material var2, double var3, int var5, String var6, String var7, List var8, List var9, String var10, boolean var11, String var12, int var13, DefaultConstructorMarker var14) {
-      if ((var13 & 8) != 0) {
-         var5 = 1;
-      }
-
-      this(var1, var2, var3, var5, var6, var7, var8, var9, var10, var11, var12);
+      this(var1, var2, var3, (((var13 & 8) != 0) ? 1 : var5), var6, var7, var8, var9, var10, var11, var12);
    }
 
    @NotNull

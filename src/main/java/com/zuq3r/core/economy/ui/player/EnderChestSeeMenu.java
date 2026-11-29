@@ -84,11 +84,11 @@ public final class EnderChestSeeMenu extends Menu {
 
       if (sixRow && inventory.getSize() == 54) {
          ItemStack[] extraContents = this.loadExtraContents(this.target);
-         int i = 0;
+         int i_87 = 0;
 
-         for(int var7 = extraContents.length; i < var7; ++i) {
-            if (i + 27 < inventory.getSize()) {
-               inventory.setItem(i + 27, extraContents[i]);
+         for(int var7 = extraContents.length; i_87 < var7; ++i_87) {
+            if (i_87 + 27 < inventory.getSize()) {
+               inventory.setItem(i_87 + 27, extraContents[i_87]);
             }
          }
       }

@@ -148,7 +148,7 @@ public final class ChatListener implements Listener {
                   Intrinsics.checkNotNullExpressionValue(var36, "clickEvent(...)");
                   TextComponent finalComponent = (TextComponent)var36;
                   event.getRecipients().clear();
-                  this.getPlugin().getFoliaScheduler().global().run((a0) -> ChatListener.onPlayerChat$lambda$3(finalComponent, a0));
+                  this.getPlugin().getFoliaScheduler().global().run((a0) -> { ChatListener.onPlayerChat$lambda$3(finalComponent, a0); });
                }
             }
          }

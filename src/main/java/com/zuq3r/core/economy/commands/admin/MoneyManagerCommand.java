@@ -343,8 +343,8 @@ public final class MoneyManagerCommand {
                   }
                   break;
                case 1:
-                  OfflinePlayer cachedPlayer = (OfflinePlayer)this.L$1;
-                  Player onlinePlayer = (Player)this.L$0;
+                  OfflinePlayer cachedPlayer_346 = (OfflinePlayer)this.L$1;
+                  Player onlinePlayer_347 = (Player)this.L$0;
                   ResultKt.throwOnFailure($result);
                   var10000 = $result;
                   break;

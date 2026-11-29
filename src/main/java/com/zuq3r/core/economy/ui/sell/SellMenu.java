@@ -137,11 +137,11 @@ public final class SellMenu extends Menu {
    }
 
    private final void handleSellCompletion(Player player, SellResult sellResult) {
-      this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> SellMenu.handleSellCompletion$lambda$0(this, player, sellResult, a0));
+      this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { SellMenu.handleSellCompletion$lambda$0(this, player, sellResult, a0); });
    }
 
    private final void handleSellError(Player player, Exception exception) {
-      this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> SellMenu.handleSellError$lambda$0(this, player, exception, a0));
+      this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { SellMenu.handleSellError$lambda$0(this, player, exception, a0); });
    }
 
    private final void returnBlockedItems(Player player, List<? extends ItemStack> itemsToReturn) {
@@ -155,11 +155,11 @@ public final class SellMenu extends Menu {
          ItemStack[] var9 = new ItemStack[]{item};
          Collection var16 = var10000.addItem(var9).values();
          Intrinsics.checkNotNullExpressionValue(var16, "<get-values>(...)");
-         Iterable $this$forEach$iv = (Iterable)var16;
-         int $i$f$forEach = 0;
+         Iterable $this$forEach$iv_158 = (Iterable)var16;
+         int $i$f$forEach_159 = 0;
 
-         for(Object element$iv : $this$forEach$iv) {
-            ItemStack remaining = (ItemStack)element$iv;
+         for(Object element$iv_161 : $this$forEach$iv_158) {
+            ItemStack remaining = (ItemStack)element$iv_161;
             int var14 = 0;
             player.getWorld().dropItem(player.getLocation(), remaining);
          }
@@ -194,7 +194,7 @@ public final class SellMenu extends Menu {
                         var10.depositPlayer((OfflinePlayer)player, totalWorth);
                      }
 
-                     SellMenu.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> invokeSuspend$lambda$1(SellMenu.this, formattedWorth, player, it));
+                     SellMenu.this.getPlugin().getFoliaScheduler().entity((Entity)player).run(it -> { invokeSuspend$lambda$1(SellMenu.this, formattedWorth, player, it); });
                   } catch (Exception e) {
                      Logger var10000 = SellMenu.this.getPlugin().getCUY().getLogger();
                      String var10001 = player.getName();
@@ -289,7 +289,7 @@ public final class SellMenu extends Menu {
                      case 1:
                         int var6 = this.I$0;
                         Profile it = (Profile)this.L$1;
-                        Profile profile = (Profile)this.L$0;
+                        Profile profile_292 = (Profile)this.L$0;
                         ResultKt.throwOnFailure($result);
                         break;
                      default:

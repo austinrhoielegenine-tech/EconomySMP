@@ -50,7 +50,7 @@ public final class AFKService {
    public final void init() {
       if (this.plugin.getMainConfig().getConfig().getBoolean("AFK-SYSTEM.ENABLED", true)) {
          long intervalSeconds = 5L;
-         this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> AFKService.init$lambda$0(this, a0), 20L * intervalSeconds, 20L * intervalSeconds);
+         this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> { AFKService.init$lambda$0(this, a0); }, 20L * intervalSeconds, 20L * intervalSeconds);
       }
    }
 
@@ -133,7 +133,7 @@ public final class AFKService {
 
    private final void teleportToAFK(Player player, Location location) {
       String message = this.plugin.getMainConfig().getConfig().getString("AFK-SYSTEM.MESSAGE");
-      this.plugin.getFoliaScheduler().entity((Entity)player).run((a0) -> AFKService.teleportToAFK$lambda$0(player, location, message, a0));
+      this.plugin.getFoliaScheduler().entity((Entity)player).run((a0) -> { AFKService.teleportToAFK$lambda$0(player, location, message, a0); });
    }
 
    private static final void init$lambda$0(AFKService this$0, TaskImplementation it) {

@@ -80,7 +80,7 @@ public final class FastCrystalsPacket extends PacketListenerAbstract {
                            Vector var11 = eyeLoc.getDirection();
                            Intrinsics.checkNotNullExpressionValue(var11, "getDirection(...)");
                            Vector direction = var11;
-                           this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> FastCrystalsPacket.onPacketReceive$lambda$0(player, eyeLoc, direction, crystalType, this, a0));
+                           this.getPlugin().getFoliaScheduler().entity((Entity)player).run((a0) -> { FastCrystalsPacket.onPacketReceive$lambda$0(player, eyeLoc, direction, crystalType, this, a0); });
                         }
                      }
                   }

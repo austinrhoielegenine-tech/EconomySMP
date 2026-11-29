@@ -235,11 +235,7 @@ public final class MongoHandler {
 
    // $FF: synthetic method
    public MongoHandler(EconomyPlugin var1, boolean var2, int var3, DefaultConstructorMarker var4) {
-      if ((var3 & 2) != 0) {
-         var2 = false;
-      }
-
-      this(var1, var2);
+      this(var1, (((var3 & 2) != 0) ? false : var2));
    }
 
    @NotNull

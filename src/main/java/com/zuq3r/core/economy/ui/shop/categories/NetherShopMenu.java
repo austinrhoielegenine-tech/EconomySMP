@@ -93,7 +93,7 @@ public final class NetherShopMenu extends Menu {
                         var38 = "MONEY";
                      }
 
-                     String currency = var38;
+                     String currency_96 = var38;
                      int slot = section.getInt("SLOT");
                      var38 = section.getString("DISPLAY-NAME");
                      if (var38 == null) {
@@ -125,7 +125,7 @@ public final class NetherShopMenu extends Menu {
 
                      String potionType = var45;
                      boolean giveItem = section.getBoolean("GIVE-ITEM", true);
-                     buttons.put(slot, new ItemShopButton(material, displayName, pricePerUnit, quantity, lore, command, currency, enchantments, potionEffects, potionType, giveItem, "{nether-menu}"));
+                     buttons.put(slot, new ItemShopButton(material, displayName, pricePerUnit, quantity, lore, command, currency_96, enchantments, potionEffects, potionType, giveItem, "{nether-menu}"));
                   }
                }
             }

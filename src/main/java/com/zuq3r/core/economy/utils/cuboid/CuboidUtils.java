@@ -274,34 +274,34 @@ public final class CuboidUtils implements Iterable<Block>, Cloneable, Serializab
          int element$iv$iv = ((IntIterator)var6).nextInt();
          int y = element$iv$iv;
          int var9 = 0;
-         Iterable $this$flatMap$iv = (Iterable)(new IntRange(this.x1, this.x2));
-         int $i$f$flatMap = 0;
-         Collection destination$iv$iv = (Collection)(new ArrayList());
-         int $i$f$flatMapTo = 0;
-         Iterator var15 = $this$flatMap$iv.iterator();
+         Iterable $this$flatMap$iv_277 = (Iterable)(new IntRange(this.x1, this.x2));
+         int $i$f$flatMap_278 = 0;
+         Collection destination$iv$iv_279 = (Collection)(new ArrayList());
+         int $i$f$flatMapTo_280 = 0;
+         Iterator var15 = $this$flatMap$iv_277.iterator();
 
          while(var15.hasNext()) {
-            int element$iv$iv = ((IntIterator)var15).nextInt();
-            int x = element$iv$iv;
+            int element$iv$iv_284 = ((IntIterator)var15).nextInt();
+            int x = element$iv$iv_284;
             int var18 = 0;
             Iterable $this$map$iv = (Iterable)(new IntRange(this.z1, this.z2));
             int $i$f$map = 0;
-            Collection destination$iv$iv = (Collection)(new ArrayList(CollectionsKt.collectionSizeOrDefault($this$map$iv, 10)));
+            Collection destination$iv$iv_289 = (Collection)(new ArrayList(CollectionsKt.collectionSizeOrDefault($this$map$iv, 10)));
             int $i$f$mapTo = 0;
             Iterator var24 = $this$map$iv.iterator();
 
             while(var24.hasNext()) {
                int item$iv$iv = ((IntIterator)var24).nextInt();
                int var28 = 0;
-               destination$iv$iv.add(this.getWorld().getBlockAt(x, y, item$iv$iv));
+               destination$iv$iv_289.add(this.getWorld().getBlockAt(x, y, item$iv$iv));
             }
 
-            Iterable list$iv$iv = (Iterable)((List)destination$iv$iv);
-            CollectionsKt.addAll(destination$iv$iv, list$iv$iv);
+            Iterable list$iv$iv = (Iterable)((List)destination$iv$iv_289);
+            CollectionsKt.addAll(destination$iv$iv_289, list$iv$iv);
          }
 
-         Iterable list$iv$iv = (Iterable)((List)destination$iv$iv);
-         CollectionsKt.addAll(destination$iv$iv, list$iv$iv);
+         Iterable list$iv$iv = (Iterable)((List)destination$iv$iv_279);
+         CollectionsKt.addAll(destination$iv$iv_279, list$iv$iv);
       }
 
       return (List)destination$iv$iv;

@@ -87,11 +87,7 @@ public final class ItemShopButton extends Button {
 
    // $FF: synthetic method
    public ItemShopButton(Material var1, String var2, double var3, int var5, List var6, String var7, String var8, List var9, List var10, String var11, boolean var12, String var13, int var14, DefaultConstructorMarker var15) {
-      if ((var14 & 8) != 0) {
-         var5 = 1;
-      }
-
-      this(var1, var2, var3, var5, var6, var7, var8, var9, var10, var11, var12, var13);
+      this(var1, var2, var3, (((var14 & 8) != 0) ? 1 : var5), var6, var7, var8, var9, var10, var11, var12, var13);
    }
 
    @NotNull

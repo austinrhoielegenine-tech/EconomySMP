@@ -30,7 +30,7 @@ public final class TeamViewService {
    }
 
    public final void init() {
-      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> TeamViewService.init$lambda$0(this, a0), 20L, (long)this.ticks);
+      this.plugin.getFoliaScheduler().global().runAtFixedRate((a0) -> { TeamViewService.init$lambda$0(this, a0); }, 20L, (long)this.ticks);
    }
 
    private final void update() {

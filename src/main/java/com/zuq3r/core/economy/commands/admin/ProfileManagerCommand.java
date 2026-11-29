@@ -127,7 +127,7 @@ public final class ProfileManagerCommand {
                }
                break;
             case 1:
-               OfflinePlayer cachedPlayer = (OfflinePlayer)$continuation.L$2;
+               OfflinePlayer cachedPlayer_130 = (OfflinePlayer)$continuation.L$2;
                player = (String)$continuation.L$1;
                sender = (Player)$continuation.L$0;
                ResultKt.throwOnFailure($result);
@@ -149,7 +149,7 @@ public final class ProfileManagerCommand {
       Profile profile = var16;
       int var7 = 0;
       sender.sendMessage(CC.INSTANCE.translate("&eLoading " + profile.getUsername() + " profile..."));
-      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> ProfileManagerCommand.onView$lambda$1$0(it, sender, a0));
+      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> { ProfileManagerCommand.onView$lambda$1$0(it, sender, a0); });
       return Unit.INSTANCE;
    }
 
@@ -222,7 +222,7 @@ public final class ProfileManagerCommand {
                }
                break;
             case 1:
-               OfflinePlayer cachedPlayer = (OfflinePlayer)$continuation.L$2;
+               OfflinePlayer cachedPlayer_225 = (OfflinePlayer)$continuation.L$2;
                player = (String)$continuation.L$1;
                sender = (Player)$continuation.L$0;
                ResultKt.throwOnFailure($result);
@@ -244,7 +244,7 @@ public final class ProfileManagerCommand {
       Profile profile = var16;
       int var7 = 0;
       sender.sendMessage(CC.INSTANCE.translate("&eLoading " + profile.getUsername() + " sell history..."));
-      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> ProfileManagerCommand.onSellHistory$lambda$1$0(it, sender, a0));
+      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> { ProfileManagerCommand.onSellHistory$lambda$1$0(it, sender, a0); });
       return Unit.INSTANCE;
    }
 
@@ -317,7 +317,7 @@ public final class ProfileManagerCommand {
                }
                break;
             case 1:
-               OfflinePlayer cachedPlayer = (OfflinePlayer)$continuation.L$2;
+               OfflinePlayer cachedPlayer_320 = (OfflinePlayer)$continuation.L$2;
                player = (String)$continuation.L$1;
                sender = (Player)$continuation.L$0;
                ResultKt.throwOnFailure($result);
@@ -873,16 +873,16 @@ public final class ProfileManagerCommand {
                   return Unit.INSTANCE;
                }
 
-               int intValue = (int)value;
+               int intValue_876 = (int)value;
                switch (type) {
                   case "remove":
-                     profile.setDeaths(profile.getDeaths() - intValue);
+                     profile.setDeaths(profile.getDeaths() - intValue_876);
                      break label282;
                   case "add":
-                     profile.setDeaths(profile.getDeaths() + intValue);
+                     profile.setDeaths(profile.getDeaths() + intValue_876);
                      break label282;
                   case "set":
-                     profile.setDeaths(intValue);
+                     profile.setDeaths(intValue_876);
                   default:
                      break label282;
                }
@@ -891,16 +891,16 @@ public final class ProfileManagerCommand {
                   return Unit.INSTANCE;
                }
 
-               int intValue = (int)value;
+               int intValue_894 = (int)value;
                switch (type) {
                   case "remove":
-                     profile.setShards(profile.getShards() - intValue);
+                     profile.setShards(profile.getShards() - intValue_894);
                      break label282;
                   case "add":
-                     profile.setShards(profile.getShards() + intValue);
+                     profile.setShards(profile.getShards() + intValue_894);
                      break label282;
                   case "set":
-                     profile.setShards(intValue);
+                     profile.setShards(intValue_894);
                   default:
                      break label282;
                }
@@ -909,16 +909,16 @@ public final class ProfileManagerCommand {
                   return Unit.INSTANCE;
                }
 
-               int intValue = (int)value;
+               int intValue_912 = (int)value;
                switch (type) {
                   case "remove":
-                     profile.setKillStreak(profile.getKillStreak() - intValue);
+                     profile.setKillStreak(profile.getKillStreak() - intValue_912);
                      break label282;
                   case "add":
-                     profile.setKillStreak(profile.getKillStreak() + intValue);
+                     profile.setKillStreak(profile.getKillStreak() + intValue_912);
                      break label282;
                   case "set":
-                     profile.setKillStreak(intValue);
+                     profile.setKillStreak(intValue_912);
                   default:
                      break label282;
                }
@@ -927,16 +927,16 @@ public final class ProfileManagerCommand {
                   return Unit.INSTANCE;
                }
 
-               int intValue = (int)value;
+               int intValue_930 = (int)value;
                switch (type) {
                   case "remove":
-                     profile.setBlocksBroken(profile.getBlocksBroken() - intValue);
+                     profile.setBlocksBroken(profile.getBlocksBroken() - intValue_930);
                      break label282;
                   case "add":
-                     profile.setBlocksBroken(profile.getBlocksBroken() + intValue);
+                     profile.setBlocksBroken(profile.getBlocksBroken() + intValue_930);
                      break label282;
                   case "set":
-                     profile.setBlocksBroken(intValue);
+                     profile.setBlocksBroken(intValue_930);
                   default:
                      break label282;
                }
@@ -945,16 +945,16 @@ public final class ProfileManagerCommand {
                   return Unit.INSTANCE;
                }
 
-               int intValue = (int)value;
+               int intValue_948 = (int)value;
                switch (type) {
                   case "remove":
-                     profile.setBlocksPlaced(profile.getBlocksPlaced() - intValue);
+                     profile.setBlocksPlaced(profile.getBlocksPlaced() - intValue_948);
                      break label282;
                   case "add":
-                     profile.setBlocksPlaced(profile.getBlocksPlaced() + intValue);
+                     profile.setBlocksPlaced(profile.getBlocksPlaced() + intValue_948);
                      break label282;
                   case "set":
-                     profile.setBlocksPlaced(intValue);
+                     profile.setBlocksPlaced(intValue_948);
                   default:
                      break label282;
                }
@@ -963,16 +963,16 @@ public final class ProfileManagerCommand {
                   return Unit.INSTANCE;
                }
 
-               int intValue = (int)value;
+               int intValue_966 = (int)value;
                switch (type) {
                   case "remove":
-                     profile.setKills(profile.getKills() - intValue);
+                     profile.setKills(profile.getKills() - intValue_966);
                      break label282;
                   case "add":
-                     profile.setKills(profile.getKills() + intValue);
+                     profile.setKills(profile.getKills() + intValue_966);
                      break label282;
                   case "set":
-                     profile.setKills(intValue);
+                     profile.setKills(intValue_966);
                   default:
                      break label282;
                }
@@ -998,31 +998,31 @@ public final class ProfileManagerCommand {
                   return Unit.INSTANCE;
                }
 
-               int intValue = (int)value;
+               int intValue_1001 = (int)value;
                switch (type) {
                   case "remove":
-                     profile.setHighestKillStreak(profile.getHighestKillStreak() - intValue);
+                     profile.setHighestKillStreak(profile.getHighestKillStreak() - intValue_1001);
                      break label282;
                   case "add":
-                     profile.setHighestKillStreak(profile.getHighestKillStreak() + intValue);
+                     profile.setHighestKillStreak(profile.getHighestKillStreak() + intValue_1001);
                      break label282;
                   case "set":
-                     profile.setHighestKillStreak(intValue);
+                     profile.setHighestKillStreak(intValue_1001);
                   default:
                      break label282;
                }
             case 1879712769:
                if (var10.equals("playtime")) {
-                  int intValue = (int)value;
+                  int intValue_1016 = (int)value;
                   switch (type) {
                      case "remove":
-                        profile.setPlaytime(profile.getPlaytime() - intValue);
+                        profile.setPlaytime(profile.getPlaytime() - intValue_1016);
                         break label282;
                      case "add":
-                        profile.setPlaytime(profile.getPlaytime() + intValue);
+                        profile.setPlaytime(profile.getPlaytime() + intValue_1016);
                         break label282;
                      case "set":
-                        profile.setPlaytime(intValue);
+                        profile.setPlaytime(intValue_1016);
                      default:
                         break label282;
                   }

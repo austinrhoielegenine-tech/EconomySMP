@@ -161,13 +161,13 @@ public final class TpaCommand {
                }
 
                Player normalInvite = var18;
-               UUID p0 = (UUID)CollectionsKt.firstOrNull($this$tpaAcceptCommand_u24lambda_u240.getPlugin().getManagerHandler().getTpaManager().getTpaHereInvites(player));
-               if (p0 != null) {
+               UUID p0_164 = (UUID)CollectionsKt.firstOrNull($this$tpaAcceptCommand_u24lambda_u240.getPlugin().getManagerHandler().getTpaManager().getTpaHereInvites(player));
+               if (p0_164 != null) {
                   Server var21 = $this$tpaAcceptCommand_u24lambda_u240.getPlugin().getCUY().getServer();
                   Intrinsics.checkNotNullExpressionValue(var21, "getServer(...)");
-                  Server p0 = var21;
+                  Server p0_168 = var21;
                   int var14 = 0;
-                  var18 = p0.getPlayer(p0);
+                  var18 = p0_168.getPlayer(p0_168);
                } else {
                   var18 = null;
                }

@@ -70,9 +70,9 @@ public final class BountyCommand {
          for(int var7 = replacements.length; var6 < var7; ++var6) {
             Object element$iv = $this$forEach$iv[var6];
             int var10 = 0;
-            String key = (String)((Pair)element$iv).component1();
+            String key_73 = (String)((Pair)element$iv).component1();
             String value = (String)((Pair)element$iv).component2();
-            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key, value, false, 4, (Object)null);
+            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key_73, value, false, 4, (Object)null);
          }
 
          return CC.INSTANCE.translate(var13);

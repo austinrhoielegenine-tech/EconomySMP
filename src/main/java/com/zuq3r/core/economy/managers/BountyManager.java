@@ -112,11 +112,11 @@ public final class BountyManager {
          CharSequence var15 = (CharSequence)var14;
          String[] var11 = new String[]{"-"};
          String id = (String)com.zuq3r.core.economy.utils.KtDefaults.split$default(var15, var11, false, 0, 6, (Object)null).get(0);
-         final Bounty $this$addBounty_u24lambda_u241 = new Bounty(id);
+         final Bounty $this$addBounty_u24lambda_u241_115 = new Bounty(id);
          int var13 = 0;
-         $this$addBounty_u24lambda_u241.setUuid(uuid);
-         $this$addBounty_u24lambda_u241.setPrice(price);
-         this.bounties.put(id, $this$addBounty_u24lambda_u241);
+         $this$addBounty_u24lambda_u241_115.setUuid(uuid);
+         $this$addBounty_u24lambda_u241_115.setPrice(price);
+         this.bounties.put(id, $this$addBounty_u24lambda_u241_115);
          com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
@@ -126,7 +126,7 @@ public final class BountyManager {
                   case 0:
                      ResultKt.throwOnFailure($result);
                      BountyManager var10000 = BountyManager.this;
-                     Bounty var10001 = $this$addBounty_u24lambda_u241;
+                     Bounty var10001 = $this$addBounty_u24lambda_u241_115;
                      Continuation var10002 = (Continuation)this;
                      this.label = 1;
                      if (var10000.save(var10001, var10002) == var2) {

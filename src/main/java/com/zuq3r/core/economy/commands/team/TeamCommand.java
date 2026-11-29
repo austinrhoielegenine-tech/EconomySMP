@@ -85,9 +85,9 @@ public final class TeamCommand {
          for(int var7 = replacements.length; var6 < var7; ++var6) {
             Object element$iv = $this$forEach$iv[var6];
             int var10 = 0;
-            String key = (String)((Pair)element$iv).component1();
+            String key_88 = (String)((Pair)element$iv).component1();
             String value = (String)((Pair)element$iv).component2();
-            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key, value, false, 4, (Object)null);
+            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key_88, value, false, 4, (Object)null);
          }
 
          return CC.INSTANCE.translate(var13);
@@ -298,14 +298,14 @@ public final class TeamCommand {
 
          Team team = var16;
          if (team == null) {
-            Pair[] it = new Pair[]{TuplesKt.to("{team}", teamName)};
-            player.sendMessage(this.getMessage("NO-PENDING-INVITES", it));
+            Pair[] it_301 = new Pair[]{TuplesKt.to("{team}", teamName)};
+            player.sendMessage(this.getMessage("NO-PENDING-INVITES", it_301));
          } else if (team.getMembers().size() >= this.getPlugin().getMainConfig().getConfig().getInt("TEAM.LIMIT-MEMBERS")) {
             player.sendMessage(this.getMessage("TEAM-FULL"));
          } else {
             this.getTeamManager().acceptInvite(player, team);
-            Pair[] it = new Pair[]{TuplesKt.to("{team}", teamName)};
-            player.sendMessage(this.getMessage("JOIN-SUCCESS", it));
+            Pair[] it_307 = new Pair[]{TuplesKt.to("{team}", teamName)};
+            player.sendMessage(this.getMessage("JOIN-SUCCESS", it_307));
          }
       }
    }

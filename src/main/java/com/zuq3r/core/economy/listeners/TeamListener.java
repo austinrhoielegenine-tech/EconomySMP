@@ -379,16 +379,16 @@ public final class TeamListener implements Listener {
 
    private final Player getDamagerPlayer(Entity damager) {
       EnderCrystal var10000 = null;
-      if (damager instanceof Player var10000) {
+      if (damager instanceof Player var10000_382) {
          ;
       } else if (damager instanceof Projectile) {
          ProjectileSource shooter = ((Projectile)damager).getShooter();
-       var10000 = shooter instanceof Player ? (Player)shooter : null;
+       var10000_382 = shooter instanceof Player ? (Player)shooter : null;
       } else {
-       var10000 = null;
+       var10000_382 = null;
       }
 
-      return var10000;
+      return var10000_382;
    }
 
    private final void handleCrystalExplosion(EntityDamageByEntityEvent event, Player victim) {

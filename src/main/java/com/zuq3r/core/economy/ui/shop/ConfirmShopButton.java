@@ -86,11 +86,7 @@ public final class ConfirmShopButton extends Button {
 
    // $FF: synthetic method
    public ConfirmShopButton(double var1, int var3, Material var4, String var5, String var6, List var7, List var8, String var9, boolean var10, String var11, int var12, DefaultConstructorMarker var13) {
-      if ((var12 & 512) != 0) {
-         var11 = null;
-      }
-
-      this(var1, var3, var4, var5, var6, var7, var8, var9, var10, var11);
+      this(var1, var3, var4, var5, var6, var7, var8, var9, var10, (((var12 & 512) != 0) ? null : var11));
    }
 
    @NotNull
@@ -293,7 +289,7 @@ public final class ConfirmShopButton extends Button {
 
    private final void executeCommand(Player player) {
       if (((CharSequence)this.command).length() > 0) {
-         this.getPlugin().getFoliaScheduler().global().run((a0) -> ConfirmShopButton.executeCommand$lambda$0(this, player, a0));
+         this.getPlugin().getFoliaScheduler().global().run((a0) -> { ConfirmShopButton.executeCommand$lambda$0(this, player, a0); });
       }
 
    }

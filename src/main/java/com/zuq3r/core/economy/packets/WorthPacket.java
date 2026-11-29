@@ -126,7 +126,7 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
 
          Player player = var10000;
          if (player.getGameMode() == GameMode.SURVIVAL) {
-            EconomyPlugin.Companion.getINSTANCE().getFoliaScheduler().global().runDelayed((a0) -> WorthPacket.onPacketReceive$lambda$0(player, a0), 3L);
+            EconomyPlugin.Companion.getINSTANCE().getFoliaScheduler().global().runDelayed((a0) -> { WorthPacket.onPacketReceive$lambda$0(player, a0); }, 3L);
          }
       }
 
@@ -237,8 +237,8 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
                         }
                      }
 
-                     List filteredLore = (List)destination$iv$iv;
-                     meta.setLore(CollectionsKt.toMutableList((Collection)filteredLore));
+                     List filteredLore_240 = (List)destination$iv$iv;
+                     meta.setLore(CollectionsKt.toMutableList((Collection)filteredLore_240));
                   }
 
                   String formattedLore = CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(worthLine, "%price%", PlayerUtils.INSTANCE.getNicestInteger(price), false, 4, (Object)null));

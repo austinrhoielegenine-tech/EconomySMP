@@ -23,15 +23,7 @@ public final class ProgressData {
 
    // $FF: synthetic method
    public ProgressData(int var1, double var2, int var4, DefaultConstructorMarker var5) {
-      if ((var4 & 1) != 0) {
-         var1 = 0;
-      }
-
-      if ((var4 & 2) != 0) {
-         var2 = (double)0.0F;
-      }
-
-      this(var1, var2);
+      this((((var4 & 1) != 0) ? 0 : var1), (((var4 & 2) != 0) ? (double)0.0F : var2));
    }
 
    public final int getCurrentLevel() {

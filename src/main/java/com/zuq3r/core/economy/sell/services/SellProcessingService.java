@@ -97,10 +97,10 @@ public final class SellProcessingService {
          } else {
             double totalWorth = (double)0.0F;
             Map statCategoryEarnings = (Map)(new LinkedHashMap());
-            Iterable $this$forEach$iv = (Iterable)validItems;
-            int $i$f$forEach = 0;
+            Iterable $this$forEach$iv_100 = (Iterable)validItems;
+            int $i$f$forEach_101 = 0;
 
-            for(Object element$iv : $this$forEach$iv) {
+            for(Object element$iv : $this$forEach$iv_100) {
                ItemStack item = (ItemStack)element$iv;
                int var12 = 0;
                double itemResult = this.isShulkerBox(item) ? this.processShulkerContents(item, profile, statCategoryEarnings) : this.processRegularItem(item, profile, statCategoryEarnings);
