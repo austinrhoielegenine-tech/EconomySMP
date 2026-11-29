@@ -1,0 +1,11 @@
+package org.simpleyaml.configuration.implementation.snakeyaml.lib.scanner;
+
+import org.simpleyaml.configuration.implementation.snakeyaml.lib.tokens.Token;
+
+public interface Scanner {
+   boolean checkToken(Token.ID... var1);
+
+   Token peekToken();
+
+   Token getToken();
+}

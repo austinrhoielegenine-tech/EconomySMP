@@ -1,5 +1,0 @@
-particle:
-  enabled: true
-  type: TOTEM
-  count: 30
-  offset: 0.5

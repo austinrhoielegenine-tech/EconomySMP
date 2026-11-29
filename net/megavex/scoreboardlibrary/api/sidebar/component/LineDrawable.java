@@ -1,0 +1,16 @@
+package net.megavex.scoreboardlibrary.api.sidebar.component;
+
+import net.kyori.adventure.text.ComponentLike;
+import net.megavex.scoreboardlibrary.api.objective.ScoreFormat;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+import org.jetbrains.annotations.ApiStatus.NonExtendable;
+
+@NonExtendable
+public interface LineDrawable {
+   default void drawLine(@NotNull ComponentLike var1) {
+      this.drawLine(var1, (ScoreFormat)null);
+   }
+
+   void drawLine(@NotNull ComponentLike var1, @Nullable ScoreFormat var2);
+}

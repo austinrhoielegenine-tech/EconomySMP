@@ -1,0 +1,14 @@
+package xyz.refinedev.libs.org.simpleyaml.configuration.implementation.snakeyaml.lib.events;
+
+import xyz.refinedev.libs.org.simpleyaml.configuration.implementation.snakeyaml.lib.DumperOptions;
+import xyz.refinedev.libs.org.simpleyaml.configuration.implementation.snakeyaml.lib.error.Mark;
+
+public final class MappingStartEvent extends CollectionStartEvent {
+   public MappingStartEvent(String var1, String var2, boolean var3, Mark var4, Mark var5, DumperOptions.FlowStyle var6) {
+      super(var1, var2, var3, var4, var5, var6);
+   }
+
+   public Event.ID getEventId() {
+      return Event.ID.MappingStart;
+   }
+}
