@@ -229,7 +229,7 @@ public final class RTPZoneService {
          Pair yRange = var15;
          int chunkX = x >> 4;
          int chunkZ = z >> 4;
-         world.getChunkAtAsync(chunkX, chunkZ, true).thenAccept((a0) -> RTPZoneService.findSharedSafeLocation$lambda$1(tmp0, a0));
+         world.getChunkAtAsync(chunkX, chunkZ, true).thenAccept((chunk) -> { findSharedSafeLocation$lambda$0(yRange, world, x, z, attempt, chunk); });
       }
    }
 

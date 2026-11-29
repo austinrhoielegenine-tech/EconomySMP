@@ -4855,15 +4855,14 @@ public final class SqlAdapter implements DatabaseAdapter {
             Object $this$fromJsonUUIDSet_u24lambda_u240_u240;
             try {
                Result.Companion var26 = Result.Companion;
-               SqlAdapter $this$fromJsonUUIDSet_u24lambda_u240_u240_4858 = var17;
                int var19 = 0;
-               $this$fromJsonUUIDSet_u24lambda_u240_u240_4858 = Result.constructor-impl(UUID.fromString(it));
+               $this$fromJsonUUIDSet_u24lambda_u240_u240 = UUID.fromString(it);
             } catch (Throwable var22) {
                Result.Companion var25 = Result.Companion;
-               $this$fromJsonUUIDSet_u24lambda_u240_u240_4858 = Result.constructor-impl(ResultKt.createFailure(var22));
+               $this$fromJsonUUIDSet_u24lambda_u240_u240 = ResultKt.createFailure(var22);
             }
 
-            UUID var27 = (UUID)(Result.isFailure-impl($this$fromJsonUUIDSet_u24lambda_u240_u240) ? null : $this$fromJsonUUIDSet_u24lambda_u240_u240);
+            UUID var27 = (UUID)(com.zuq3r.core.economy.utils.KtDefaults.isFailure($this$fromJsonUUIDSet_u24lambda_u240_u240) ? null : $this$fromJsonUUIDSet_u24lambda_u240_u240);
             if (var27 != null) {
                Object it$iv$iv = var27;
                int var21 = 0;

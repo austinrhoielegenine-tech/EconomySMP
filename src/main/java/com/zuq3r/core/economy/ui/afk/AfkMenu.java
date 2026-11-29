@@ -84,16 +84,15 @@ public final class AfkMenu extends Menu {
                Object $this$getButtons_u24lambda_u240_u240;
                try {
                   Result.Companion var42 = Result.Companion;
-                  AfkMenu $this$getButtons_u24lambda_u240_u240_87 = var13;
                   int var15 = 0;
-                  $this$getButtons_u24lambda_u240_u240_87 = Result.constructor-impl(Material.valueOf(materialName));
+                  $this$getButtons_u24lambda_u240_u240 = Material.valueOf(materialName);
                } catch (Throwable var19) {
                   Result.Companion var41 = Result.Companion;
-                  $this$getButtons_u24lambda_u240_u240_87 = Result.constructor-impl(ResultKt.createFailure(var19));
+                  $this$getButtons_u24lambda_u240_u240 = ResultKt.createFailure(var19);
                }
 
                Object var43;
-               if (Result.exceptionOrNull-impl($this$getButtons_u24lambda_u240_u240) == null) {
+               if (com.zuq3r.core.economy.utils.KtDefaults.exceptionOrNull($this$getButtons_u24lambda_u240_u240) == null) {
                   var43 = $this$getButtons_u24lambda_u240_u240;
                } else {
                   int var36 = 0;
@@ -139,16 +138,15 @@ public final class AfkMenu extends Menu {
             Object $this$getButtons_u24lambda_u241;
             try {
                Result.Companion var49 = Result.Companion;
-               AfkMenu $this$getButtons_u24lambda_u241_142 = displayName;
                int var29 = 0;
-               $this$getButtons_u24lambda_u241_142 = Result.constructor-impl(Material.valueOf(materialName));
+               $this$getButtons_u24lambda_u241 = Material.valueOf(materialName);
             } catch (Throwable var18) {
                Result.Companion var48 = Result.Companion;
-               $this$getButtons_u24lambda_u241_142 = Result.constructor-impl(ResultKt.createFailure(var18));
+               $this$getButtons_u24lambda_u241 = ResultKt.createFailure(var18);
             }
 
             Object var50;
-            if (Result.exceptionOrNull-impl($this$getButtons_u24lambda_u241) == null) {
+            if (com.zuq3r.core.economy.utils.KtDefaults.exceptionOrNull($this$getButtons_u24lambda_u241) == null) {
                var50 = $this$getButtons_u24lambda_u241;
             } else {
                int var30 = 0;

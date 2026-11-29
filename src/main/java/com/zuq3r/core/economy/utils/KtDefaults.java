@@ -30,6 +30,14 @@ public final class KtDefaults {
    private KtDefaults() {
    }
 
+   public static Throwable exceptionOrNull(Object result) {
+      return result instanceof kotlin.Result.Failure ? ((kotlin.Result.Failure)result).exception : null;
+   }
+
+   public static boolean isFailure(Object result) {
+      return result instanceof kotlin.Result.Failure;
+   }
+
    public static Object withContext(CoroutineContext ctx, Function2 block, kotlin.coroutines.Continuation completion) {
       return BuildersKt.withContext(ctx, block, completion);
    }

@@ -82,7 +82,7 @@ public final class CombatManager {
          UUID uuid = var10000;
          long var7 = System.currentTimeMillis();
          Duration.Companion var10001 = Duration.Companion;
-         long endTime = var7 + Duration.getInWholeMilliseconds-impl(DurationKt.toDuration(cooldown, DurationUnit.SECONDS));
+         long endTime = var7 + java.util.concurrent.TimeUnit.SECONDS.toMillis((long)(cooldown));
          ((Map)this.combatCooldowns).put(uuid, endTime);
          this.updateCombatBar(player, endTime);
       }

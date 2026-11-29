@@ -316,7 +316,7 @@ public final class ShardManagerCommand {
          long var12;
          if (unitChar != null) {
             if (unitChar == var8) {
-               var12 = Duration.getInWholeMilliseconds-impl(DurationKt.toDuration(value, DurationUnit.MINUTES));
+               var12 = java.util.concurrent.TimeUnit.MINUTES.toMillis((long)(value));
                return var12;
             }
          }
@@ -324,7 +324,7 @@ public final class ShardManagerCommand {
          var8 = 104;
          if (unitChar != null) {
             if (unitChar == var8) {
-               var12 = Duration.getInWholeMilliseconds-impl(DurationKt.toDuration(value, DurationUnit.HOURS));
+               var12 = java.util.concurrent.TimeUnit.HOURS.toMillis((long)(value));
                return var12;
             }
          }
@@ -332,7 +332,7 @@ public final class ShardManagerCommand {
          var8 = 100;
          if (unitChar != null) {
             if (unitChar == var8) {
-               var12 = Duration.getInWholeMilliseconds-impl(DurationKt.toDuration(value, DurationUnit.DAYS));
+               var12 = java.util.concurrent.TimeUnit.DAYS.toMillis((long)(value));
                return var12;
             }
          }
