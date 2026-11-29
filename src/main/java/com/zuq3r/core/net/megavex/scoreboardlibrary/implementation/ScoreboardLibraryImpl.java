@@ -90,7 +90,7 @@ public final class ScoreboardLibraryImpl implements ScoreboardLibrary {
       if (var1 <= 0) {
          throw new IllegalArgumentException("invalid maxLines value: " + var1);
       } else {
-         Object var4;
+         AbstractSidebar var4;
          if (var2 == null) {
             var4 = new PlayerDependantLocaleSidebar(this, var1, var3);
          } else {
