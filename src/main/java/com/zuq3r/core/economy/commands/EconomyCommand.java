@@ -370,43 +370,32 @@ public final class EconomyCommand {
    public final void onSetWorth(@NotNull Player player, double price, @NotNull String type) {
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(type, "type");
-      if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
-         ItemStack var10000 = player.getInventory().getItemInMainHand();
-         Intrinsics.checkNotNullExpressionValue(var10000, "getItemInMainHand(...)");
-         ItemStack item = var10000;
-         String name = item.getType().name();
-         if (Intrinsics.areEqual(item.getType().name(), "AIR")) {
-            player.sendMessage(CC.INSTANCE.translate("&cHold an item in your hand."));
-         } else {
-            label41: {
-               switch (item.getType().name()) {
-                  case "POTION":
-                  case "LINGERING_POTION":
-                  case "TIPPED_ARROW":
-                  case "SPLASH_POTION":
-                  case "ENCHANTED_BOOK":
-               }
+      if (!CuyRuntimeGuard.INSTANCE.checkCuy(player)) return;
 
-               String var10 = type.toUpperCase(Locale.ROOT);
-               Intrinsics.checkNotNullExpressionValue(var10, "toUpperCase(...)");
-               String category = var10;
-               String[] var9 = new String[]{"CROPS", "ORES", "MOBS", "NATURAL", "ARMOR_AND_TOOLS", "FISH", "BOOK", "POTIONS", "BLOCKS"};
-               Set allowed = SetsKt.setOf(var9);
-               if (!allowed.contains(category)) {
-                  player.sendMessage(CC.INSTANCE.translate("&cInvalid type. Use: &7CROPS, ORES, MOBS, NATURAL, ARMOR_AND_TOOLS, FISH, BOOK, POTIONS, BLOCKS"));
-                  return;
-               }
-
-               this.getPlugin().getWorthConfig().getConfig().set("TYPE." + category + "." + name, price);
-               this.getPlugin().getWorthConfig().save();
-               WorthCache.INSTANCE.loadCache();
-               player.sendMessage(CC.INSTANCE.translate("&7Set worth &#6BF18D$" + price + " &7for &#6BF18D" + name + " &7in &#6BF18D" + category));
-               return;
-            }
-
-            player.sendMessage(CC.INSTANCE.translate("&cYou cannot set worth for this item."));
-         }
+      ItemStack item = player.getInventory().getItemInMainHand();
+      String name = item.getType().name();
+      if ("AIR".equals(name)) {
+         player.sendMessage(CC.INSTANCE.translate("&cHold an item in your hand."));
+         return;
       }
+      if ("POTION".equals(name) || "LINGERING_POTION".equals(name)
+            || "SPLASH_POTION".equals(name) || "TIPPED_ARROW".equals(name)
+            || "ENCHANTED_BOOK".equals(name)) {
+         player.sendMessage(CC.INSTANCE.translate("&cYou cannot set worth for this item."));
+         return;
+      }
+
+      String category = type.toUpperCase(Locale.ROOT);
+      Set<String> allowed = SetsKt.setOf("CROPS", "ORES", "MOBS", "NATURAL",
+            "ARMOR_AND_TOOLS", "FISH", "BOOK", "POTIONS", "BLOCKS");
+      if (!allowed.contains(category)) {
+         player.sendMessage(CC.INSTANCE.translate("&cInvalid type. Use: &7CROPS, ORES, MOBS, NATURAL, ARMOR_AND_TOOLS, FISH, BOOK, POTIONS, BLOCKS"));
+         return;
+      }
+      this.getPlugin().getWorthConfig().getConfig().set("TYPE." + category + "." + name, price);
+      this.getPlugin().getWorthConfig().save();
+      WorthCache.INSTANCE.loadCache();
+      player.sendMessage(CC.INSTANCE.translate("&7Set worth &#6BF18D$" + price + " &7for &#6BF18D" + name + " &7in &#6BF18D" + category));
    }
 
    private static final EconomyPlugin plugin_delegate$lambda$0() {
