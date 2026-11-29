@@ -31,7 +31,7 @@ public final class SoundUtils {
 
    public final void playSound(@NotNull Player player, @NotNull String configPath, @Nullable Sound defaultSound, float defaultVolume, float defaultPitch) {
       float var20 = 0.0f;
-      Object var17 = null;
+      Float var17 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(configPath, "configPath");
       FileConfiguration var10000 = plugin.getSoundsConfig().getConfig();
