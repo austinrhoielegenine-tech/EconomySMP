@@ -267,7 +267,7 @@ public final class HomeCommand {
       if (slot <= var4) {
          while(true) {
             label42: {
-               String var10000;
+               String var10000 = "";
                switch (slot) {
                   case 1 -> var10000 = profile.getHomes().getHome1();
                   case 2 -> var10000 = profile.getHomes().getHome2();
