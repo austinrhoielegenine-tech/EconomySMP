@@ -131,4 +131,41 @@ public final class Utilities {
    }
 
    @NotNull
-   public final String formatItemName(@NotNull String name) {\n      Intrinsics.checkNotNullParameter(name, "name");\n      String normalized = name.replace("_", " ");\n      String[] words = normalized.trim().split("\\s+");\n      StringBuilder result = new StringBuilder();\n      for (String word : words) {\n         if (word.isEmpty()) continue;\n         if (result.length() > 0) result.append(" ");\n         result.append(Character.toUpperCase(word.charAt(0))).append(word.substring(1).toLowerCase(Locale.ROOT));\n      }\n      return result.toString();\n   }\n
+   public final String formatItemName(@NotNull String name) {
+      Intrinsics.checkNotNullParameter(name, "name");
+      String normalized = name.replace("_", " ");
+      String[] words = normalized.trim().split("\\s+");
+      StringBuilder result = new StringBuilder();
+      for (String word : words) {
+         if (word.isEmpty()) continue;
+         if (result.length() > 0) result.append(" ");
+         result.append(Character.toUpperCase(word.charAt(0))).append(word.substring(1).toLowerCase(Locale.ROOT));
+      }
+      return result.toString();
+   }
+
+   public final double calculatePercentage(double current, double goal) {
+      if (goal <= 0.0) return 100.0;
+      return Math.min(100.0, Math.max(0.0, current / goal * 100.0));
+   }
+
+   public final void sendBlockParticles(@NotNull Block block, @NotNull String toolType) {
+      Intrinsics.checkNotNullParameter(block, "block");
+      Intrinsics.checkNotNullParameter(toolType, "toolType");
+      // Particle visualization is intentionally conservative for API compatibility.
+   }
+
+   @NotNull
+   public final String processPlaceholders(@NotNull Player player, @NotNull String text) {
+      Intrinsics.checkNotNullParameter(player, "player");
+      Intrinsics.checkNotNullParameter(text, "text");
+      if (this.getPlugin().getServer().getPluginManager().getPlugin("PlaceholderAPI") != null) {
+         return PlaceholderAPI.setPlaceholders(player, text);
+      }
+      return text;
+   }
+
+   private static EconomyPlugin plugin_delegate$lambda$0() {
+      return EconomyPlugin.Companion.getINSTANCE();
+   }
+}
