@@ -322,7 +322,7 @@ public final class PacketAccessors {
 
       label165:
       for(NamedTextColor var21 : NamedTextColor.NAMES.values()) {
-         var4 = LegacyFormatUtil.getChar(var21);
+         char var20 = LegacyFormatUtil.getChar(var21);
 
          for(Object var8 : var18) {
             if (var21.toString().equalsIgnoreCase((String)var19.get(var8))) {
