@@ -159,7 +159,7 @@ public final class Utilities {
    public final String processPlaceholders(@NotNull Player player, @NotNull String text) {
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(text, "text");
-      if (this.getPlugin().getServer().getPluginManager().getPlugin("PlaceholderAPI") != null) {
+      if (this.getPlugin().getCUY().getServer().getPluginManager().getPlugin("PlaceholderAPI") != null) {
          return PlaceholderAPI.setPlaceholders(player, text);
       }
       return text;
