@@ -78,7 +78,7 @@ public final class TeamManagerImpl implements TeamManager, PlayerDisplayable {
          this.teams.put(var1, var3);
 
          for(Player var5 : this.players) {
-            Object var6 = var2 == null ? var3.defaultDisplay() : (TeamDisplay)var2.apply(var5, var3);
+            TeamDisplay var6 = var2 == null ? var3.defaultDisplay() : var2.apply(var5, var3);
             this.validateTeamDisplay(var3, (TeamDisplay)var6);
             var3.displayMap().put(var5, (TeamDisplayImpl)var6);
          }
@@ -118,7 +118,7 @@ public final class TeamManagerImpl implements TeamManager, PlayerDisplayable {
          return false;
       } else {
          for(ScoreboardTeamImpl var4 : this.teams.values()) {
-            Object var5 = var2 == null ? var4.defaultDisplay() : (TeamDisplay)var2.apply(var4);
+            TeamDisplay var5 = var2 == null ? var4.defaultDisplay() : var2.apply(var4);
             this.validateTeamDisplay(var4, (TeamDisplay)var5);
             var4.displayMap().put(var1, (TeamDisplayImpl)var5);
          }
@@ -144,9 +144,9 @@ public final class TeamManagerImpl implements TeamManager, PlayerDisplayable {
       Preconditions.checkNotNull(var1);
       this.checkClosed();
       if (!this.players.remove(var1)) {
-         return CompletableFuture.completedFuture((Object)null);
+         return CompletableFuture.completedFuture(null);
       } else {
-         CompletableFuture var2 = new CompletableFuture();
+         CompletableFuture<Void> var2 = new CompletableFuture<>();
          TeamManagerTask.RemovePlayer var3 = new TeamManagerTask.RemovePlayer(var1, var2);
          this.taskQueue.add(var3);
          return var2;
