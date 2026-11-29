@@ -8,11 +8,6 @@ import org.jetbrains.annotations.ApiStatus.ScheduledForRemoval;
    inVersion = "5.0.0"
 )
 public enum MessageType {
-   /** @deprecated */
-   @Deprecated
-   @ScheduledForRemoval(
-      inVersion = "5.0.0"
-   )
    CHAT,
    /** @deprecated */
    @Deprecated
@@ -20,6 +15,12 @@ public enum MessageType {
       inVersion = "5.0.0"
    )
    SYSTEM;
+
+   /** @deprecated */
+   @Deprecated
+   @ScheduledForRemoval(
+      inVersion = "5.0.0"
+   )
 
    // $FF: synthetic method
    private static MessageType[] $values() {

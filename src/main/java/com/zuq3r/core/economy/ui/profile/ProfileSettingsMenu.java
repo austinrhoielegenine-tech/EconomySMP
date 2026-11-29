@@ -345,7 +345,7 @@ public final class ProfileSettingsMenu extends Menu {
             }
 
             List lore = (List)destination$iv$iv;
-            ItemBuilder var25 = new ItemBuilder;
+            ItemBuilder var25;
             String var10002 = section.getString("MATERIAL");
             Intrinsics.checkNotNull(var10002);
             Material var26 = Material.matchMaterial(var10002);
@@ -353,7 +353,7 @@ public final class ProfileSettingsMenu extends Menu {
                var26 = Material.STONE;
             }
 
-            var25.<init>(var26);
+            var25 = new ItemBuilder(var26);
             return var25.name(CC.INSTANCE.translate(processedDisplayName)).lore(lore).removeFlags().build();
          }
 

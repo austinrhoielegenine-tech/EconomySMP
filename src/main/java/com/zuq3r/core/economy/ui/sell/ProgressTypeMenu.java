@@ -157,7 +157,7 @@ public final class ProgressTypeMenu extends Menu {
 
       var1[8] = TuplesKt.to("BLOCKS", var10003);
       menuTitles = MapsKt.mapOf(var1);
-      ButtonConfig var10000 = new ButtonConfig;
+      ButtonConfig var10000;
       String var10002 = config.getString("PROGRESS-MENU.WORKING-BUTTON.TITLE");
       if (var10002 == null) {
          var10002 = "&eᴡᴏʀᴋɪɴɢ";
@@ -175,9 +175,8 @@ public final class ProgressTypeMenu extends Menu {
 
       List var10004 = config.getStringList("PROGRESS-MENU.WORKING-BUTTON.LORE");
       Intrinsics.checkNotNullExpressionValue(var10004, "getStringList(...)");
-      var10000.<init>(var10002, var13, var10004);
+      var10000 = new ButtonConfig(var10002, var13, var10004);
       workingButtonConfig = var10000;
-      var10000 = new ButtonConfig;
       var10002 = config.getString("PROGRESS-MENU.COMPLETED-BUTTON.TITLE");
       if (var10002 == null) {
          var10002 = "&aᴄᴏᴍᴘʟᴇᴛᴇᴅ";
@@ -195,7 +194,7 @@ public final class ProgressTypeMenu extends Menu {
 
       var10004 = config.getStringList("PROGRESS-MENU.COMPLETED-BUTTON.LORE");
       Intrinsics.checkNotNullExpressionValue(var10004, "getStringList(...)");
-      var10000.<init>(var10002, var15, var10004);
+      var10000 = new ButtonConfig(var10002, var15, var10004);
       completedButtonConfig = var10000;
    }
 
@@ -331,16 +330,16 @@ public final class ProgressTypeMenu extends Menu {
          private Companion() {
          }
 
-         private final String getTypeConfig(String key, String type, String default) {
+         private final String getTypeConfig(String key, String type, String defaultValue) {
             String var10000 = ProgressTypeMenu.ProgressTypeButton.config.getString("PROGRESS-MENU.TYPE-BUTTON." + key + "." + type);
             if (var10000 == null) {
-               var10000 = default;
+               var10000 = defaultValue;
             }
 
             return var10000;
          }
 
-         private final Material getTypeMaterial(String type, Material default) {
+         private final Material getTypeMaterial(String type, Material defaultValue) {
             String materialName = ProgressTypeMenu.ProgressTypeButton.config.getString("PROGRESS-MENU.TYPE-BUTTON.MATERIAL." + type);
             String var10000 = materialName;
             if (materialName == null) {
@@ -349,7 +348,7 @@ public final class ProgressTypeMenu extends Menu {
 
             Material var4 = Material.matchMaterial(var10000);
             if (var4 == null) {
-               var4 = default;
+               var4 = defaultValue;
             }
 
             return var4;

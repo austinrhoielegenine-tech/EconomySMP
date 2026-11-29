@@ -54,13 +54,13 @@ public final class RemoveShopButton extends Button {
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
       Intrinsics.checkNotNullParameter(player, "player");
-      ItemBuilder var10000 = new ItemBuilder;
+      ItemBuilder var10000;
       String var10002 = this.buttonConfig.getString("MATERIAL");
       if (var10002 == null) {
          var10002 = "RED_STAINED_GLASS_PANE";
       }
 
-      var10000.<init>(Material.valueOf(var10002));
+      var10000 = new ItemBuilder(Material.valueOf(var10002));
       return var10000.name(CC.INSTANCE.translate(this.title)).amount(RangesKt.coerceAtMost(this.decrement, 64)).build();
    }
 

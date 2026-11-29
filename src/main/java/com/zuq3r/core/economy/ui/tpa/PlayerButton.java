@@ -92,13 +92,13 @@ public final class PlayerButton extends Button {
       }
 
       List lines = (List)var20;
-      ItemBuilder var21 = new ItemBuilder;
+      ItemBuilder var21;
       Material var24 = material;
       if (material == null) {
          var24 = Material.PLAYER_HEAD;
       }
 
-      var21.<init>(var24);
+      var21 = new ItemBuilder(var24);
       var21 = var21.name(name);
       String var10001 = this.target.getName();
       Intrinsics.checkNotNullExpressionValue(var10001, "getName(...)");

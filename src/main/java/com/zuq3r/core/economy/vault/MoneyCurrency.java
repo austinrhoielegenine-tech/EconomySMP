@@ -75,10 +75,10 @@ public final class MoneyCurrency extends AbstractEconomy {
    }
 
    @NotNull
-   public String format(double double) {
+   public String format(double amount) {
       StringCompanionObject var10000 = StringCompanionObject.INSTANCE;
       String var3 = "$%.2f";
-      Object[] var4 = new Object[]{double};
+      Object[] var4 = new Object[]{amount};
       String var5 = String.format(var3, Arrays.copyOf(var4, var4.length));
       Intrinsics.checkNotNullExpressionValue(var5, "format(...)");
       return var5;

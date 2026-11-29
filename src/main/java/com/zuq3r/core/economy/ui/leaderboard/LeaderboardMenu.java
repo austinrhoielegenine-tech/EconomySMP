@@ -64,7 +64,7 @@ public final class LeaderboardMenu extends Menu {
                int slot = buttonSection.getInt("SLOT", -1);
                if (0 <= slot ? slot < this.getSize() : false) {
                   Integer var14 = slot;
-                  LeaderboardButton var18 = new LeaderboardButton;
+                  LeaderboardButton var18;
                   Intrinsics.checkNotNull(buttonKey);
                   String var10004 = buttonKey.toLowerCase(Locale.ROOT);
                   Intrinsics.checkNotNullExpressionValue(var10004, "toLowerCase(...)");
@@ -81,7 +81,7 @@ public final class LeaderboardMenu extends Menu {
 
                   List var10005 = buttonSection.getStringList("LORE");
                   Intrinsics.checkNotNullExpressionValue(var10005, "getStringList(...)");
-                  var18.<init>(var10002, var10003, var20, var10005);
+                  var18 = new LeaderboardButton(var10002, var10003, var20, var10005);
                   LeaderboardButton var15 = var18;
                   buttons.put(var14, var15);
                }

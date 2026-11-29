@@ -13,14 +13,15 @@ import org.jetbrains.annotations.NotNull;
    d2 = {"Lcom/zuq3r/core/economy/ui/worth/WorthSortType;", "", "displayName", "", "<init>", "(Ljava/lang/String;ILjava/lang/String;)V", "getDisplayName", "()Ljava/lang/String;", "HIGHEST_PRICE", "LOWEST_PRICE", "ALPHABETICALLY", "Economy"}
 )
 public enum WorthSortType {
-   @NotNull
-   private final String displayName;
    HIGHEST_PRICE("Highest Price"),
    LOWEST_PRICE("Lowest Price"),
    ALPHABETICALLY("Alphabetically");
 
+   @NotNull
+   private final String displayName;
+
    // $FF: synthetic field
-   private static final EnumEntries $ENTRIES = EnumEntriesKt.enumEntries($VALUES);
+   private static final EnumEntries $ENTRIES = EnumEntriesKt.enumEntries(values());
 
    private WorthSortType(String displayName) {
       this.displayName = displayName;

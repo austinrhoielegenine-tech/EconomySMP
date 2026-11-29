@@ -187,8 +187,6 @@ public final class Utilities {
             Intrinsics.checkNotNull(var17);
          }
 
-         new Particle;
-         ParticleData.emptyData();
          throw new KotlinNothingValueException();
       } catch (Exception var22) {
          try {

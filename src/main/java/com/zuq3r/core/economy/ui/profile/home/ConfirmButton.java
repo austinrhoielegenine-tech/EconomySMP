@@ -37,13 +37,13 @@ public final class ConfirmButton extends Button {
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
       Intrinsics.checkNotNullParameter(player, "player");
-      ItemBuilder var10000 = new ItemBuilder;
+      ItemBuilder var10000;
       String var10002 = this.getPlugin().getMenusConfig().getConfig().getString("CONFIRM-MENU.CONFIRM-BUTTON.MATERIAL");
       if (var10002 == null) {
          var10002 = "LIME_STAINED_GLASS_PANE";
       }
 
-      var10000.<init>(Material.valueOf(var10002));
+      var10000 = new ItemBuilder(Material.valueOf(var10002));
       String var10001 = this.getPlugin().getMenusConfig().getConfig().getString("CONFIRM-MENU.CONFIRM-BUTTON.DISPLAY-NAME");
       if (var10001 == null) {
          var10001 = "&aᴄᴏɴꜰɪʀᴍ";

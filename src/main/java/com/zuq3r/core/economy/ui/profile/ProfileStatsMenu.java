@@ -174,7 +174,7 @@ public final class ProfileStatsMenu extends Menu {
             }
 
             List lore = (List)destination$iv$iv;
-            ItemBuilder var30 = new ItemBuilder;
+            ItemBuilder var30;
             String var10002 = section.getString("MATERIAL", "STONE");
             Intrinsics.checkNotNull(var10002);
             Material var32 = Material.matchMaterial(var10002);
@@ -182,7 +182,7 @@ public final class ProfileStatsMenu extends Menu {
                var32 = Material.STONE;
             }
 
-            var30.<init>(var32);
+            var30 = new ItemBuilder(var32);
             var30 = var30.name(CC.INSTANCE.translate(processedDisplayName));
             $this$map$iv = (Iterable)lore;
             ItemBuilder var15 = var30;

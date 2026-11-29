@@ -224,13 +224,13 @@ public final class TeamEditMemberMenu extends Menu {
 
       List lore = var31;
       Integer var27 = slot;
-      TeamEditButton var32 = new TeamEditButton;
+      TeamEditButton var32;
       String var10004 = this.member.getName();
       if (var10004 == null) {
          var10004 = "Unknown";
       }
 
-      var32.<init>(StringsKt.replace$default(title, "{player}", var10004, false, 4, (Object)null), lore, material, false, TeamEditMemberMenu::addPermissionButton$lambda$1, 8, (DefaultConstructorMarker)null);
+      var32 = new TeamEditButton(StringsKt.replace$default(title, "{player}", var10004, false, 4, (Object)null), lore, material, false, TeamEditMemberMenu::addPermissionButton$lambda$1, 8, (DefaultConstructorMarker)null);
       TeamEditButton $this$mapTo$iv$iv = var32;
       buttons.put(var27, $this$mapTo$iv$iv);
    }
@@ -344,9 +344,9 @@ public final class TeamEditMemberMenu extends Menu {
       });
    }
 
-   private final Material getMaterial(String materialName, Material default) {
+   private final Material getMaterial(String materialName, Material defaultValue) {
       if (materialName == null) {
-         return default;
+         return defaultValue;
       } else {
          Material var3;
          try {
@@ -354,7 +354,7 @@ public final class TeamEditMemberMenu extends Menu {
             Intrinsics.checkNotNullExpressionValue(var10000, "toUpperCase(...)");
             var3 = Material.valueOf(var10000);
          } catch (IllegalArgumentException var5) {
-            var3 = default;
+            var3 = defaultValue;
          }
 
          return var3;

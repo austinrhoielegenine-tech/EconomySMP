@@ -13,15 +13,16 @@ import org.jetbrains.annotations.NotNull;
    d2 = {"Lcom/zuq3r/core/economy/ui/team/TeamSortType;", "", "displayName", "", "<init>", "(Ljava/lang/String;ILjava/lang/String;)V", "getDisplayName", "()Ljava/lang/String;", "JOIN_DATE", "MONEY", "ALPHABETICALLY", "ONLINE_MEMBERS", "Economy"}
 )
 public enum TeamSortType {
-   @NotNull
-   private final String displayName;
    JOIN_DATE("Join Date"),
    MONEY("Money"),
    ALPHABETICALLY("Alphabetically"),
    ONLINE_MEMBERS("Online Members");
 
+   @NotNull
+   private final String displayName;
+
    // $FF: synthetic field
-   private static final EnumEntries $ENTRIES = EnumEntriesKt.enumEntries($VALUES);
+   private static final EnumEntries $ENTRIES = EnumEntriesKt.enumEntries(values());
 
    private TeamSortType(String displayName) {
       this.displayName = displayName;

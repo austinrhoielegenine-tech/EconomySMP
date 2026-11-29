@@ -60,15 +60,15 @@ public final class PurchaseShopMenuKt {
       return var10000;
    }
 
-   private static final List<String> getLore(ConfigurationSection $this$getLore, String path, String default) {
+   private static final List<String> getLore(ConfigurationSection $this$getLore, String path, String defaultValue) {
       List var10000;
       if ($this$getLore.isList(path)) {
          var10000 = $this$getLore.getStringList(path);
          Intrinsics.checkNotNullExpressionValue(var10000, "getStringList(...)");
       } else {
-         String var3 = $this$getLore.getString(path, default);
+         String var3 = $this$getLore.getString(path, defaultValue);
          if (var3 == null) {
-            var3 = default;
+            var3 = defaultValue;
          }
 
          var10000 = CollectionsKt.listOf(var3);

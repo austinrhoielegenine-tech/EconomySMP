@@ -52,7 +52,6 @@ public final class TeleportTeamHome extends Button {
       Intrinsics.checkNotNullParameter(player, "player");
       Triple var10000;
       if (this.team == null) {
-         var10000 = new Triple;
          String var10002 = this.config.getString("HOME-MENU.TEAM_HOME.TELEPORT.MATERIALS.NO_TEAM");
          if (var10002 == null) {
             var10002 = "RED_BANNER";
@@ -69,11 +68,10 @@ public final class TeleportTeamHome extends Button {
             var10004 = "&fYou don't have a team.";
          }
 
-         var10000.<init>(var9, var10003, var10004);
+         var10000 = new Triple(var9, var10003, var10004);
       } else {
          CharSequence var3 = (CharSequence)this.team.getHome();
          if (var3 == null || var3.length() == 0) {
-            var10000 = new Triple;
             String var10 = this.config.getString("HOME-MENU.TEAM_HOME.TELEPORT.MATERIALS.NO_HOME");
             if (var10 == null) {
                var10 = "WHITE_BANNER";
@@ -90,9 +88,8 @@ public final class TeleportTeamHome extends Button {
                var16 = "&fClick to create a team home.";
             }
 
-            var10000.<init>(var11, var14, var16);
+            var10000 = new Triple(var11, var14, var16);
          } else {
-            var10000 = new Triple;
             String var12 = this.config.getString("HOME-MENU.TEAM_HOME.TELEPORT.MATERIALS.HAS_HOME");
             if (var12 == null) {
                var12 = "WHITE_BANNER";
@@ -109,7 +106,7 @@ public final class TeleportTeamHome extends Button {
                var17 = "&fClick to teleport to your team's home.";
             }
 
-            var10000.<init>(var13, var15, var17);
+            var10000 = new Triple(var13, var15, var17);
          }
       }
 

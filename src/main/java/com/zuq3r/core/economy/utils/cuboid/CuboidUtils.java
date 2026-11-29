@@ -333,7 +333,7 @@ public final class CuboidUtils implements Iterable<Block>, Cloneable, Serializab
       Down;
 
       // $FF: synthetic field
-      private static final EnumEntries $ENTRIES = EnumEntriesKt.enumEntries($VALUES);
+      private static final EnumEntries $ENTRIES = EnumEntriesKt.enumEntries(values());
 
       @NotNull
       public static EnumEntries<CuboidDirection> getEntries() {

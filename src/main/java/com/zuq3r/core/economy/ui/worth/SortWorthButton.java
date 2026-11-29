@@ -24,7 +24,7 @@ public final class SortWorthButton extends Button {
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
       Intrinsics.checkNotNullParameter(player, "player");
-      ItemBuilder var10000 = new ItemBuilder;
+      ItemBuilder var10000;
       String var10002 = this.getPlugin().getMenusConfig().getConfig().getString("WORTH-MENU.SORT-BUTTON.MATERIAL");
       if (var10002 == null) {
          var10002 = "CAULDRON";
@@ -35,7 +35,7 @@ public final class SortWorthButton extends Button {
          var4 = Material.CAULDRON;
       }
 
-      var10000.<init>(var4);
+      var10000 = new ItemBuilder(var4);
       String var10001 = this.getPlugin().getMenusConfig().getConfig().getString("WORTH-MENU.SORT-BUTTON.TITLE");
       if (var10001 == null) {
          var10001 = "&aSort";

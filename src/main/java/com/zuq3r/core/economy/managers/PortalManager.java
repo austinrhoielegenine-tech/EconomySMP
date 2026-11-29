@@ -137,7 +137,7 @@ public final class PortalManager {
    @NotNull
    public final CuboidUtils getPortalArea(@NotNull Portal portal) {
       Intrinsics.checkNotNullParameter(portal, "portal");
-      CuboidUtils var10000 = new CuboidUtils;
+      CuboidUtils var10000;
       Location var10002 = LocationUtils.INSTANCE.getLocation(portal.getPos1());
       if (var10002 == null) {
          throw new IllegalStateException("Invalid pos1 location");
@@ -146,7 +146,7 @@ public final class PortalManager {
          if (var10003 == null) {
             throw new IllegalStateException("Invalid pos2 location");
          } else {
-            var10000.<init>(var10002, var10003);
+            var10000 = new CuboidUtils(var10002, var10003);
             return var10000;
          }
       }

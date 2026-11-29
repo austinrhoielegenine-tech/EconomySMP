@@ -99,13 +99,13 @@ public final class ConfirmShopButton extends Button {
       ConfigurationSection var10000 = this.config.getConfigurationSection("BUTTONS.CONFIRM");
       Intrinsics.checkNotNull(var10000);
       ConfigurationSection buttonConfig = var10000;
-      ItemBuilder var3 = new ItemBuilder;
+      ItemBuilder var3;
       String var10002 = buttonConfig.getString("MATERIAL");
       if (var10002 == null) {
          var10002 = "LIME_STAINED_GLASS_PANE";
       }
 
-      var3.<init>(Material.valueOf(var10002));
+      var3 = new ItemBuilder(Material.valueOf(var10002));
       CC var10001 = CC.INSTANCE;
       var10002 = buttonConfig.getString("NAME");
       if (var10002 == null) {
