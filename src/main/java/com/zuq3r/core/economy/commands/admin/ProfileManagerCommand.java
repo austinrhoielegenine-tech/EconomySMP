@@ -346,6 +346,9 @@ public final class ProfileManagerCommand {
    @Subcommand({"transfer-data"})
    @Nullable
    public final Object onTransferData(@NotNull Player sender, @OnlinePlayers @NotNull String sourceName, @OnlinePlayers @NotNull String targetName, @NotNull Continuation<? super Unit> $completion) {
+      Object var10000 = null;
+      Object var28 = null;
+      Object var29 = null;
       class $Cont4_5138 extends ContinuationImpl {
          $Cont4_5138(Continuation<Object> c) {
             super(c);
@@ -422,7 +425,7 @@ public final class ProfileManagerCommand {
                               sourceName = (String)$continuation.L$1;
                               sender = (Player)$continuation.L$0;
                               ResultKt.throwOnFailure($result);
-                              var29 = $result;
+                            var29 = $result;
                               break label94;
                            case 3:
                               targetUUID = (UUID)$continuation.L$4;
@@ -431,7 +434,7 @@ public final class ProfileManagerCommand {
                               sourceName = (String)$continuation.L$1;
                               sender = (Player)$continuation.L$0;
                               ResultKt.throwOnFailure($result);
-                              var28 = $result;
+                            var28 = $result;
                               break label93;
                            case 4:
                               sourceProfile = (Profile)$continuation.L$5;
@@ -441,7 +444,7 @@ public final class ProfileManagerCommand {
                               sourceName = (String)$continuation.L$1;
                               sender = (Player)$continuation.L$0;
                               ResultKt.throwOnFailure($result);
-                              var10000 = $result;
+                            var10000 = $result;
                               break label92;
                            case 5:
                               Profile targetProfile = (Profile)$continuation.L$6;
@@ -472,7 +475,7 @@ public final class ProfileManagerCommand {
                         $continuation.L$2 = targetName;
                         $continuation.L$3 = sourceUUID;
                         $continuation.label = 2;
-                        var29 = var33.playerExistsInDatabase(targetName, $continuation);
+                      var29 = var33.playerExistsInDatabase(targetName, $continuation);
                         if (var29 == var16) {
                            return var16;
                         }
@@ -498,7 +501,7 @@ public final class ProfileManagerCommand {
                      $continuation.L$3 = SpillingKt.nullOutSpilledVariable(sourceUUID);
                      $continuation.L$4 = targetUUID;
                      $continuation.label = 3;
-                     var28 = this.handleOfflineProfile(sourceUUID, $continuation);
+                   var28 = this.handleOfflineProfile(sourceUUID, $continuation);
                      if (var28 == var16) {
                         return var16;
                      }
@@ -526,7 +529,7 @@ public final class ProfileManagerCommand {
                $continuation.L$4 = SpillingKt.nullOutSpilledVariable(targetUUID);
                $continuation.L$5 = sourceProfile;
                $continuation.label = 4;
-               var10000 = this.handleOfflineProfile(targetUUID, $continuation);
+             var10000 = this.handleOfflineProfile(targetUUID, $continuation);
                if (var10000 == var16) {
                   return var16;
                }
@@ -601,7 +604,7 @@ public final class ProfileManagerCommand {
                switch (this.label) {
                   case 0:
                      ResultKt.throwOnFailure($result);
-                     ProfileManager var10000 = ProfileManagerCommand.this.getPlugin().getManagerHandler().getProfileManager();
+                     var10000 = ProfileManagerCommand.this.getPlugin().getManagerHandler().getProfileManager();
                      Profile var10001 = targetProfile;
                      Continuation var10002 = (Continuation)this;
                      this.label = 1;
@@ -1075,6 +1078,7 @@ public final class ProfileManagerCommand {
    }
 
    private final String getStatValue(Profile profile, String stat) {
+      Object var3 = null;
       String var10000 = stat.toLowerCase(Locale.ROOT);
       Intrinsics.checkNotNullExpressionValue(var10000, "toLowerCase(...)");
       switch (var3) {

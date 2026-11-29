@@ -43,11 +43,11 @@ final class AfkLocationButton extends Button {
    private final int locationIndex;
 
    public AfkLocationButton(@NotNull Material material, @NotNull String displayName, @NotNull List<String> lore, @NotNull String cuboidName, int locationIndex) {
+      super();
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(displayName, "displayName");
       Intrinsics.checkNotNullParameter(lore, "lore");
       Intrinsics.checkNotNullParameter(cuboidName, "cuboidName");
-      super();
       this.material = material;
       this.displayName = displayName;
       this.lore = lore;

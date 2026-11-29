@@ -38,9 +38,9 @@ public final class PlayerBountyButton extends Button {
    private final ConfigurationSection config;
 
    public PlayerBountyButton(@NotNull UUID uuid, @NotNull String username, double price) {
+      super();
       Intrinsics.checkNotNullParameter(uuid, "uuid");
       Intrinsics.checkNotNullParameter(username, "username");
-      super();
       this.uuid = uuid;
       this.username = username;
       this.price = price;

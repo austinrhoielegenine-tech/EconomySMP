@@ -46,10 +46,10 @@ public final class ItemButton extends Button {
    private final Lazy cachedItem$delegate;
 
    public ItemButton(@NotNull Material material, double price, @NotNull String cachedName, @NotNull Map<Enchantment, Integer> enchants, @Nullable PotionType potionType) {
+      super();
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(cachedName, "cachedName");
       Intrinsics.checkNotNullParameter(enchants, "enchants");
-      super();
       this.material = material;
       this.price = price;
       this.cachedName = cachedName;

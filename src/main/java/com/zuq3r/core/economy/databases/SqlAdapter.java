@@ -73,8 +73,8 @@ public final class SqlAdapter implements DatabaseAdapter {
    private static final Mutex dbLock = com.zuq3r.core.economy.utils.KtDefaults.Mutex$default(false, 1, (Object)null);
 
    public SqlAdapter(@NotNull SqlHandler sql) {
-      Intrinsics.checkNotNullParameter(sql, "sql");
       super();
+      Intrinsics.checkNotNullParameter(sql, "sql");
       this.sql = sql;
       this.gson = new Gson();
    }
@@ -85,6 +85,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object loadProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
+      Object var27 = null;
       class $Cont1_10219 extends ContinuationImpl {
          $Cont1_10219(Continuation<Object> c) {
             super(c);
@@ -153,7 +154,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label216;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -187,7 +188,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                               AutoCloseable var8 = (AutoCloseable)conn.prepareStatement("SELECT * FROM profiles WHERE uuid = ?");
                               Throwable var9 = null;
 
-                              Profile var27;
                               try {
                                  PreparedStatement ps = (PreparedStatement)var8;
                                  int var11 = 0;
@@ -205,7 +205,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                     var10000 = p;
                                  }
 
-                                 var27 = var10000;
+                               var27 = var10000;
                               } catch (Throwable var22) {
                                  var9 = var22;
                                  throw var22;
@@ -232,7 +232,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -264,6 +264,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object loadStatsOnly(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
+      Object var27 = null;
       class $Cont2_90426 extends ContinuationImpl {
          $Cont2_90426(Continuation<Object> c) {
             super(c);
@@ -331,7 +332,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label216;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -357,7 +358,6 @@ public final class SqlAdapter implements DatabaseAdapter {
                            UUID var3 = uuid;
                            Throwable var4 = null;
 
-                           Profile var27;
                            try {
                               Connection conn = (Connection)var2;
                               int var6 = 0;
@@ -407,7 +407,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
 
-                              var27 = var28;
+                            var27 = var28;
                            } catch (Throwable var25) {
                               var4 = var25;
                               throw var25;
@@ -426,7 +426,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -458,6 +458,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object playerExistsByUsername(@NotNull final String username, @NotNull Continuation<? super UUID> $completion) {
+      Object var27 = null;
       class $Cont3_88603 extends ContinuationImpl {
          $Cont3_88603(Continuation<Object> c) {
             super(c);
@@ -525,7 +526,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label216;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -591,7 +592,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -623,6 +624,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveProfile(@NotNull final Profile profile, @NotNull Continuation<? super Unit> $completion) {
+      Object var28 = null;
       class $Cont4_5765 extends ContinuationImpl {
          $Cont4_5765(Continuation<Object> c) {
             super(c);
@@ -835,7 +837,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var28 = BuildersKt.withContext(var27, var30, $continuation);
+             var28 = BuildersKt.withContext(var27, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -866,6 +868,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont5_11022 extends ContinuationImpl {
          $Cont5_11022(Continuation<Object> c) {
             super(c);
@@ -933,7 +936,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -1013,7 +1016,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -1044,6 +1047,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object getLeaderboard(@NotNull final String field, final int limit, @NotNull Continuation<? super List<LeaderboardEntry>> $completion) {
+      Object var29 = null;
       class $Cont6_41730 extends ContinuationImpl {
          $Cont6_41730(Continuation<Object> c) {
             super(c);
@@ -1115,7 +1119,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var29 = $result;
+                   var29 = $result;
                      break label216;
                   } catch (Throwable var24) {
                      var10000 = var24;
@@ -1202,7 +1206,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$1 = $i$f$withLock;
                $continuation.I$2 = var28;
                $continuation.label = 2;
-               var29 = BuildersKt.withContext(var30, var32, $continuation);
+             var29 = BuildersKt.withContext(var30, var32, $continuation);
             } catch (Throwable var23) {
                var10000 = var23;
                boolean var31 = false;
@@ -1234,6 +1238,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object getRank(@NotNull final UUID uuid, @NotNull final String field, @NotNull Continuation<? super Integer> $completion) {
+      Object var29 = null;
       class $Cont7_36320 extends ContinuationImpl {
          $Cont7_36320(Continuation<Object> c) {
             super(c);
@@ -1305,7 +1310,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var29 = $result;
+                   var29 = $result;
                      break label216;
                   } catch (Throwable var24) {
                      var10000 = var24;
@@ -1398,7 +1403,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var28;
                $continuation.label = 2;
-               var29 = BuildersKt.withContext(var30, var32, $continuation);
+             var29 = BuildersKt.withContext(var30, var32, $continuation);
             } catch (Throwable var23) {
                var10000 = var23;
                boolean var31 = false;
@@ -1575,6 +1580,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveTeam(@NotNull final Team team, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont8_81375 extends ContinuationImpl {
          $Cont8_81375(Continuation<Object> c) {
             super(c);
@@ -1642,7 +1648,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -1819,7 +1825,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -1850,6 +1856,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteTeam(@NotNull final String id, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont9_20608 extends ContinuationImpl {
          $Cont9_20608(Continuation<Object> c) {
             super(c);
@@ -1917,7 +1924,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -1982,7 +1989,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -2094,6 +2101,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveWarp(@NotNull final Warp warp, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont10_54665 extends ContinuationImpl {
          $Cont10_54665(Continuation<Object> c) {
             super(c);
@@ -2161,7 +2169,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -2229,7 +2237,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -2260,6 +2268,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteWarp(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont11_37227 extends ContinuationImpl {
          $Cont11_37227(Continuation<Object> c) {
             super(c);
@@ -2327,7 +2336,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -2392,7 +2401,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -2513,6 +2522,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveBounty(@NotNull final Bounty bounty, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont12_76829 extends ContinuationImpl {
          $Cont12_76829(Continuation<Object> c) {
             super(c);
@@ -2580,7 +2590,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -2649,7 +2659,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -2680,6 +2690,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteBounty(@NotNull final String id, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont13_22668 extends ContinuationImpl {
          $Cont13_22668(Continuation<Object> c) {
             super(c);
@@ -2747,7 +2758,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -2812,7 +2823,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -2926,6 +2937,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveCuboid(@NotNull final Cuboid cuboid, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont14_35083 extends ContinuationImpl {
          $Cont14_35083(Continuation<Object> c) {
             super(c);
@@ -2993,7 +3005,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -3062,7 +3074,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -3093,6 +3105,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteCuboid(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont15_61430 extends ContinuationImpl {
          $Cont15_61430(Continuation<Object> c) {
             super(c);
@@ -3160,7 +3173,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -3225,7 +3238,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -3339,6 +3352,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveBooster(@NotNull final Booster booster, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont16_47354 extends ContinuationImpl {
          $Cont16_47354(Continuation<Object> c) {
             super(c);
@@ -3406,7 +3420,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -3476,7 +3490,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -3552,6 +3566,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteBooster(@NotNull final UUID uuid, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont17_52813 extends ContinuationImpl {
          $Cont17_52813(Continuation<Object> c) {
             super(c);
@@ -3619,7 +3634,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -3684,7 +3699,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -3800,6 +3815,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object savePortal(@NotNull final Portal portal, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont18_97353 extends ContinuationImpl {
          $Cont18_97353(Continuation<Object> c) {
             super(c);
@@ -3867,7 +3883,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -3937,7 +3953,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -3968,6 +3984,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deletePortal(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
+      Object var27 = null;
       class $Cont19_92372 extends ContinuationImpl {
          $Cont19_92372(Continuation<Object> c) {
             super(c);
@@ -4035,7 +4052,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var27 = $result;
+                   var27 = $result;
                      break label217;
                   } catch (Throwable var23) {
                      var10000 = var23;
@@ -4100,7 +4117,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var26;
                $continuation.label = 2;
-               var27 = BuildersKt.withContext(var28, var30, $continuation);
+             var27 = BuildersKt.withContext(var28, var30, $continuation);
             } catch (Throwable var22) {
                var10000 = var22;
                boolean var29 = false;
@@ -4166,6 +4183,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeProfiles(@NotNull Continuation<? super Unit> $completion) {
+      Object var25 = null;
       class $Cont20_43520 extends ContinuationImpl {
          $Cont20_43520(Continuation<Object> c) {
             super(c);
@@ -4229,7 +4247,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var25 = $result;
+                   var25 = $result;
                      break label217;
                   } catch (Throwable var21) {
                      var10000 = var21;
@@ -4305,7 +4323,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var23;
                $continuation.label = 2;
-               var25 = BuildersKt.withContext(var26, var28, $continuation);
+             var25 = BuildersKt.withContext(var26, var28, $continuation);
             } catch (Throwable var20) {
                var10000 = var20;
                boolean var27 = false;
@@ -4336,6 +4354,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeTeams(@NotNull Continuation<? super Unit> $completion) {
+      Object var25 = null;
       class $Cont21_55168 extends ContinuationImpl {
          $Cont21_55168(Continuation<Object> c) {
             super(c);
@@ -4399,7 +4418,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var25 = $result;
+                   var25 = $result;
                      break label217;
                   } catch (Throwable var21) {
                      var10000 = var21;
@@ -4461,7 +4480,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var23;
                $continuation.label = 2;
-               var25 = BuildersKt.withContext(var26, var28, $continuation);
+             var25 = BuildersKt.withContext(var26, var28, $continuation);
             } catch (Throwable var20) {
                var10000 = var20;
                boolean var27 = false;
@@ -4492,6 +4511,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeBounties(@NotNull Continuation<? super Unit> $completion) {
+      Object var25 = null;
       class $Cont22_81419 extends ContinuationImpl {
          $Cont22_81419(Continuation<Object> c) {
             super(c);
@@ -4555,7 +4575,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
                   try {
                      ResultKt.throwOnFailure($result);
-                     var25 = $result;
+                   var25 = $result;
                      break label217;
                   } catch (Throwable var21) {
                      var10000 = var21;
@@ -4617,7 +4637,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                $continuation.I$0 = $i$f$withLock;
                $continuation.I$1 = var23;
                $continuation.label = 2;
-               var25 = BuildersKt.withContext(var26, var28, $continuation);
+             var25 = BuildersKt.withContext(var26, var28, $continuation);
             } catch (Throwable var20) {
                var10000 = var20;
                boolean var27 = false;

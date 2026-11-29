@@ -33,8 +33,8 @@ public final class TeamMenu extends PaginatedMenu {
    private static TeamSortType currentSortType;
 
    public TeamMenu(@NotNull Team team) {
-      Intrinsics.checkNotNullParameter(team, "team");
       super();
+      Intrinsics.checkNotNullParameter(team, "team");
       this.team = team;
    }
 

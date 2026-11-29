@@ -42,8 +42,8 @@ public final class ShardsEverywhereService {
    private final List<String> excludedWorlds;
 
    public ShardsEverywhereService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.time = this.plugin.getMainConfig().getConfig().getInt("SHARDS.EVERYWHERE.EVERY", 3);
       this.defaultShards = this.plugin.getMainConfig().getConfig().getInt("SHARDS.EVERYWHERE.AMOUNT");

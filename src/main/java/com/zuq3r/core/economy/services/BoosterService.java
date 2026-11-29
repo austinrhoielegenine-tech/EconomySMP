@@ -36,8 +36,8 @@ public final class BoosterService {
    private final EconomyPlugin plugin;
 
    public BoosterService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
    }
 

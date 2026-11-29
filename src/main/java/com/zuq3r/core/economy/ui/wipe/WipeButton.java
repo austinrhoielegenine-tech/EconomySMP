@@ -31,11 +31,11 @@ public final class WipeButton extends Button {
    private final Function0<Unit> onClick;
 
    public WipeButton(@NotNull String title, @NotNull List<String> lore, @NotNull Material material, @NotNull Function0<Unit> onClick) {
+      super();
       Intrinsics.checkNotNullParameter(title, "title");
       Intrinsics.checkNotNullParameter(lore, "lore");
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(onClick, "onClick");
-      super();
       this.title = title;
       this.lore = lore;
       this.material = material;

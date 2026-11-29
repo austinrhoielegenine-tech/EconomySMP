@@ -49,11 +49,11 @@ public final class CategoryButton extends Button {
    private final List<String> noPermissionLore;
 
    public CategoryButton(@NotNull String displayName, @NotNull Material material, @NotNull List<String> lore, @NotNull String menu, @Nullable String permission, @Nullable String noPermissionMessage, @Nullable List<String> noPermissionLore) {
+      super();
       Intrinsics.checkNotNullParameter(displayName, "displayName");
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(lore, "lore");
       Intrinsics.checkNotNullParameter(menu, "menu");
-      super();
       this.displayName = displayName;
       this.material = material;
       this.lore = lore;

@@ -61,8 +61,8 @@ public final class MongoAdapter implements DatabaseAdapter {
    private final MongoHandler handler;
 
    public MongoAdapter(@NotNull MongoHandler handler) {
-      Intrinsics.checkNotNullParameter(handler, "handler");
       super();
+      Intrinsics.checkNotNullParameter(handler, "handler");
       this.handler = handler;
    }
 

@@ -117,11 +117,11 @@ public final class ServerInfoMenu extends Menu {
       private final String command;
 
       public InfoButton(@NotNull String material, @NotNull String name, @NotNull List<String> lore, @NotNull String command) {
+         super();
          Intrinsics.checkNotNullParameter(material, "material");
          Intrinsics.checkNotNullParameter(name, "name");
          Intrinsics.checkNotNullParameter(lore, "lore");
          Intrinsics.checkNotNullParameter(command, "command");
-         super();
          this.material = material;
          this.name = name;
          this.lore = lore;

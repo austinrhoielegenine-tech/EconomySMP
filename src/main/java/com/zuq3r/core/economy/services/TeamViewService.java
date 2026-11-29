@@ -23,8 +23,8 @@ public final class TeamViewService {
    private final int ticks;
 
    public TeamViewService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.ticks = this.plugin.getMainConfig().getConfig().getInt("LUNAR-CLIENT.TEAM-VIEW.UPDATE", 20);
    }

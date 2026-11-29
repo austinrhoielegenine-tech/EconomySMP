@@ -40,8 +40,8 @@ public final class AFKService {
    private final ConcurrentHashMap<UUID, Integer> afkTimes;
 
    public AFKService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.lastLocations = new ConcurrentHashMap();
       this.afkTimes = new ConcurrentHashMap();
@@ -55,6 +55,7 @@ public final class AFKService {
    }
 
    private final void checkPlayers() {
+      Object var27 = null;
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
          FileConfiguration config = this.plugin.getMainConfig().getConfig();
          int maxAfkTime = config.getInt("AFK-SYSTEM.TIME", 180);
@@ -83,7 +84,7 @@ public final class AFKService {
 
                while(true) {
                   if (!var16.hasNext()) {
-                     var27 = null;
+                   var27 = null;
                      break;
                   }
 
@@ -91,7 +92,7 @@ public final class AFKService {
                   Cuboid it = (Cuboid)var17;
                   int var19 = 0;
                   if (StringsKt.equals(it.getName(), spawnCuboidName, true)) {
-                     var27 = var17;
+                   var27 = var17;
                      break;
                   }
                }

@@ -207,6 +207,7 @@ public final class SellAxeListener implements Listener {
    }
 
    private final void sellChestItems(Player player, Inventory inventory) {
+      Object var19 = null;
       ItemStack[] var10000 = inventory.getContents();
       Intrinsics.checkNotNullExpressionValue(var10000, "getContents(...)");
       final Object[] $this$all$iv = var10000;
@@ -216,7 +217,7 @@ public final class SellAxeListener implements Listener {
 
       while(true) {
          if (var5 >= var6) {
-            var19 = true;
+          var19 = true;
             break;
          }
 
@@ -224,7 +225,7 @@ public final class SellAxeListener implements Listener {
          ItemStack it = (ItemStack)element$iv;
          int var9 = 0;
          if (it != null && it.getType() != Material.AIR) {
-            var19 = false;
+          var19 = false;
             break;
          }
 
@@ -284,6 +285,7 @@ public final class SellAxeListener implements Listener {
    }
 
    private final boolean updateAxeUses(ItemStack item) {
+      Object var20 = null;
       ItemMeta var10000 = item.getItemMeta();
       if (var10000 == null) {
          return true;
@@ -300,7 +302,7 @@ public final class SellAxeListener implements Listener {
 
                while(true) {
                   if (!var8.hasNext()) {
-                     var20 = -1;
+                   var20 = -1;
                      break;
                   }
 
@@ -309,7 +311,7 @@ public final class SellAxeListener implements Listener {
                   int var11 = 0;
                   Intrinsics.checkNotNull(it);
                   if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)it, (CharSequence)"Uses:", false, 2, (Object)null)) {
-                     var20 = index$iv;
+                   var20 = index$iv;
                      break;
                   }
 

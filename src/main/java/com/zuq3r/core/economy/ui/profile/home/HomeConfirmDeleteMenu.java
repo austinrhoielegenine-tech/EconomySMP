@@ -25,8 +25,8 @@ public final class HomeConfirmDeleteMenu extends Menu {
    private final int home;
 
    public HomeConfirmDeleteMenu(@NotNull Profile profile, int home) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.profile = profile;
       this.home = home;
    }

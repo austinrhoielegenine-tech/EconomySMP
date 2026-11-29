@@ -48,8 +48,8 @@ public final class SellMultiplierMenu extends Menu {
    private final Profile profile;
 
    public SellMultiplierMenu(@NotNull Profile profile) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.profile = profile;
    }
 
@@ -111,10 +111,10 @@ public final class SellMultiplierMenu extends Menu {
       private final ConfigurationSection buttonConfig;
 
       public MultiplierButton(@NotNull String type, @NotNull Profile profile, @NotNull ConfigurationSection buttonConfig) {
+         super();
          Intrinsics.checkNotNullParameter(type, "type");
          Intrinsics.checkNotNullParameter(profile, "profile");
          Intrinsics.checkNotNullParameter(buttonConfig, "buttonConfig");
-         super();
          this.type = type;
          this.profile = profile;
          this.buttonConfig = buttonConfig;

@@ -32,14 +32,17 @@ public final class RegionButton extends Button {
    private final ConfigurationSection config;
 
    public RegionButton(@NotNull Player target) {
-      Intrinsics.checkNotNullParameter(target, "target");
       super();
+      Intrinsics.checkNotNullParameter(target, "target");
       this.target = target;
       this.config = this.getPlugin().getMenusConfig().getConfig().getConfigurationSection("TPA-CONFIRM-MENU.BUTTONS.REGION");
    }
 
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
+      Object var26 = null;
+      Object var28 = null;
+      Object var23 = null;
       String var19;
       label61: {
          Intrinsics.checkNotNullParameter(player, "player");
@@ -69,14 +72,14 @@ public final class RegionButton extends Button {
             if (var22 != null) {
                String var10002 = this.target.getName();
                Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-               var23 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var22, "{player}", var10002, false, 4, (Object)null);
+             var23 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var22, "{player}", var10002, false, 4, (Object)null);
                if (var23 != null) {
                   break label55;
                }
             }
          }
 
-         var23 = "&#6BF18Dʀᴇɢɪᴏɴ";
+       var23 = "&#6BF18Dʀᴇɢɪᴏɴ";
       }
 
       String name;
@@ -100,12 +103,12 @@ public final class RegionButton extends Button {
                   destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{player}", var29, false, 4, (Object)null), "{ping}", String.valueOf(player.getPing()), false, 4, (Object)null));
                }
 
-               var26 = (List)destination$iv$iv;
+             var26 = (List)destination$iv$iv;
                break label49;
             }
          }
 
-         var26 = null;
+       var26 = null;
       }
 
       ItemBuilder builder;
@@ -117,13 +120,13 @@ public final class RegionButton extends Button {
          builder = var27.owner(var10001);
          if (loreList != null) {
             int var18 = 0;
-            var28 = !((Collection)loreList).isEmpty() ? loreList : null;
+          var28 = !((Collection)loreList).isEmpty() ? loreList : null;
             if (var28 != null) {
                break label38;
             }
          }
 
-         var28 = CollectionsKt.listOf("&7NA East (&#0069D6" + player.getPing() + "ms&7)");
+       var28 = CollectionsKt.listOf("&7NA East (&#0069D6" + player.getPing() + "ms&7)");
       }
 
       List lines = var28;

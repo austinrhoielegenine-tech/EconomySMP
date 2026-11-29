@@ -59,13 +59,13 @@ public final class ConfirmShopButton extends Button {
    private final ConfigurationSection messages;
 
    public ConfirmShopButton(double price, int quantity, @NotNull Material material, @NotNull String command, @NotNull String currency, @NotNull List<String> enchantments, @NotNull List<String> potionEffects, @NotNull String potionType, boolean giveItem, @Nullable String displayName) {
+      super();
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(command, "command");
       Intrinsics.checkNotNullParameter(currency, "currency");
       Intrinsics.checkNotNullParameter(enchantments, "enchantments");
       Intrinsics.checkNotNullParameter(potionEffects, "potionEffects");
       Intrinsics.checkNotNullParameter(potionType, "potionType");
-      super();
       this.price = price;
       this.quantity = quantity;
       this.material = material;

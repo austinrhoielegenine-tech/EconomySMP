@@ -42,8 +42,8 @@ public final class EnderChestSeeMenu extends Menu {
    private final NamespacedKey extraKey;
 
    public EnderChestSeeMenu(@NotNull Player target) {
-      Intrinsics.checkNotNullParameter(target, "target");
       super();
+      Intrinsics.checkNotNullParameter(target, "target");
       this.target = target;
       this.extraKey = new NamespacedKey((Plugin)this.getPlugin().getCUY(), "extended_ender_chest");
       this.setCanInteract(true);
@@ -176,6 +176,7 @@ public final class EnderChestSeeMenu extends Menu {
    }
 
    private final void saveExtraContents(Player player, ItemStack[] contents) {
+      Object var30 = null;
       Object[] $this$all$iv = contents;
       int $i$f$all = 0;
       int var5 = 0;
@@ -229,7 +230,7 @@ public final class EnderChestSeeMenu extends Menu {
                CloseableKt.closeFinally(it, var32);
             }
 
-            var30 = outputStream.toByteArray();
+          var30 = outputStream.toByteArray();
          } catch (Throwable var25) {
             var28 = var25;
             throw var25;

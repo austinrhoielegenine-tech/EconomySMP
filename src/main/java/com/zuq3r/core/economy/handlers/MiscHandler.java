@@ -37,8 +37,8 @@ public final class MiscHandler {
    private final EconomyPlugin plugin;
 
    public MiscHandler(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.placeholder();
       this.vault();

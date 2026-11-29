@@ -24,8 +24,8 @@ public final class ProfileViewMenu extends Menu {
    private final Profile profile;
 
    public ProfileViewMenu(@NotNull Profile profile) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.profile = profile;
       this.setPlaceholder(true);
    }

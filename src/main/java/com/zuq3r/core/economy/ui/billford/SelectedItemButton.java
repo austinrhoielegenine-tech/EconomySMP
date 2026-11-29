@@ -25,8 +25,8 @@ public final class SelectedItemButton extends Button {
    private final int quantity;
 
    public SelectedItemButton(@NotNull Material material, int quantity) {
-      Intrinsics.checkNotNullParameter(material, "material");
       super();
+      Intrinsics.checkNotNullParameter(material, "material");
       this.material = material;
       this.quantity = quantity;
    }

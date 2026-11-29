@@ -42,10 +42,10 @@ final class RandomAfkButton extends Button {
    private final List<String> lore;
 
    public RandomAfkButton(@NotNull Material material, @NotNull String displayName, @NotNull List<String> lore) {
+      super();
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(displayName, "displayName");
       Intrinsics.checkNotNullParameter(lore, "lore");
-      super();
       this.material = material;
       this.displayName = displayName;
       this.lore = lore;

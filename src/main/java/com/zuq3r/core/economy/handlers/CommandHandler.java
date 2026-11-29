@@ -74,8 +74,8 @@ public final class CommandHandler {
    private final Lamp<BukkitCommandActor> lamp;
 
    public CommandHandler(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       Lamp var10001 = BukkitLamp.builder(plugin.getCUY()).suggestionProviders(CommandHandler::lamp$lambda$0).build();
       Intrinsics.checkNotNullExpressionValue(var10001, "build(...)");
       this.lamp = var10001;

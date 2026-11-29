@@ -176,6 +176,7 @@ public final class ScoreboardProvider implements ScoreboardAdapter {
    }
 
    private final String formatLine(Player player, String line) {
+      Object var9 = null;
       ProfileManager var10000 = this.getPlugin().getManagerHandler().getProfileManager();
       UUID var10001 = player.getUniqueId();
       Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
@@ -195,7 +196,7 @@ public final class ScoreboardProvider implements ScoreboardAdapter {
             String var8 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "%player_name%", var13, false, 4, (Object)null);
             var13 = player.getDisplayName();
             Intrinsics.checkNotNullExpressionValue(var13, "getDisplayName(...)");
-            var9 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var8, "%player_displayname%", var13, false, 4, (Object)null), "%economy_nicestMoney%", PlayerUtils.INSTANCE.getNicestInteger(profile.getMoney()), false, 4, (Object)null), "%economy_shards%", String.valueOf(profile.getShards()), false, 4, (Object)null), "%economy_kills%", String.valueOf(profile.getKills()), false, 4, (Object)null), "%economy_deaths%", String.valueOf(profile.getDeaths()), false, 4, (Object)null), "%economy_keyall_countdown%", KeyAllService.INSTANCE.countdown(), false, 4, (Object)null), "%economy_playtime%", PlayerUtils.INSTANCE.getPlaytime(player), false, 4, (Object)null), "%economy_ping%", String.valueOf(player.getPing()), false, 4, (Object)null);
+          var9 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var8, "%player_displayname%", var13, false, 4, (Object)null), "%economy_nicestMoney%", PlayerUtils.INSTANCE.getNicestInteger(profile.getMoney()), false, 4, (Object)null), "%economy_shards%", String.valueOf(profile.getShards()), false, 4, (Object)null), "%economy_kills%", String.valueOf(profile.getKills()), false, 4, (Object)null), "%economy_deaths%", String.valueOf(profile.getDeaths()), false, 4, (Object)null), "%economy_keyall_countdown%", KeyAllService.INSTANCE.countdown(), false, 4, (Object)null), "%economy_playtime%", PlayerUtils.INSTANCE.getPlaytime(player), false, 4, (Object)null), "%economy_ping%", String.valueOf(player.getPing()), false, 4, (Object)null);
             if (team != null) {
                var13 = team.getName();
                if (var13 != null) {

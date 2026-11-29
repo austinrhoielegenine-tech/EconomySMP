@@ -68,6 +68,7 @@ public final class Team {
    private final Set<UUID> membersEditChat;
 
    public Team(@NotNull String id, @Nullable String name, @Nullable UUID leader, @Nullable String date, @Nullable String home, boolean pvp, @NotNull Set<UUID> members, @NotNull Set<UUID> membersEditHome, @NotNull Set<UUID> membersEditTeammates, @NotNull Set<UUID> membersEditVisitHome, @NotNull Set<UUID> membersEditPvp, @NotNull Set<UUID> membersEditChat) {
+      super();
       Intrinsics.checkNotNullParameter(id, "id");
       Intrinsics.checkNotNullParameter(members, "members");
       Intrinsics.checkNotNullParameter(membersEditHome, "membersEditHome");
@@ -75,7 +76,6 @@ public final class Team {
       Intrinsics.checkNotNullParameter(membersEditVisitHome, "membersEditVisitHome");
       Intrinsics.checkNotNullParameter(membersEditPvp, "membersEditPvp");
       Intrinsics.checkNotNullParameter(membersEditChat, "membersEditChat");
-      super();
       this.id = id;
       this.name = name;
       this.leader = leader;

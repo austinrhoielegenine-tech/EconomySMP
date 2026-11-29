@@ -39,8 +39,8 @@ public final class LeaderboardTypeMenu extends PaginatedMenu {
    private final Lazy menusConfig$delegate;
 
    public LeaderboardTypeMenu(@NotNull String type) {
-      Intrinsics.checkNotNullParameter(type, "type");
       super();
+      Intrinsics.checkNotNullParameter(type, "type");
       this.type = type;
       this.leaderboardManager$delegate = LazyKt.lazy(LeaderboardTypeMenu::leaderboardManager_delegate$lambda$0);
       this.menusConfig$delegate = LazyKt.lazy(LeaderboardTypeMenu::menusConfig_delegate$lambda$0);
@@ -116,6 +116,7 @@ public final class LeaderboardTypeMenu extends PaginatedMenu {
    }
 
    private final String formatValue(Object value) {
+      Object var2 = null;
       String var10000;
       label35: {
          switch (var2) {

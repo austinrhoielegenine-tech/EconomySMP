@@ -59,9 +59,9 @@ public final class ProgressTypeMenu extends Menu {
    private static final ButtonConfig completedButtonConfig;
 
    public ProgressTypeMenu(@NotNull Profile profile, @NotNull String type) {
+      super();
       Intrinsics.checkNotNullParameter(profile, "profile");
       Intrinsics.checkNotNullParameter(type, "type");
-      super();
       this.profile = profile;
       this.type = type;
       this.setPlaceholder(true);
@@ -232,9 +232,9 @@ public final class ProgressTypeMenu extends Menu {
       private final double goalAmount;
 
       public ProgressButton(@NotNull Profile profile, int level, @NotNull String type, double goalAmount) {
+         super();
          Intrinsics.checkNotNullParameter(profile, "profile");
          Intrinsics.checkNotNullParameter(type, "type");
-         super();
          this.profile = profile;
          this.level = level;
          this.type = type;
@@ -300,8 +300,8 @@ public final class ProgressTypeMenu extends Menu {
       private static final FileConfiguration config;
 
       public ProgressTypeButton(@NotNull String type) {
-         Intrinsics.checkNotNullParameter(type, "type");
          super();
+         Intrinsics.checkNotNullParameter(type, "type");
          this.type = type;
       }
 
@@ -383,10 +383,10 @@ public final class ProgressTypeMenu extends Menu {
       private final List<String> lore;
 
       public ButtonConfig(@NotNull String title, @NotNull Material material, @NotNull List<String> lore) {
+         super();
          Intrinsics.checkNotNullParameter(title, "title");
          Intrinsics.checkNotNullParameter(material, "material");
          Intrinsics.checkNotNullParameter(lore, "lore");
-         super();
          this.title = title;
          this.material = material;
          this.lore = lore;

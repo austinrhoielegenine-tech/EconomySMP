@@ -22,8 +22,8 @@ public final class Bounty {
    private double price;
 
    public Bounty(@NotNull String id) {
-      Intrinsics.checkNotNullParameter(id, "id");
       super();
+      Intrinsics.checkNotNullParameter(id, "id");
       this.id = id;
       this.uuid = "";
       this.username = "";

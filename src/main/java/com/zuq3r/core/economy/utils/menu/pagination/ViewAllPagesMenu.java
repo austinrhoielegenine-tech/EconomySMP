@@ -22,8 +22,8 @@ public final class ViewAllPagesMenu extends Menu {
    private final PaginatedMenu menu;
 
    public ViewAllPagesMenu(@NotNull PaginatedMenu menu) {
-      Intrinsics.checkNotNullParameter(menu, "menu");
       super();
+      Intrinsics.checkNotNullParameter(menu, "menu");
       this.menu = menu;
    }
 

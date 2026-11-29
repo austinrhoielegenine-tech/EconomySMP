@@ -28,13 +28,14 @@ public final class TeamRefreshButton extends Button {
    private final Team team;
 
    public TeamRefreshButton(@NotNull Team team) {
-      Intrinsics.checkNotNullParameter(team, "team");
       super();
+      Intrinsics.checkNotNullParameter(team, "team");
       this.team = team;
    }
 
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
+      Object var21 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       ConfigurationSection var10000 = this.getPlugin().getMenusConfig().getConfig().getConfigurationSection("TEAM-MENUS.TEAM.REFRESH-BUTTON");
       if (var10000 == null) {
@@ -59,13 +60,13 @@ public final class TeamRefreshButton extends Button {
                String it = var19;
                int var9 = 0;
                var19 = config.getString("TITLE");
-               var21 = var19 != null ? com.zuq3r.core.economy.utils.KtDefaults.replace$default(var19, "{team_name}", it, false, 4, (Object)null) : null;
+             var21 = var19 != null ? com.zuq3r.core.economy.utils.KtDefaults.replace$default(var19, "{team_name}", it, false, 4, (Object)null) : null;
                if (var21 != null) {
                   break label38;
                }
             }
 
-            var21 = "&#6BF18Dᴛᴇᴀᴍ " + this.team.getName();
+          var21 = "&#6BF18Dᴛᴇᴀᴍ " + this.team.getName();
          }
 
          String title = var21;

@@ -75,6 +75,7 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
    }
 
    public void onPacketSend(@NotNull PacketSendEvent event) {
+      Object var8 = null;
       Intrinsics.checkNotNullParameter(event, "event");
       Player var10000 = (Player)event.getPlayer();
       if (var10000 != null) {
@@ -88,12 +89,12 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
                if (profile != null) {
                   ProfileSettings var7 = profile.getSettings();
                   if (var7 != null) {
-                     var8 = var7.getWorthDisplay();
+                   var8 = var7.getWorthDisplay();
                      break label35;
                   }
                }
 
-               var8 = false;
+             var8 = false;
             }
 
             if (var8) {

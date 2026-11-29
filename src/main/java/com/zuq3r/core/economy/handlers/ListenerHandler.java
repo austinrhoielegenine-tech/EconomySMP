@@ -47,8 +47,8 @@ import com.zuq3r.core.economy.utils.menu.ButtonListener;
 @SourceDebugExtension({"SMAP\nListenerHandler.kt\nKotlin\n*S Kotlin\n*F\n+ 1 ListenerHandler.kt\ncom/zuq3r/core/economy/handlers/ListenerHandler\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,55:1\n1869#2,2:56\n*S KotlinDebug\n*F\n+ 1 ListenerHandler.kt\ncom/zuq3r/core/economy/handlers/ListenerHandler\n*L\n50#1:56,2\n*E\n"})
 public final class ListenerHandler {
    public ListenerHandler(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       Listener[] var3 = new Listener[]{new ProfileListener(), new ButtonListener(plugin), new TeleportListener(), new TeamListener(), new WandListener(), new BountyListener(), new AxeTreeChopperListener(), new PickaxeDrillListener(), new ChatListener(), new HomeRenameListener(), new CommandListener(), new SellAxeListener(), new ShovelListener(), new MobSpawnListener(), new SpawnListener(), new PhantomListener(), new DrillCheckerListener(), new BucketListener(), new ShardBoosterListener(), new PortalListener()};
       List listeners = CollectionsKt.mutableListOf(var3);
       if (ServerUtils.INSTANCE.isCanvas()) {

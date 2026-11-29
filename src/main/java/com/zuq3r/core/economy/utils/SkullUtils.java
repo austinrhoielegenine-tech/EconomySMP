@@ -66,6 +66,7 @@ public final class SkullUtils {
    }
 
    public final void applySkull(@NotNull SkullMeta meta, @NotNull final String name) {
+      Object var12 = null;
       Intrinsics.checkNotNullParameter(meta, "meta");
       Intrinsics.checkNotNullParameter(name, "name");
       Player online = Bukkit.getPlayerExact(name);
@@ -91,11 +92,11 @@ public final class SkullUtils {
                      continue;
                   }
 
-                  var12 = var9;
+                var12 = var9;
                   break;
                }
 
-               var12 = null;
+             var12 = null;
                break;
             }
 

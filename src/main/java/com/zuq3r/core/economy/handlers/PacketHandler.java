@@ -19,8 +19,8 @@ import com.zuq3r.core.economy.packets.WorthPacket;
 )
 public final class PacketHandler {
    public PacketHandler(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       if (plugin.getMainConfig().getConfig().getBoolean("WORTH-LORE.ENABLED", false)) {
          new WorthPacket();
       }

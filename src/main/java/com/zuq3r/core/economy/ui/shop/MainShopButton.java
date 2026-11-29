@@ -55,6 +55,7 @@ public final class MainShopButton extends Button {
    private final ConfigurationSection config;
 
    public MainShopButton(@NotNull String title, double price, @NotNull Function0<Integer> quantitySupplier, @NotNull Material material, @NotNull String currency, @NotNull List<String> enchantments, @NotNull List<String> potionEffects, @NotNull String potionType) {
+      super();
       Intrinsics.checkNotNullParameter(title, "title");
       Intrinsics.checkNotNullParameter(quantitySupplier, "quantitySupplier");
       Intrinsics.checkNotNullParameter(material, "material");
@@ -62,7 +63,6 @@ public final class MainShopButton extends Button {
       Intrinsics.checkNotNullParameter(enchantments, "enchantments");
       Intrinsics.checkNotNullParameter(potionEffects, "potionEffects");
       Intrinsics.checkNotNullParameter(potionType, "potionType");
-      super();
       this.title = title;
       this.price = price;
       this.quantitySupplier = quantitySupplier;

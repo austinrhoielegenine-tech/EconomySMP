@@ -21,8 +21,8 @@ public final class Booster {
    private int multiplier;
 
    public Booster(@NotNull UUID uuid) {
-      Intrinsics.checkNotNullParameter(uuid, "uuid");
       super();
+      Intrinsics.checkNotNullParameter(uuid, "uuid");
       this.uuid = uuid;
       this.multiplier = 4;
    }

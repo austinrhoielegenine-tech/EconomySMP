@@ -38,11 +38,11 @@ public final class LeaderboardHeadButton extends Button {
    private final Lazy menusConfig$delegate;
 
    public LeaderboardHeadButton(@NotNull UUID uuid, @NotNull String username, @NotNull String value, int position, @NotNull String type) {
+      super();
       Intrinsics.checkNotNullParameter(uuid, "uuid");
       Intrinsics.checkNotNullParameter(username, "username");
       Intrinsics.checkNotNullParameter(value, "value");
       Intrinsics.checkNotNullParameter(type, "type");
-      super();
       this.uuid = uuid;
       this.username = username;
       this.value = value;

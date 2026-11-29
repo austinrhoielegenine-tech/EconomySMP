@@ -28,8 +28,8 @@ public final class RichPresenceService {
    private final int time;
 
    public RichPresenceService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       ConfigurationSection var10001 = this.plugin.getMainConfig().getConfig().getConfigurationSection("LUNAR-CLIENT.RICH-PRESENCE");
       if (var10001 == null) {

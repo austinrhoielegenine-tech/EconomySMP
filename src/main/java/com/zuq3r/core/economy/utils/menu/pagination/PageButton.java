@@ -30,8 +30,8 @@ public final class PageButton extends Button {
    private final PaginatedMenu menu;
 
    public PageButton(int mod, @NotNull PaginatedMenu menu) {
-      Intrinsics.checkNotNullParameter(menu, "menu");
       super();
+      Intrinsics.checkNotNullParameter(menu, "menu");
       this.mod = mod;
       this.menu = menu;
    }

@@ -32,8 +32,8 @@ public final class TeleportHomeButton extends Button {
    private final Profile profile;
 
    public TeleportHomeButton(int homeNumber, @NotNull Profile profile) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.homeNumber = homeNumber;
       this.profile = profile;
    }

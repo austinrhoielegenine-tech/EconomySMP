@@ -25,9 +25,9 @@ public final class Config {
    private boolean wasCreated;
 
    public Config(@NotNull String name, @NotNull File pluginFolder) {
+      super();
       Intrinsics.checkNotNullParameter(name, "name");
       Intrinsics.checkNotNullParameter(pluginFolder, "pluginFolder");
-      super();
       this.name = name;
       this.configFile = new File(pluginFolder, this.name + ".yml");
       if (!this.configFile.exists()) {

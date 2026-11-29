@@ -38,14 +38,19 @@ public final class LocationButton extends Button {
    private final ConfigurationSection config;
 
    public LocationButton(@NotNull Player target) {
-      Intrinsics.checkNotNullParameter(target, "target");
       super();
+      Intrinsics.checkNotNullParameter(target, "target");
       this.target = target;
       this.config = this.getPlugin().getMenusConfig().getConfig().getConfigurationSection("TPA-CONFIRM-MENU.BUTTONS.LOCATION");
    }
 
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
+      Object builder = null;
+      Object var29 = null;
+      Object var34 = null;
+      Object var32 = null;
+      String it = null;
       String var25;
       label109: {
          Intrinsics.checkNotNullParameter(player, "player");
@@ -104,23 +109,23 @@ public final class LocationButton extends Button {
          Intrinsics.checkNotNullExpressionValue(var25, "toLowerCase(...)");
          switch (it) {
             case "the end":
-               var29 = Material.END_STONE;
+             var29 = Material.END_STONE;
                break label93;
             case "nether":
-               var29 = Material.NETHERRACK;
+             var29 = Material.NETHERRACK;
                break label93;
             case "overworld":
-               var29 = Material.GRASS_BLOCK;
+             var29 = Material.GRASS_BLOCK;
                break label93;
             case "afk":
-               var29 = Material.AMETHYST_BLOCK;
+             var29 = Material.AMETHYST_BLOCK;
                break label93;
             case "spawn":
-               var29 = Material.LIGHT_BLUE_GLAZED_TERRACOTTA;
+             var29 = Material.LIGHT_BLUE_GLAZED_TERRACOTTA;
                break label93;
          }
 
-         var29 = Material.GRASS_BLOCK;
+       var29 = Material.GRASS_BLOCK;
       }
 
       Material material;
@@ -136,7 +141,7 @@ public final class LocationButton extends Button {
                int $i$f$mapTo = 0;
 
                for(Object item$iv$iv : $this$map$iv) {
-                  String it = (String)item$iv$iv;
+                  it = (String)item$iv$iv;
                   int var16 = 0;
                   Intrinsics.checkNotNull(it);
                   String var36 = this.target.getName();
@@ -144,12 +149,12 @@ public final class LocationButton extends Button {
                   destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{player}", var36, false, 4, (Object)null), "{world}", worldDisplay, false, 4, (Object)null));
                }
 
-               var32 = (List)destination$iv$iv;
+             var32 = (List)destination$iv$iv;
                break label82;
             }
          }
 
-         var32 = null;
+       var32 = null;
       }
 
       label71: {
@@ -157,16 +162,16 @@ public final class LocationButton extends Button {
          ItemBuilder var33 = (new ItemBuilder(material)).name(name);
          String var35 = this.target.getName();
          Intrinsics.checkNotNullExpressionValue(var35, "getName(...)");
-         builder = var33.owner(var35);
+       builder = var33.owner(var35);
          if (loreList != null) {
             int var23 = 0;
-            var34 = !((Collection)loreList).isEmpty() ? loreList : null;
+          var34 = !((Collection)loreList).isEmpty() ? loreList : null;
             if (var34 != null) {
                break label71;
             }
          }
 
-         var34 = CollectionsKt.listOf("&7" + worldDisplay);
+       var34 = CollectionsKt.listOf("&7" + worldDisplay);
       }
 
       List lines = var34;

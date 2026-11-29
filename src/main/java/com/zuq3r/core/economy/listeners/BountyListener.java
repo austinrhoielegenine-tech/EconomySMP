@@ -77,6 +77,8 @@ public final class BountyListener implements Listener {
                      int label;
 
                      public final Object invokeSuspend(Object $result) {
+                        Object var18 = null;
+                        Object var21 = null;
                         Exception var10000;
                         label75: {
                            Bounty bounty;
@@ -116,7 +118,7 @@ public final class BountyListener implements Listener {
                                        Continuation var10003 = (Continuation)this;
                                        this.L$0 = bounty;
                                        this.label = 1;
-                                       var18 = var20.addMoney(var24, var10002, var10003);
+                                     var18 = var20.addMoney(var24, var10002, var10003);
                                     } catch (Exception var12) {
                                        var10000 = var12;
                                        boolean var23 = false;
@@ -133,7 +135,7 @@ public final class BountyListener implements Listener {
 
                                  try {
                                     ResultKt.throwOnFailure($result);
-                                    var18 = $result;
+                                  var18 = $result;
                                     break;
                                  } catch (Exception var13) {
                                     var10000 = var13;
@@ -155,12 +157,12 @@ public final class BountyListener implements Listener {
                                        if (var17 != null) {
                                           String var28 = player.getName();
                                           Intrinsics.checkNotNullExpressionValue(var28, "getName(...)");
-                                          var21 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var17, "{player}", var28, false, 4, (Object)null);
+                                        var21 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var17, "{player}", var28, false, 4, (Object)null);
                                           break label41;
                                        }
                                     }
 
-                                    var21 = null;
+                                  var21 = null;
                                  }
 
                                  String message = var21;

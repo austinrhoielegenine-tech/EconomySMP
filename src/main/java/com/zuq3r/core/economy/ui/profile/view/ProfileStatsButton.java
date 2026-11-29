@@ -23,8 +23,8 @@ public final class ProfileStatsButton extends Button {
    private final Profile profile;
 
    public ProfileStatsButton(@NotNull Profile profile) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.profile = profile;
    }
 

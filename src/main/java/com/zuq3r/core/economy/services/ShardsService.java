@@ -40,8 +40,8 @@ public final class ShardsService {
    private final String receivedMessage;
 
    public ShardsService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.countdownMax = this.plugin.getMainConfig().getConfig().getInt("SHARDS.EVERY", 1);
       this.countdown = this.countdownMax;

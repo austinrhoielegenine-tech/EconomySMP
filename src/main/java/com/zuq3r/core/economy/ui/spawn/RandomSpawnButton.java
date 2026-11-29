@@ -42,10 +42,10 @@ final class RandomSpawnButton extends Button {
    private final List<String> lore;
 
    public RandomSpawnButton(@NotNull Material material, @NotNull String displayName, @NotNull List<String> lore) {
+      super();
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(displayName, "displayName");
       Intrinsics.checkNotNullParameter(lore, "lore");
-      super();
       this.material = material;
       this.displayName = displayName;
       this.lore = lore;

@@ -34,8 +34,8 @@ public final class ProfileHomeButton extends Button {
    private final String displayName;
 
    public ProfileHomeButton(int homeNumber, @NotNull Profile profile) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.homeNumber = homeNumber;
       this.profile = profile;
       this.home = this.profile.getHomes().getHomeCoords(this.homeNumber);

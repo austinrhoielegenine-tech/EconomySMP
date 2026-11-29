@@ -35,10 +35,10 @@ public final class RemoveShopButton extends Button {
    private final ConfigurationSection buttonConfig;
 
    public RemoveShopButton(@NotNull String title, int decrement, @NotNull KMutableProperty0<Integer> quantityReference, @NotNull Material material) {
+      super();
       Intrinsics.checkNotNullParameter(title, "title");
       Intrinsics.checkNotNullParameter(quantityReference, "quantityReference");
       Intrinsics.checkNotNullParameter(material, "material");
-      super();
       this.title = title;
       this.decrement = decrement;
       this.quantityReference = quantityReference;

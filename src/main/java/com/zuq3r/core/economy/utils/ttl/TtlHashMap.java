@@ -27,8 +27,8 @@ public final class TtlHashMap<K, V> implements Map<K, V>, TtlHandler<K>, KMutabl
    private final long ttl;
 
    public TtlHashMap(@NotNull TimeUnit ttlUnit, long ttlValue) {
-      Intrinsics.checkNotNullParameter(ttlUnit, "ttlUnit");
       super();
+      Intrinsics.checkNotNullParameter(ttlUnit, "ttlUnit");
       this.timestamps = new HashMap();
       this.store = new HashMap();
       this.ttl = ttlUnit.toNanos(ttlValue);

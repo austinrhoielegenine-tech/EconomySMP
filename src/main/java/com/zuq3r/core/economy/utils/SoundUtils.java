@@ -30,6 +30,8 @@ public final class SoundUtils {
    }
 
    public final void playSound(@NotNull Player player, @NotNull String configPath, @Nullable Sound defaultSound, float defaultVolume, float defaultPitch) {
+      Object var20 = null;
+      Object var17 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(configPath, "configPath");
       FileConfiguration var10000 = plugin.getSoundsConfig().getConfig();
@@ -47,12 +49,12 @@ public final class SoundUtils {
                if (var15 != null) {
                   Float var16 = StringsKt.toFloatOrNull(var15);
                   if (var16 != null) {
-                     var17 = var16;
+                   var17 = var16;
                      break label51;
                   }
                }
 
-               var17 = defaultVolume;
+             var17 = defaultVolume;
             }
 
             float volume;
@@ -62,12 +64,12 @@ public final class SoundUtils {
                if (var18 != null) {
                   Float var19 = StringsKt.toFloatOrNull(var18);
                   if (var19 != null) {
-                     var20 = var19;
+                   var20 = var19;
                      break label46;
                   }
                }
 
-               var20 = defaultPitch;
+             var20 = defaultPitch;
             }
 
             float pitch = var20;

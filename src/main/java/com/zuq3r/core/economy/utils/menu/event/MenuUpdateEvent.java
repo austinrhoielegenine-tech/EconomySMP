@@ -17,8 +17,8 @@ public final class MenuUpdateEvent extends BaseEvent {
    private final Menu menu;
 
    public MenuUpdateEvent(@NotNull Menu menu) {
-      Intrinsics.checkNotNullParameter(menu, "menu");
       super();
+      Intrinsics.checkNotNullParameter(menu, "menu");
       this.menu = menu;
    }
 

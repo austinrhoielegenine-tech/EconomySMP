@@ -24,8 +24,8 @@ public final class BackButton extends Button {
    private final Menu back;
 
    public BackButton(@NotNull Menu back) {
-      Intrinsics.checkNotNullParameter(back, "back");
       super();
+      Intrinsics.checkNotNullParameter(back, "back");
       this.back = back;
    }
 

@@ -79,6 +79,7 @@ public final class StatsCommand {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
+                     Object var12 = null;
                      Exception var10000;
                      label60: {
                         label64: {
@@ -119,7 +120,7 @@ public final class StatsCommand {
 
                                  try {
                                     ResultKt.throwOnFailure($result);
-                                    var12 = $result;
+                                  var12 = $result;
                                     break label64;
                                  } catch (Exception var8) {
                                     var10000 = var8;
@@ -141,7 +142,7 @@ public final class StatsCommand {
                               Continuation var22 = (Continuation)this;
                               this.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
                               this.label = 2;
-                              var12 = var15.loadStatsOnly(uuid, var22);
+                            var12 = var15.loadStatsOnly(uuid, var22);
                            } catch (Exception var9) {
                               var10000 = var9;
                               boolean var20 = false;

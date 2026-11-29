@@ -28,8 +28,8 @@ public final class ItemCategoryManager {
    private final ConcurrentHashMap<String, String> itemCategories;
 
    public ItemCategoryManager(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.itemCategories = new ConcurrentHashMap();
    }

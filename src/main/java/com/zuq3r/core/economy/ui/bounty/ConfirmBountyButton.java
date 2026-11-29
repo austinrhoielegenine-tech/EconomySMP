@@ -42,8 +42,8 @@ public final class ConfirmBountyButton extends Button {
    private final ConfigurationSection config;
 
    public ConfirmBountyButton(@NotNull String username, double price) {
-      Intrinsics.checkNotNullParameter(username, "username");
       super();
+      Intrinsics.checkNotNullParameter(username, "username");
       this.username = username;
       this.price = price;
       ConfigurationSection var10001 = this.getPlugin().getMenusConfig().getConfig().getConfigurationSection("BOUNTY-CONFIRM-MENU.CONFIRM-BUTTON");

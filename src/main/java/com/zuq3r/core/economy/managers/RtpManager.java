@@ -67,6 +67,7 @@ public final class RtpManager {
    }
 
    public final void rtp(@NotNull Player player, @Nullable String world) {
+      Object var20 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       if (!this.getConfig().getConfig().getBoolean("ENABLED", true)) {
          CC var23 = CC.INSTANCE;
@@ -137,12 +138,12 @@ public final class RtpManager {
                   Intrinsics.checkNotNullExpressionValue(var24, "getName(...)");
                   String $this$rtp_u24lambda_u241 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var9, "{world}", var24, false, 4, (Object)null);
                   if ($this$rtp_u24lambda_u241 != null) {
-                     var20 = $this$rtp_u24lambda_u241;
+                   var20 = $this$rtp_u24lambda_u241;
                      break label49;
                   }
                }
 
-               var20 = "";
+             var20 = "";
             }
 
             String searchingMessage = var20;

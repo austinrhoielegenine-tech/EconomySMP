@@ -23,8 +23,8 @@ public final class MediaButtons extends Button {
    private final FileConfiguration config;
 
    public MediaButtons(@NotNull FileConfiguration config) {
-      Intrinsics.checkNotNullParameter(config, "config");
       super();
+      Intrinsics.checkNotNullParameter(config, "config");
       this.config = config;
    }
 

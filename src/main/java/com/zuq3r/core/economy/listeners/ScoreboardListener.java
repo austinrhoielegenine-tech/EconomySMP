@@ -28,8 +28,8 @@ public final class ScoreboardListener implements Listener {
    private String 追踪标识;
 
    public ScoreboardListener(@NotNull ScoreboardHandler scoreboardHandler) {
-      Intrinsics.checkNotNullParameter(scoreboardHandler, "scoreboardHandler");
       super();
+      Intrinsics.checkNotNullParameter(scoreboardHandler, "scoreboardHandler");
       this.scoreboardHandler = scoreboardHandler;
       this.追踪标识 = "%%__USER__%%";
    }

@@ -21,9 +21,9 @@ public final class Warp {
    private final String location;
 
    public Warp(@NotNull String name, @NotNull String location) {
+      super();
       Intrinsics.checkNotNullParameter(name, "name");
       Intrinsics.checkNotNullParameter(location, "location");
-      super();
       this.name = name;
       this.location = location;
    }

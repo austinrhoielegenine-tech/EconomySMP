@@ -32,11 +32,11 @@ public final class LeaderboardButton extends Button {
    private final List<String> lore;
 
    public LeaderboardButton(@NotNull String type, @NotNull String title, @NotNull Material material, @NotNull List<String> lore) {
+      super();
       Intrinsics.checkNotNullParameter(type, "type");
       Intrinsics.checkNotNullParameter(title, "title");
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(lore, "lore");
-      super();
       this.type = type;
       this.title = title;
       this.material = material;

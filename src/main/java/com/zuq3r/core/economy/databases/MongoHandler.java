@@ -45,8 +45,8 @@ public final class MongoHandler {
    public MongoCollection<Document> portalCollection;
 
    public MongoHandler(@NotNull EconomyPlugin plugin, boolean force) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.force = force;
       Logger.getLogger("org.mongodb.driver").setLevel(Level.OFF);

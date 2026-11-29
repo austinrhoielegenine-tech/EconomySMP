@@ -378,13 +378,14 @@ public final class TeamListener implements Listener {
    }
 
    private final Player getDamagerPlayer(Entity damager) {
+      Object var10000 = null;
       if (damager instanceof Player var10000) {
          ;
       } else if (damager instanceof Projectile) {
          ProjectileSource shooter = ((Projectile)damager).getShooter();
-         var10000 = shooter instanceof Player ? (Player)shooter : null;
+       var10000 = shooter instanceof Player ? (Player)shooter : null;
       } else {
-         var10000 = null;
+       var10000 = null;
       }
 
       return var10000;
@@ -514,10 +515,10 @@ public final class TeamListener implements Listener {
       private final long timestamp;
 
       public AnchorActivation(@NotNull UUID attackerId, @NotNull String attackerName, @NotNull Location location, long timestamp) {
+         super();
          Intrinsics.checkNotNullParameter(attackerId, "attackerId");
          Intrinsics.checkNotNullParameter(attackerName, "attackerName");
          Intrinsics.checkNotNullParameter(location, "location");
-         super();
          this.attackerId = attackerId;
          this.attackerName = attackerName;
          this.location = location;
@@ -639,9 +640,9 @@ public final class TeamListener implements Listener {
       private final long timestamp;
 
       public SourceRecord(@NotNull UUID attackerId, @NotNull String attackerName, long timestamp) {
+         super();
          Intrinsics.checkNotNullParameter(attackerId, "attackerId");
          Intrinsics.checkNotNullParameter(attackerName, "attackerName");
-         super();
          this.attackerId = attackerId;
          this.attackerName = attackerName;
          this.timestamp = timestamp;

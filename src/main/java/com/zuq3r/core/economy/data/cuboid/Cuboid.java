@@ -37,10 +37,10 @@ public final class Cuboid {
    private String pos2;
 
    public Cuboid(@NotNull String name, @NotNull String pos1, @NotNull String pos2) {
+      super();
       Intrinsics.checkNotNullParameter(name, "name");
       Intrinsics.checkNotNullParameter(pos1, "pos1");
       Intrinsics.checkNotNullParameter(pos2, "pos2");
-      super();
       this.name = name;
       this.pos1 = pos1;
       this.pos2 = pos2;

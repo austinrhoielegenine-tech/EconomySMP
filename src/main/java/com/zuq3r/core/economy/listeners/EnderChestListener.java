@@ -195,6 +195,7 @@ public final class EnderChestListener implements Listener {
    }
 
    private final void saveExtraContents(Player player, ItemStack[] contents) {
+      Object var30 = null;
       Object[] $this$all$iv = contents;
       int $i$f$all = 0;
       int var5 = 0;
@@ -248,7 +249,7 @@ public final class EnderChestListener implements Listener {
                CloseableKt.closeFinally(it, var32);
             }
 
-            var30 = outputStream.toByteArray();
+          var30 = outputStream.toByteArray();
          } catch (Throwable var25) {
             var28 = var25;
             throw var25;
@@ -282,8 +283,8 @@ public final class EnderChestListener implements Listener {
       private Inventory inventory;
 
       public EnderChestHolder(@NotNull UUID playerId) {
-         Intrinsics.checkNotNullParameter(playerId, "playerId");
          super();
+         Intrinsics.checkNotNullParameter(playerId, "playerId");
          this.playerId = playerId;
       }
 

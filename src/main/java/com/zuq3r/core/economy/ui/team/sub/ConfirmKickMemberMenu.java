@@ -26,8 +26,8 @@ public final class ConfirmKickMemberMenu extends Menu {
    private final OfflinePlayer member;
 
    public ConfirmKickMemberMenu(@NotNull OfflinePlayer member) {
-      Intrinsics.checkNotNullParameter(member, "member");
       super();
+      Intrinsics.checkNotNullParameter(member, "member");
       this.member = member;
    }
 

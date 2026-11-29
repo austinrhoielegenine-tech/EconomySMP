@@ -30,8 +30,8 @@ import com.zuq3r.core.economy.utils.CC;
 )
 public final class ServiceHandler {
    public ServiceHandler(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       boolean isFolia = ServerVersions.isFolia();
       String apolloPluginName = isFolia ? "Apollo-Folia" : "Apollo-Bukkit";
       Plugin apolloPlugin = plugin.getCUY().getServer().getPluginManager().getPlugin(apolloPluginName);

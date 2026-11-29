@@ -41,8 +41,8 @@ public final class ClearLagService {
    private final List<Integer> warning;
 
    public ClearLagService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.time = this.plugin.getMainConfig().getConfig().getInt("CLEAR-LAG.EVERY", 5);
       Integer[] var2 = new Integer[]{60, 30, 15, 10, 5, 4, 3, 2, 1};

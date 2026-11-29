@@ -35,9 +35,9 @@ public final class MaterialButton extends Button {
    private final ConfigurationSection config;
 
    public MaterialButton(@NotNull Material material, int amount, double price, @NotNull ConfigurationSection config) {
+      super();
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(config, "config");
-      super();
       this.material = material;
       this.amount = amount;
       this.price = price;

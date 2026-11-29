@@ -38,8 +38,8 @@ public final class BountyPlayerButton extends Button {
    private final ConfigurationSection config;
 
    public BountyPlayerButton(@NotNull Bounty bounty) {
-      Intrinsics.checkNotNullParameter(bounty, "bounty");
       super();
+      Intrinsics.checkNotNullParameter(bounty, "bounty");
       this.bounty = bounty;
       ConfigurationSection var10001 = this.getPlugin().getMenusConfig().getConfig().getConfigurationSection("BOUNTIES-MENU.BOUNTY-BUTTON");
       Intrinsics.checkNotNull(var10001);
@@ -48,6 +48,7 @@ public final class BountyPlayerButton extends Button {
 
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
+      Object length = null;
       Intrinsics.checkNotNullParameter(player, "player");
       UUID uuid = UUID.fromString(this.bounty.getUuid());
       OfflinePlayer var10000 = this.getPlugin().getCUY().getServer().getOfflinePlayer(uuid);

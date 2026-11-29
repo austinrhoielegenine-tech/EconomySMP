@@ -33,8 +33,8 @@ public final class CancelShopButton extends Button {
    private final String back;
 
    public CancelShopButton(@NotNull String back) {
-      Intrinsics.checkNotNullParameter(back, "back");
       super();
+      Intrinsics.checkNotNullParameter(back, "back");
       this.back = back;
    }
 

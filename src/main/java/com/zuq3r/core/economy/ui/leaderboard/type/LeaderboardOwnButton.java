@@ -40,8 +40,8 @@ final class LeaderboardOwnButton extends Button {
    private final Lazy leaderboardManager$delegate;
 
    public LeaderboardOwnButton(@NotNull String type) {
-      Intrinsics.checkNotNullParameter(type, "type");
       super();
+      Intrinsics.checkNotNullParameter(type, "type");
       this.type = type;
       this.menusConfig$delegate = LazyKt.lazy(LeaderboardOwnButton::menusConfig_delegate$lambda$0);
       this.leaderboardManager$delegate = LazyKt.lazy(LeaderboardOwnButton::leaderboardManager_delegate$lambda$0);
@@ -59,6 +59,10 @@ final class LeaderboardOwnButton extends Button {
 
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
+      Object var22 = null;
+      Object var21 = null;
+      Object var24 = null;
+      Object displayType = null;
       Intrinsics.checkNotNullParameter(player, "player");
       ProfileManager var10000 = this.getPlugin().getManagerHandler().getProfileManager();
       UUID var10001 = player.getUniqueId();
@@ -73,44 +77,44 @@ final class LeaderboardOwnButton extends Button {
             buttonSection = this.getMenusConfig().getConfigurationSection("LEADERBOARDS-MENU.TYPE-MENU.BUTTON");
             switch ($this$indexOfFirst$iv) {
                case "moneyMade":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger(profile.getMoneyMade());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger(profile.getMoneyMade());
                   break label103;
                case "moneySpent":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger(profile.getMoneySpent());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger(profile.getMoneySpent());
                   break label103;
                case "killStreak":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getKillStreak());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getKillStreak());
                   break label103;
                case "blocksBroken":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getBlocksBroken());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getBlocksBroken());
                   break label103;
                case "deaths":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getDeaths());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getDeaths());
                   break label103;
                case "blocksPlaced":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getBlocksPlaced());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getBlocksPlaced());
                   break label103;
                case "shards":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getShards());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getShards());
                   break label103;
                case "kills":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getKills());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getKills());
                   break label103;
                case "money":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger(profile.getMoney());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger(profile.getMoney());
                   break label103;
                case "highestKillStreak":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getHighestKillStreak());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getHighestKillStreak());
                   break label103;
                case "mobsKilled":
-                  var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getMobsKilled());
+                var21 = PlayerUtils.INSTANCE.getNicestInteger((double)profile.getMobsKilled());
                   break label103;
                case "playtime":
-                  var21 = PlayerUtils.INSTANCE.getPlaytime(profile.getPlayer());
+                var21 = PlayerUtils.INSTANCE.getPlaytime(profile.getPlayer());
                   break label103;
             }
 
-            var21 = "0";
+          var21 = "0";
          }
 
          String value = var21;
@@ -121,7 +125,7 @@ final class LeaderboardOwnButton extends Button {
 
          while(true) {
             if (!var10.hasNext()) {
-               var22 = -1;
+             var22 = -1;
                break;
             }
 
@@ -129,7 +133,7 @@ final class LeaderboardOwnButton extends Button {
             LeaderboardEntry it = (LeaderboardEntry)item$iv;
             int var13 = 0;
             if (Intrinsics.areEqual(it.getUsername(), player.getName())) {
-               var22 = index$iv;
+             var22 = index$iv;
                break;
             }
 
@@ -145,14 +149,14 @@ final class LeaderboardOwnButton extends Button {
                if (var23 != null) {
                   String var10002 = player.getName();
                   Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-                  var24 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var23, "{player}", var10002, false, 4, (Object)null);
+                var24 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var23, "{player}", var10002, false, 4, (Object)null);
                   if (var24 != null) {
                      break label76;
                   }
                }
             }
 
-            var24 = "&#6BF18D" + player.getName();
+          var24 = "&#6BF18D" + player.getName();
          }
 
          String displayName = var24;
@@ -162,7 +166,7 @@ final class LeaderboardOwnButton extends Button {
          }
 
          label69: {
-            displayType = var25;
+          displayType = var25;
             if (buttonSection != null) {
                var25 = buttonSection.getString("LORE");
                if (var25 != null) {

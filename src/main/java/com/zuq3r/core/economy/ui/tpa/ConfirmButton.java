@@ -36,9 +36,9 @@ public final class ConfirmButton extends Button {
    private final ConfigurationSection config;
 
    public ConfirmButton(@NotNull Player target, boolean isTpaHere, @NotNull String type) {
+      super();
       Intrinsics.checkNotNullParameter(target, "target");
       Intrinsics.checkNotNullParameter(type, "type");
-      super();
       this.target = target;
       this.isTpaHere = isTpaHere;
       this.type = type;

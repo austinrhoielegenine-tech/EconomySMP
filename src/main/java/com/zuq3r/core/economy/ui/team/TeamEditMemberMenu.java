@@ -57,8 +57,8 @@ public final class TeamEditMemberMenu extends Menu {
    private final ConfigurationSection config;
 
    public TeamEditMemberMenu(@NotNull OfflinePlayer member) {
-      Intrinsics.checkNotNullParameter(member, "member");
       super();
+      Intrinsics.checkNotNullParameter(member, "member");
       this.member = member;
       this.config = this.getPlugin().getMenusConfig().getConfig().getConfigurationSection("TEAM-MENUS.TEAM-EDIT-MEMBER");
    }

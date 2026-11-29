@@ -43,8 +43,8 @@ public final class CreateHomeButton extends Button {
    private final Profile profile;
 
    public CreateHomeButton(int homeNumber, @NotNull Profile profile) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.homeNumber = homeNumber;
       this.profile = profile;
    }

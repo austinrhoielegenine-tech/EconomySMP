@@ -35,8 +35,8 @@ public final class ConfirmButton extends Button {
    private final OfflinePlayer member;
 
    public ConfirmButton(@NotNull OfflinePlayer member) {
-      Intrinsics.checkNotNullParameter(member, "member");
       super();
+      Intrinsics.checkNotNullParameter(member, "member");
       this.member = member;
    }
 

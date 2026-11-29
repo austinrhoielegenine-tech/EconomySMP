@@ -52,8 +52,8 @@ public final class NPCLeaderboardService {
    private final Map<String, String> leaderboardName;
 
    public NPCLeaderboardService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.leaderboardManager$delegate = LazyKt.lazy(NPCLeaderboardService::leaderboardManager_delegate$lambda$0);
       String[] var2 = new String[]{"top1", "top2", "top3"};

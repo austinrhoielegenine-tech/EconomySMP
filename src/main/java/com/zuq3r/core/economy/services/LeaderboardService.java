@@ -32,8 +32,8 @@ public final class LeaderboardService {
    private final int time;
 
    public LeaderboardService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
       this.time = this.plugin.getMainConfig().getConfig().getInt("LEADERBOARD.UPDATE", 10);
    }

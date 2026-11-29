@@ -46,9 +46,9 @@ public final class CuboidUtils implements Iterable<Block>, Cloneable, Serializab
    private final int z2;
 
    public CuboidUtils(@NotNull Location l1, @NotNull Location l2) {
+      super();
       Intrinsics.checkNotNullParameter(l1, "l1");
       Intrinsics.checkNotNullParameter(l2, "l2");
-      super();
       if (!Intrinsics.areEqual(l1.getWorld(), l2.getWorld())) {
          int var3 = 0;
          String var4 = "Locations must be on the same world";
@@ -74,18 +74,18 @@ public final class CuboidUtils implements Iterable<Block>, Cloneable, Serializab
    }
 
    public CuboidUtils(@NotNull Location l1) {
-      Intrinsics.checkNotNullParameter(l1, "l1");
       this(l1, l1);
+      Intrinsics.checkNotNullParameter(l1, "l1");
    }
 
    public CuboidUtils(@NotNull CuboidUtils other) {
-      Intrinsics.checkNotNullParameter(other, "other");
       this(other.worldName, other.x1, other.y1, other.z1, other.x2, other.y2, other.z2);
+      Intrinsics.checkNotNullParameter(other, "other");
    }
 
    public CuboidUtils(@NotNull World world, int x1, int y1, int z1, int x2, int y2, int z2) {
-      Intrinsics.checkNotNullParameter(world, "world");
       super();
+      Intrinsics.checkNotNullParameter(world, "world");
       String var10001 = world.getName();
       Intrinsics.checkNotNullExpressionValue(var10001, "getName(...)");
       this.worldName = var10001;
@@ -108,8 +108,8 @@ public final class CuboidUtils implements Iterable<Block>, Cloneable, Serializab
    }
 
    public CuboidUtils(@NotNull Map<String, ? extends Object> map) {
-      Intrinsics.checkNotNullParameter(map, "map");
       super();
+      Intrinsics.checkNotNullParameter(map, "map");
       Object var10001 = map.get("worldName");
       Intrinsics.checkNotNull(var10001, "null cannot be cast to non-null type kotlin.String");
       this.worldName = (String)var10001;

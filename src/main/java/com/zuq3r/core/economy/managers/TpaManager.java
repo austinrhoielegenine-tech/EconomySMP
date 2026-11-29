@@ -69,6 +69,7 @@ public final class TpaManager {
    }
 
    public final void addTpaInvite(@NotNull Player player, @NotNull Player target) {
+      Object var18 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(target, "target");
       List hereInvites = (List)this.tpaHereInvites.get(target.getUniqueId());
@@ -121,12 +122,12 @@ public final class TpaManager {
                if (profile != null) {
                   ProfileSettings var17 = profile.getSettings();
                   if (var17 != null) {
-                     var18 = var17.getTpAuto();
+                   var18 = var17.getTpAuto();
                      break label41;
                   }
                }
 
-               var18 = false;
+             var18 = false;
             }
 
             boolean tpAutoEnabled = var18;

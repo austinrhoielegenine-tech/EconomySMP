@@ -37,9 +37,9 @@ public final class SqlHandler {
    private final String pass;
 
    public SqlHandler(@NotNull EconomyPlugin plugin, @NotNull DatabaseType type) {
+      super();
       Intrinsics.checkNotNullParameter(plugin, "plugin");
       Intrinsics.checkNotNullParameter(type, "type");
-      super();
       this.plugin = plugin;
       this.type = type;
       FileConfiguration cfg = this.plugin.getDatabaseConfig().getConfig();

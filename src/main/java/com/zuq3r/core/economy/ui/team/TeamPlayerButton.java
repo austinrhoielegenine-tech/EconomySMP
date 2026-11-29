@@ -32,9 +32,9 @@ public final class TeamPlayerButton extends Button {
    private final Team team;
 
    public TeamPlayerButton(@NotNull OfflinePlayer member, @NotNull Team team) {
+      super();
       Intrinsics.checkNotNullParameter(member, "member");
       Intrinsics.checkNotNullParameter(team, "team");
-      super();
       this.member = member;
       this.team = team;
    }

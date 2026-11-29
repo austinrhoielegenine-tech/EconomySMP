@@ -100,6 +100,7 @@ public final class ProfileListener implements Listener {
 
    @EventHandler
    public final void onProfileJoin(@NotNull PlayerJoinEvent event) {
+      Object var21 = null;
       Intrinsics.checkNotNullParameter(event, "event");
       Player var10000 = event.getPlayer();
       Intrinsics.checkNotNullExpressionValue(var10000, "getPlayer(...)");
@@ -161,11 +162,11 @@ public final class ProfileListener implements Listener {
                         continue;
                      }
 
-                     var21 = element$iv;
+                   var21 = element$iv;
                      break;
                   }
 
-                  var21 = null;
+                var21 = null;
                   break;
                }
 
@@ -287,6 +288,8 @@ public final class ProfileListener implements Listener {
       priority = EventPriority.HIGHEST
    )
    public final void onPlayerDeath(@NotNull PlayerDeathEvent event) {
+      Object var23 = null;
+      Object var28 = null;
       Intrinsics.checkNotNullParameter(event, "event");
       Player var10000 = event.getEntity();
       Intrinsics.checkNotNullExpressionValue(var10000, "getEntity(...)");
@@ -298,13 +301,13 @@ public final class ProfileListener implements Listener {
             killer = player.getKiller();
             lastDamage = player.getLastDamageCause();
             if (lastDamage != null) {
-               var23 = lastDamage.getCause();
+             var23 = lastDamage.getCause();
                if (var23 != null) {
                   break label72;
                }
             }
 
-            var23 = DamageCause.ENTITY_ATTACK;
+          var23 = DamageCause.ENTITY_ATTACK;
          }
 
          EntityDamageEvent.DamageCause deathCause = var23;
@@ -355,7 +358,7 @@ public final class ProfileListener implements Listener {
                      label48: {
                         this.shardKillCooldowns.put(key, now);
                         killerProfile.setShards(killerProfile.getShards() + shards);
-                        var28 = CC.INSTANCE;
+                      var28 = CC.INSTANCE;
                         var29 = this.getPlugin().getMainConfig().getConfig().getString("SETTINGS.SHARDS-KILL-MESSAGE");
                         if (var29 != null) {
                            var29 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var29, "{shards}", String.valueOf(shards), false, 4, (Object)null);

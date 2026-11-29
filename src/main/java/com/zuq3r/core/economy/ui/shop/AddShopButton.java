@@ -37,10 +37,10 @@ public final class AddShopButton extends Button {
    private final ConfigurationSection buttonConfig;
 
    public AddShopButton(@NotNull String title, int increment, @NotNull KMutableProperty0<Integer> quantityReference, boolean override, @NotNull Material material) {
+      super();
       Intrinsics.checkNotNullParameter(title, "title");
       Intrinsics.checkNotNullParameter(quantityReference, "quantityReference");
       Intrinsics.checkNotNullParameter(material, "material");
-      super();
       this.title = title;
       this.increment = increment;
       this.quantityReference = quantityReference;

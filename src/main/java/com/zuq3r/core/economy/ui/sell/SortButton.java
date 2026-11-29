@@ -38,9 +38,9 @@ public final class SortButton extends Button {
    private final ConfigurationSection config;
 
    public SortButton(@NotNull SellHistoryMenu menu, @NotNull ConfigurationSection config) {
+      super();
       Intrinsics.checkNotNullParameter(menu, "menu");
       Intrinsics.checkNotNullParameter(config, "config");
-      super();
       this.menu = menu;
       this.config = config;
    }

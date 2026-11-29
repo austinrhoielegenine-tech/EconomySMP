@@ -47,14 +47,14 @@ public final class ItemBuilder {
    private final ItemStack item;
 
    public ItemBuilder(@NotNull ItemStack item) {
-      Intrinsics.checkNotNullParameter(item, "item");
       super();
+      Intrinsics.checkNotNullParameter(item, "item");
       this.item = item;
    }
 
    public ItemBuilder(@NotNull Material material) {
-      Intrinsics.checkNotNullParameter(material, "material");
       this(new ItemStack(material));
+      Intrinsics.checkNotNullParameter(material, "material");
    }
 
    @NotNull

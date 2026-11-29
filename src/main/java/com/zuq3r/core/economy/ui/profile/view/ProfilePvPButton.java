@@ -22,8 +22,8 @@ public final class ProfilePvPButton extends Button {
    private final Profile profile;
 
    public ProfilePvPButton(@NotNull Profile profile) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.profile = profile;
    }
 

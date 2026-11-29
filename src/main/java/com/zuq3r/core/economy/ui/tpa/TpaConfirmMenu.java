@@ -31,9 +31,9 @@ public final class TpaConfirmMenu extends Menu {
    private final ConfigurationSection config;
 
    public TpaConfirmMenu(@NotNull Player target, boolean isTpaHere, @NotNull String type) {
+      super();
       Intrinsics.checkNotNullParameter(target, "target");
       Intrinsics.checkNotNullParameter(type, "type");
-      super();
       this.target = target;
       this.isTpaHere = isTpaHere;
       this.type = type;

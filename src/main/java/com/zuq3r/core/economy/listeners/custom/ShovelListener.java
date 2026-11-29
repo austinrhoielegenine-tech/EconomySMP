@@ -186,6 +186,7 @@ public final class ShovelListener implements Listener {
    }
 
    private final boolean updateShovelUses(ItemStack item) {
+      Object var20 = null;
       ItemMeta var10000 = item.getItemMeta();
       if (var10000 == null) {
          return true;
@@ -202,7 +203,7 @@ public final class ShovelListener implements Listener {
 
                while(true) {
                   if (!var8.hasNext()) {
-                     var20 = -1;
+                   var20 = -1;
                      break;
                   }
 
@@ -211,7 +212,7 @@ public final class ShovelListener implements Listener {
                   int var11 = 0;
                   Intrinsics.checkNotNull(it);
                   if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)it, (CharSequence)"Uses:", false, 2, (Object)null)) {
-                     var20 = index$iv;
+                   var20 = index$iv;
                      break;
                   }
 

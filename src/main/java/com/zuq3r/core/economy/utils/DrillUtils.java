@@ -62,6 +62,7 @@ public final class DrillUtils {
 
    @NotNull
    public final Set<String> getAmethystTools() {
+      Object var25 = null;
       ConfigurationSection var10000 = plugin.getMainConfig().getConfig().getConfigurationSection("AMETHYST-TOOLS");
       if (var10000 == null) {
          String[] var19 = new String[]{"ᴀᴍᴇᴛʜʏѕᴛ ᴅʀɪʟʟ", "ᴀᴍᴇᴛʜʏѕᴛ ᴛʀᴇᴇ ᴄʜᴏᴘᴘᴇʀ", "ᴀᴍᴇᴛʜʏѕᴛ ѕᴇʟʟ ᴀxᴇ", "ᴀᴍᴇᴛʜʏѕᴛ ѕʜᴏᴠᴇʟ", "ᴀᴍᴇᴛʜʏѕᴛ ʙᴜᴄᴋᴇᴛ", "ѕʜᴀʀᴅ ʙᴏᴏѕᴛᴇʀ"};
@@ -89,12 +90,12 @@ public final class DrillUtils {
                   if (var23 != null) {
                      it = var23;
                      var16 = 0;
-                     var25 = INSTANCE.stripColor(it);
+                   var25 = INSTANCE.stripColor(it);
                      break label26;
                   }
                }
 
-               var25 = null;
+             var25 = null;
             }
 
             if (var25 != null) {
@@ -361,6 +362,8 @@ public final class DrillUtils {
 
    @Nullable
    public final ItemStack createAmethystItem(@NotNull String item, long expirationTime, @NotNull String timeString) {
+      Object var52 = null;
+      Object var54 = null;
       Intrinsics.checkNotNullParameter(item, "item");
       Intrinsics.checkNotNullParameter(timeString, "timeString");
       String var10000 = item.toLowerCase(Locale.ROOT);
@@ -422,21 +425,21 @@ public final class DrillUtils {
                   return null;
                }
 
-               var52 = Material.BUCKET;
+             var52 = Material.BUCKET;
                break label235;
             case -903145309:
                if (!type.equals("shovel")) {
                   return null;
                }
 
-               var52 = Material.NETHERITE_SHOVEL;
+             var52 = Material.NETHERITE_SHOVEL;
                break label235;
             case -578028723:
                if (!type.equals("pickaxe")) {
                   return null;
                }
 
-               var52 = Material.NETHERITE_PICKAXE;
+             var52 = Material.NETHERITE_PICKAXE;
                break label235;
             case 97038:
                if (!type.equals("axe")) {
@@ -448,7 +451,7 @@ public final class DrillUtils {
                   return null;
                }
 
-               var52 = Material.POTION;
+             var52 = Material.POTION;
                break label235;
             case 1978307196:
                if (!type.equals("sellaxe")) {
@@ -459,7 +462,7 @@ public final class DrillUtils {
                return null;
          }
 
-         var52 = Material.NETHERITE_AXE;
+       var52 = Material.NETHERITE_AXE;
       }
 
       Material material;
@@ -503,7 +506,7 @@ public final class DrillUtils {
          name = var10000;
          int boosterMultiplier = plugin.getMainConfig().getConfig().getInt("SHARDS.BOOSTER-MULTIPLIER", 4);
          if (section != null) {
-            var54 = section.getStringList("LORE");
+          var54 = section.getStringList("LORE");
             if (var54 != null) {
                break label259;
             }
@@ -512,31 +515,31 @@ public final class DrillUtils {
          switch (type) {
             case "bucket":
                String[] it = new String[]{"&7Drains 27 Water At Once", "&8Self Destruct", "&8{time}"};
-               var54 = CollectionsKt.listOf(it);
+             var54 = CollectionsKt.listOf(it);
                break label259;
             case "shovel":
                String[] it = new String[]{"&79 Blocks Per Break", "&8Self Destruct", "&8{time}"};
-               var54 = CollectionsKt.listOf(it);
+             var54 = CollectionsKt.listOf(it);
                break label259;
             case "pickaxe":
                String[] it = new String[]{"&79 Blocks Per Break", "&8Self Destruct", "&8{time}"};
-               var54 = CollectionsKt.listOf(it);
+             var54 = CollectionsKt.listOf(it);
                break label259;
             case "axe":
                String[] it = new String[]{"&7Breaks Trees Instantly", "&8Self Destruct", "&8{time}"};
-               var54 = CollectionsKt.listOf(it);
+             var54 = CollectionsKt.listOf(it);
                break label259;
             case "booster":
                String[] it = new String[]{"&7" + boosterMultiplier + "x Shard Production for 24 hours", "&8Self Destruct", "&8{time}"};
-               var54 = CollectionsKt.listOf(it);
+             var54 = CollectionsKt.listOf(it);
                break label259;
             case "sellaxe":
                String[] it = new String[]{"&7Instantly Sells All Items in A Chest", "&8Self Destruct", "&8{time}"};
-               var54 = CollectionsKt.listOf(it);
+             var54 = CollectionsKt.listOf(it);
                break label259;
          }
 
-         var54 = CollectionsKt.emptyList();
+       var54 = CollectionsKt.emptyList();
       }
 
       List lore = var54;
@@ -724,6 +727,8 @@ public final class DrillUtils {
    }
 
    public final long parseTimeToMillis(@NotNull String input) {
+      Object var11 = null;
+      Object var10 = null;
       Intrinsics.checkNotNullParameter(input, "input");
       Regex regex = new Regex("(\\d+)([smhd])");
       String var10001 = input.toLowerCase(Locale.ROOT);
@@ -739,20 +744,20 @@ public final class DrillUtils {
                long amount = Long.parseLong((String)match.getGroupValues().get(1));
                switch (var10) {
                   case "d":
-                     var11 = amount * (long)24 * (long)60 * (long)60 * 1000L;
+                   var11 = amount * (long)24 * (long)60 * (long)60 * 1000L;
                      break label41;
                   case "h":
-                     var11 = amount * (long)60 * (long)60 * 1000L;
+                   var11 = amount * (long)60 * (long)60 * 1000L;
                      break label41;
                   case "m":
-                     var11 = amount * (long)60 * 1000L;
+                   var11 = amount * (long)60 * 1000L;
                      break label41;
                   case "s":
-                     var11 = amount * 1000L;
+                   var11 = amount * 1000L;
                      break label41;
                }
 
-               var11 = 0L;
+             var11 = 0L;
             }
 
             totalMillis += var11;
@@ -839,6 +844,8 @@ public final class DrillUtils {
    }
 
    public final boolean updateAmethystToolTime(@NotNull ItemStack item) {
+      Object var30 = null;
+      Object var33 = null;
       Intrinsics.checkNotNullParameter(item, "item");
       ItemMeta var10000 = item.getItemMeta();
       if (var10000 == null) {
@@ -873,11 +880,11 @@ public final class DrillUtils {
                               continue;
                            }
 
-                           var30 = iterator$iv.nextIndex();
+                         var30 = iterator$iv.nextIndex();
                            break;
                         }
 
-                        var30 = -1;
+                      var30 = -1;
                         break;
                      }
 
@@ -896,7 +903,7 @@ public final class DrillUtils {
 
                         while(true) {
                            if (!var26.hasNext()) {
-                              var33 = -1;
+                            var33 = -1;
                               break;
                            }
 
@@ -909,7 +916,7 @@ public final class DrillUtils {
                            Intrinsics.checkNotNullExpressionValue(var32, "toLowerCase(...)");
                            String stripped = var32;
                            if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)stripped, (CharSequence)"self destruct", false, 2, (Object)null) || com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)stripped, (CharSequence)"tự hủy", false, 2, (Object)null) || com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)stripped, (CharSequence)"destrucción", false, 2, (Object)null)) {
-                              var33 = index$iv;
+                            var33 = index$iv;
                               break;
                            }
 

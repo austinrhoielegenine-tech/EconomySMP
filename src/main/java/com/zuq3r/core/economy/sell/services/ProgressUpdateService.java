@@ -43,6 +43,7 @@ public final class ProgressUpdateService {
    }
 
    public final void updatePlayerStats(@NotNull Profile profile, @NotNull Map<String, Double> statCategoryEarnings) {
+      Object leveledUp = null;
       Intrinsics.checkNotNullParameter(profile, "profile");
       Intrinsics.checkNotNullParameter(statCategoryEarnings, "statCategoryEarnings");
       boolean enabled = this.getPlugin().getMainConfig().getConfig().getBoolean("SETTINGS.SELL-MULTIPLIER", true);

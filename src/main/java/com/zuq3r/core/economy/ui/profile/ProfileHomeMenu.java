@@ -29,8 +29,8 @@ public final class ProfileHomeMenu extends Menu {
    private final Profile profile;
 
    public ProfileHomeMenu(@NotNull Profile profile) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.profile = profile;
    }
 

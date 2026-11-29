@@ -24,8 +24,8 @@ public final class Wand {
    private Location secondLocation;
 
    public Wand(@NotNull Player player) {
-      Intrinsics.checkNotNullParameter(player, "player");
       super();
+      Intrinsics.checkNotNullParameter(player, "player");
       EconomyPlugin plugin = EconomyPlugin.Companion.getINSTANCE();
       PlayerInventory var10000 = player.getInventory();
       ItemStack[] var3 = new ItemStack[]{plugin.getManagerHandler().getWandManager().getItem()};

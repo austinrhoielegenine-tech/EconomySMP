@@ -36,6 +36,9 @@ public final class FindPlayerCommand {
 
    @Command({"findplayer", "fp"})
    public final void onFindPlayer(@NotNull Player player, @NotNull Player target) {
+      Object var13 = null;
+      Object location = null;
+      Object var14 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(target, "target");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
@@ -54,11 +57,11 @@ public final class FindPlayerCommand {
                   continue;
                }
 
-               var13 = var12;
+             var13 = var12;
                break;
             }
 
-            var13 = null;
+          var13 = null;
             break;
          }
 
@@ -72,26 +75,26 @@ public final class FindPlayerCommand {
          }
 
          label62: {
-            location = var13;
+          location = var13;
             switch (location) {
                case "Nether":
-                  var14 = "NETHER";
+                var14 = "NETHER";
                   break label62;
                case "AFK":
-                  var14 = "AFK";
+                var14 = "AFK";
                   break label62;
                case "Spawn":
-                  var14 = "SPAWN";
+                var14 = "SPAWN";
                   break label62;
                case "The End":
-                  var14 = "THE_END";
+                var14 = "THE_END";
                   break label62;
                case "Overworld":
-                  var14 = "OVERWORLD";
+                var14 = "OVERWORLD";
                   break label62;
             }
 
-            var14 = "UNKNOWN";
+          var14 = "UNKNOWN";
          }
 
          String msgKey = var14;

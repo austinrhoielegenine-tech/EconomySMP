@@ -26,8 +26,8 @@ public final class JumpToPageButton extends Button {
    private final boolean current;
 
    public JumpToPageButton(int page, @NotNull PaginatedMenu menu, boolean current) {
-      Intrinsics.checkNotNullParameter(menu, "menu");
       super();
+      Intrinsics.checkNotNullParameter(menu, "menu");
       this.page = page;
       this.menu = menu;
       this.current = current;

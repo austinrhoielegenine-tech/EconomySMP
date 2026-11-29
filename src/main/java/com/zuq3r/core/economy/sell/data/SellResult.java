@@ -23,9 +23,9 @@ public final class SellResult {
    private final List<ItemStack> itemsToReturn;
 
    public SellResult(double totalWorth, @NotNull Map<String, Double> statCategoryEarnings, @NotNull List<? extends ItemStack> itemsToReturn) {
+      super();
       Intrinsics.checkNotNullParameter(statCategoryEarnings, "statCategoryEarnings");
       Intrinsics.checkNotNullParameter(itemsToReturn, "itemsToReturn");
-      super();
       this.totalWorth = totalWorth;
       this.statCategoryEarnings = statCategoryEarnings;
       this.itemsToReturn = itemsToReturn;

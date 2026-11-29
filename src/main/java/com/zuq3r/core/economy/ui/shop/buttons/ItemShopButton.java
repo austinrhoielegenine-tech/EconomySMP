@@ -61,6 +61,7 @@ public final class ItemShopButton extends Button {
    private final String back;
 
    public ItemShopButton(@NotNull Material material, @NotNull String displayName, double pricePerUnit, int quantity, @NotNull List<String> lore, @NotNull String command, @NotNull String currency, @NotNull List<String> enchantments, @NotNull List<String> potionEffects, @NotNull String potionType, boolean giveItem, @NotNull String back) {
+      super();
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(displayName, "displayName");
       Intrinsics.checkNotNullParameter(lore, "lore");
@@ -70,7 +71,6 @@ public final class ItemShopButton extends Button {
       Intrinsics.checkNotNullParameter(potionEffects, "potionEffects");
       Intrinsics.checkNotNullParameter(potionType, "potionType");
       Intrinsics.checkNotNullParameter(back, "back");
-      super();
       this.material = material;
       this.displayName = displayName;
       this.pricePerUnit = pricePerUnit;

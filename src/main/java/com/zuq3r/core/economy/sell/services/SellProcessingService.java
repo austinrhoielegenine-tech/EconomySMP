@@ -51,9 +51,9 @@ public final class SellProcessingService {
    private final List<String> blockedItems;
 
    public SellProcessingService(@NotNull EconomyPlugin plugin, @NotNull ItemCategoryManager categoryManager) {
+      super();
       Intrinsics.checkNotNullParameter(plugin, "plugin");
       Intrinsics.checkNotNullParameter(categoryManager, "categoryManager");
-      super();
       this.plugin = plugin;
       this.categoryManager = categoryManager;
       List var10001 = this.plugin.getWorthConfig().getConfig().getStringList("BLOCK-ITEMS");

@@ -22,8 +22,8 @@ public final class PayPlayerButton extends Button {
    private final String targetName;
 
    public PayPlayerButton(@NotNull String targetName) {
-      Intrinsics.checkNotNullParameter(targetName, "targetName");
       super();
+      Intrinsics.checkNotNullParameter(targetName, "targetName");
       this.targetName = targetName;
    }
 

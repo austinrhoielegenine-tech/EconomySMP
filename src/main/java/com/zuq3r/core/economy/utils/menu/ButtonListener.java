@@ -49,8 +49,8 @@ public final class ButtonListener implements Listener {
    private final EconomyPlugin plugin;
 
    public ButtonListener(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
    }
 

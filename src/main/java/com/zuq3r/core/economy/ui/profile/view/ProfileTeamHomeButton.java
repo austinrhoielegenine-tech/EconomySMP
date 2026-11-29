@@ -31,8 +31,8 @@ public final class ProfileTeamHomeButton extends Button {
    private final String displayName;
 
    public ProfileTeamHomeButton(@NotNull Profile profile) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.team = this.getPlugin().getManagerHandler().getTeamManager().getTeam(profile.getUuid());
       this.material = this.team == null ? Material.LIGHT_GRAY_BANNER : Material.LIGHT_BLUE_BANNER;
       this.displayName = this.team == null ? "&cᴛᴇᴀᴍ ʜᴏᴍᴇ" : "&bᴛᴇᴀᴍ ʜᴏᴍᴇ";

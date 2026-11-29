@@ -31,8 +31,8 @@ public final class TeamPvPButton extends Button {
    private final Team team;
 
    public TeamPvPButton(@NotNull Team team) {
-      Intrinsics.checkNotNullParameter(team, "team");
       super();
+      Intrinsics.checkNotNullParameter(team, "team");
       this.team = team;
    }
 

@@ -29,8 +29,8 @@ public final class RewardItemButton extends Button {
    private final int quantity;
 
    public RewardItemButton(@NotNull Material material, int quantity) {
-      Intrinsics.checkNotNullParameter(material, "material");
       super();
+      Intrinsics.checkNotNullParameter(material, "material");
       this.material = material;
       this.quantity = quantity;
    }

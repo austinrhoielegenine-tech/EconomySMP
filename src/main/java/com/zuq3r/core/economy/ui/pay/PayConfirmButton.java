@@ -58,9 +58,9 @@ public final class PayConfirmButton extends Button {
    private final ConfigurationSection config;
 
    public PayConfirmButton(@NotNull String targetName, @NotNull UUID targetUuid, double amountFr) {
+      super();
       Intrinsics.checkNotNullParameter(targetName, "targetName");
       Intrinsics.checkNotNullParameter(targetUuid, "targetUuid");
-      super();
       this.targetName = targetName;
       this.targetUuid = targetUuid;
       this.amountFr = amountFr;

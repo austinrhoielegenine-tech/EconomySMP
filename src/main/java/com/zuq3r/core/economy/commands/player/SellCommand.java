@@ -66,6 +66,7 @@ public final class SellCommand {
 
    @Command({"worth"})
    public final void onWorth(@NotNull Player player, @Optional @WorthItem @Nullable String itemName) {
+      Object var22 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
          if (itemName == null) {
@@ -91,7 +92,7 @@ public final class SellCommand {
 
             while(true) {
                if (!$this$filterIsInstanceTo$iv$iv.hasNext()) {
-                  var22 = null;
+                var22 = null;
                   break;
                }
 
@@ -99,7 +100,7 @@ public final class SellCommand {
                ItemButton it = (ItemButton)element$iv;
                int handItemMessage = 0;
                if (StringsKt.equals(it.getCachedName(), itemName, true)) {
-                  var22 = element$iv;
+                var22 = element$iv;
                   break;
                }
             }

@@ -27,9 +27,9 @@ public final class PayConfirmMenu extends Menu {
    private final double amount;
 
    public PayConfirmMenu(@NotNull String targetName, @NotNull UUID targetUuid, double amount) {
+      super();
       Intrinsics.checkNotNullParameter(targetName, "targetName");
       Intrinsics.checkNotNullParameter(targetUuid, "targetUuid");
-      super();
       this.targetName = targetName;
       this.targetUuid = targetUuid;
       this.amount = amount;

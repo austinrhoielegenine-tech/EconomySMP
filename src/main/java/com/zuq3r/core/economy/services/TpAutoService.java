@@ -24,8 +24,8 @@ public final class TpAutoService {
    private final EconomyPlugin plugin;
 
    public TpAutoService(@NotNull EconomyPlugin plugin) {
-      Intrinsics.checkNotNullParameter(plugin, "plugin");
       super();
+      Intrinsics.checkNotNullParameter(plugin, "plugin");
       this.plugin = plugin;
    }
 

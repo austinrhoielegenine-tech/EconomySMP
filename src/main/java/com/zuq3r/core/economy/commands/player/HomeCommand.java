@@ -62,6 +62,7 @@ public final class HomeCommand {
 
    @Command({"home", "homes"})
    public final void onHomeTeleport(@NotNull Player player, @AvailableHomes @NotNull String home) {
+      Object var16 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(home, "home");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
@@ -76,7 +77,7 @@ public final class HomeCommand {
 
             while(true) {
                if (!var8.hasNext()) {
-                  var16 = null;
+                var16 = null;
                   break;
                }
 
@@ -85,7 +86,7 @@ public final class HomeCommand {
                int var11 = 0;
                String name = profile.getHomes().getHomeName(id);
                if (Intrinsics.areEqual(String.valueOf(id), home) || ((CharSequence)name).length() > 0 && StringsKt.equals(name, home, true)) {
-                  var16 = var9;
+                var16 = var9;
                   break;
                }
             }
@@ -193,6 +194,7 @@ public final class HomeCommand {
 
    @Command({"delhome"})
    public final void onDelHome(@NotNull Player player, @AvailableHomes @NotNull String home) {
+      Object var13 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(home, "home");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
@@ -207,7 +209,7 @@ public final class HomeCommand {
 
             while(true) {
                if (!var7.hasNext()) {
-                  var13 = null;
+                var13 = null;
                   break;
                }
 
@@ -216,7 +218,7 @@ public final class HomeCommand {
                int var10 = 0;
                String name = profile.getHomes().getHomeName(id);
                if (Intrinsics.areEqual(String.valueOf(id), home) || ((CharSequence)name).length() > 0 && StringsKt.equals(name, home, true)) {
-                  var13 = var8;
+                var13 = var8;
                   break;
                }
             }

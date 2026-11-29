@@ -55,6 +55,7 @@ public final class WorthCache {
    }
 
    public final void loadCache() {
+      Object level = null;
       cache.clear();
       FileConfiguration worthConfig = this.getPlugin().getWorthConfig().getConfig();
       ConfigurationSection var10000 = worthConfig.getConfigurationSection("TYPE");
@@ -125,7 +126,7 @@ public final class WorthCache {
                            String potionTypeName = var51;
 
                            try {
-                              level = PotionType.valueOf(potionTypeName);
+                            level = PotionType.valueOf(potionTypeName);
                            } catch (IllegalArgumentException var32) {
                               throw new IllegalArgumentException("Invalid potion type " + potionTypeName);
                            }
@@ -228,9 +229,9 @@ public final class WorthCache {
       private final Button button;
 
       public ItemData(double price, @NotNull String displayName, @NotNull Button button) {
+         super();
          Intrinsics.checkNotNullParameter(displayName, "displayName");
          Intrinsics.checkNotNullParameter(button, "button");
-         super();
          this.price = price;
          this.displayName = displayName;
          this.button = button;

@@ -22,10 +22,10 @@ public final class LeaderboardEntry {
    private final Object value;
 
    public LeaderboardEntry(@NotNull UUID uuid, @NotNull String username, @NotNull Object value) {
+      super();
       Intrinsics.checkNotNullParameter(uuid, "uuid");
       Intrinsics.checkNotNullParameter(username, "username");
       Intrinsics.checkNotNullParameter(value, "value");
-      super();
       this.uuid = uuid;
       this.username = username;
       this.value = value;

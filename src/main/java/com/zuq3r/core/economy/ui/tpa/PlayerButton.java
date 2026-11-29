@@ -31,8 +31,8 @@ public final class PlayerButton extends Button {
    private final ConfigurationSection config;
 
    public PlayerButton(@NotNull Player target) {
-      Intrinsics.checkNotNullParameter(target, "target");
       super();
+      Intrinsics.checkNotNullParameter(target, "target");
       this.target = target;
       ConfigurationSection var10001 = this.getPlugin().getMenusConfig().getConfig().getConfigurationSection("TPA-CONFIRM-MENU.BUTTONS.PLAYER");
       Intrinsics.checkNotNull(var10001);

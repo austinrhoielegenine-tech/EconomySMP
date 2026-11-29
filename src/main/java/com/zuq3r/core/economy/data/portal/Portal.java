@@ -39,11 +39,11 @@ public final class Portal {
    private String destination;
 
    public Portal(@NotNull String name, @NotNull String pos1, @NotNull String pos2, @NotNull String destination) {
+      super();
       Intrinsics.checkNotNullParameter(name, "name");
       Intrinsics.checkNotNullParameter(pos1, "pos1");
       Intrinsics.checkNotNullParameter(pos2, "pos2");
       Intrinsics.checkNotNullParameter(destination, "destination");
-      super();
       this.name = name;
       this.pos1 = pos1;
       this.pos2 = pos2;

@@ -107,10 +107,10 @@ public final class RulesMenu extends Menu {
       private final List<String> lore;
 
       public RuleButton(@NotNull String material, @NotNull String name, @NotNull List<String> lore) {
+         super();
          Intrinsics.checkNotNullParameter(material, "material");
          Intrinsics.checkNotNullParameter(name, "name");
          Intrinsics.checkNotNullParameter(lore, "lore");
-         super();
          this.material = material;
          this.name = name;
          this.lore = lore;

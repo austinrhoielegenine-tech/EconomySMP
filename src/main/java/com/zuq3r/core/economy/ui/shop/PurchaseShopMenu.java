@@ -53,6 +53,7 @@ public final class PurchaseShopMenu extends Menu {
    private final ConfigurationSection restrictionsConfig;
 
    public PurchaseShopMenu(@NotNull String displayName, @NotNull Material material, double price, int quantity, @NotNull String command, @NotNull String currency, @NotNull List<String> enchantments, @NotNull List<String> potionEffects, @NotNull String potionType, boolean giveItem, @NotNull String back) {
+      super();
       Intrinsics.checkNotNullParameter(displayName, "displayName");
       Intrinsics.checkNotNullParameter(material, "material");
       Intrinsics.checkNotNullParameter(command, "command");
@@ -61,7 +62,6 @@ public final class PurchaseShopMenu extends Menu {
       Intrinsics.checkNotNullParameter(potionEffects, "potionEffects");
       Intrinsics.checkNotNullParameter(potionType, "potionType");
       Intrinsics.checkNotNullParameter(back, "back");
-      super();
       this.displayName = displayName;
       this.material = material;
       this.price = price;

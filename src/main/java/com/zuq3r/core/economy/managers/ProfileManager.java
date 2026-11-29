@@ -462,6 +462,7 @@ public final class ProfileManager {
    }
 
    private final Object load(final Profile profile, Continuation<? super Unit> $completion) {
+      Profile var11 = null;
       class $Cont1_15603 extends ContinuationImpl {
          $Cont1_15603(Continuation<Object> c) {
             super(c);
@@ -529,7 +530,7 @@ public final class ProfileManager {
                               throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                         }
 
-                        Profile var11 = (Profile)var10000;
+                        var11 = (Profile)var10000;
                         if (var11 == null) {
                            Profile var6 = profile;
                            int var8 = 0;
@@ -571,7 +572,7 @@ public final class ProfileManager {
                   };
                   $continuation.L$0 = profile;
                   $continuation.label = 1;
-                  var11 = BuildersKt.withContext(var10, var13, $continuation);
+                var11 = BuildersKt.withContext(var10, var13, $continuation);
                } catch (Exception var8) {
                   var10000 = var8;
                   boolean var12 = false;

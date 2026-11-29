@@ -368,6 +368,7 @@ public final class EconomyCommand {
 
    @Subcommand({"setWorth"})
    public final void onSetWorth(@NotNull Player player, double price, @NotNull String type) {
+      Object name = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(type, "type");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {

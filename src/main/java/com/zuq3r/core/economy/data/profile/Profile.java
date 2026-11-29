@@ -52,8 +52,8 @@ public final class Profile {
    private Map<String, ProgressData> stats;
 
    public Profile(@NotNull UUID uuid) {
-      Intrinsics.checkNotNullParameter(uuid, "uuid");
       super();
+      Intrinsics.checkNotNullParameter(uuid, "uuid");
       this.uuid = uuid;
       this.skinTexture = "";
       this.skinSignature = "";

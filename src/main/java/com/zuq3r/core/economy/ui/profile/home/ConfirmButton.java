@@ -28,8 +28,8 @@ public final class ConfirmButton extends Button {
    private final int home;
 
    public ConfirmButton(@NotNull Profile profile, int home) {
-      Intrinsics.checkNotNullParameter(profile, "profile");
       super();
+      Intrinsics.checkNotNullParameter(profile, "profile");
       this.profile = profile;
       this.home = home;
    }
