@@ -167,7 +167,7 @@ public final class ObjectiveManagerImpl implements ObjectiveManager, PlayerDispl
             this.displayingPlayers.remove(var14.player());
             ((ScoreboardLibraryPlayer)Objects.requireNonNull(this.library.getPlayer(var14.player()))).objectiveManagerQueue().remove(this);
             if (var14.future() != null) {
-               var14.future().complete((Object)null);
+               var14.future().complete(null);
             }
          } else if (!(var1 instanceof ObjectiveManagerTask.ReloadPlayer)) {
             if (var1 instanceof ObjectiveManagerTask.AddObjective) {
