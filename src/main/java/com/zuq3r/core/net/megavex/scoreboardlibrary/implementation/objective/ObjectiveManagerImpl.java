@@ -113,9 +113,9 @@ public final class ObjectiveManagerImpl implements ObjectiveManager, PlayerDispl
       Preconditions.checkNotNull(var1);
       this.checkClosed();
       if (!this.players.remove(var1)) {
-         return CompletableFuture.completedFuture((Object)null);
+         return CompletableFuture.completedFuture(null);
       } else {
-         CompletableFuture var2 = new CompletableFuture();
+         CompletableFuture<Void> var2 = new CompletableFuture<>();
          this.taskQueue.add(new ObjectiveManagerTask.RemovePlayer(var1, var2));
          return var2;
       }
