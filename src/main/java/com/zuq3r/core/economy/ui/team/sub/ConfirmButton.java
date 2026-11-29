@@ -57,7 +57,7 @@ public final class ConfirmButton extends Button {
          var10004 = "Unknown";
       }
 
-      var14 = var14.name(var10001.translate(StringsKt.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
+      var14 = var14.name(var10001.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
       List var17 = section.getStringList("LORE");
       Intrinsics.checkNotNullExpressionValue(var17, "getStringList(...)");
       Iterable $this$map$iv = (Iterable)var17;
@@ -76,7 +76,7 @@ public final class ConfirmButton extends Button {
             var10003 = "Unknown";
          }
 
-         destination$iv$iv.add(var16.translate(StringsKt.replace$default(it, "{player}", var10003, false, 4, (Object)null)));
+         destination$iv$iv.add(var16.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{player}", var10003, false, 4, (Object)null)));
       }
 
       return var12.lore((List)destination$iv$iv).build();
@@ -118,7 +118,7 @@ public final class ConfirmButton extends Button {
                Intrinsics.checkNotNull(var10002);
                String var10004 = this.member.getName();
                Intrinsics.checkNotNull(var10004);
-               player.sendMessage(var9.translate(StringsKt.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
+               player.sendMessage(var9.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
                if (this.member.isOnline()) {
                   OfflinePlayer var6 = this.member;
                   Intrinsics.checkNotNull(var6, "null cannot be cast to non-null type org.bukkit.entity.Player");
@@ -134,7 +134,7 @@ public final class ConfirmButton extends Button {
                Intrinsics.checkNotNull(var16);
                String var20 = this.member.getName();
                Intrinsics.checkNotNull(var20);
-               player.sendMessage(var11.translate(StringsKt.replace$default(var16, "{player}", var20, false, 4, (Object)null)));
+               player.sendMessage(var11.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var16, "{player}", var20, false, 4, (Object)null)));
             }
 
          }

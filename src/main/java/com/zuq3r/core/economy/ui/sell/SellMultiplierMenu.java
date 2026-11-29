@@ -174,14 +174,14 @@ public final class SellMultiplierMenu extends Menu {
             Object[] var31 = new Object[]{multiplier};
             String var10002 = String.format(var30, Arrays.copyOf(var31, var31.length));
             Intrinsics.checkNotNullExpressionValue(var10002, "format(...)");
-            String var50 = StringsKt.replace$default(line, "{multiplier}", "x" + var10002, false, 4, (Object)null);
+            String var50 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "{multiplier}", "x" + var10002, false, 4, (Object)null);
             var30 = "%.1f";
             var31 = new Object[]{nextMultiplier};
             var10002 = String.format(var30, Arrays.copyOf(var31, var31.length));
             Intrinsics.checkNotNullExpressionValue(var10002, "format(...)");
-            var50 = StringsKt.replace$default(StringsKt.replace$default(var50, "{next_multiplier}", "x" + var10002, false, 4, (Object)null), "{porcentage_level}", progressBar, false, 4, (Object)null);
+            var50 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var50, "{next_multiplier}", "x" + var10002, false, 4, (Object)null), "{porcentage_level}", progressBar, false, 4, (Object)null);
             Intrinsics.checkNotNull(formattedPercentage);
-            destination$iv$iv.add(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(var50, "{porcentage}", formattedPercentage, false, 4, (Object)null), "{current_level}", String.valueOf(currentLevel), false, 4, (Object)null), "{next_level}", String.valueOf(currentLevel + 1), false, 4, (Object)null), "{current_earned}", PlayerUtils.INSTANCE.getNicestInteger(currentEarned), false, 4, (Object)null), "{next_goal}", PlayerUtils.INSTANCE.getNicestInteger(nextLevelGoal), false, 4, (Object)null));
+            destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var50, "{porcentage}", formattedPercentage, false, 4, (Object)null), "{current_level}", String.valueOf(currentLevel), false, 4, (Object)null), "{next_level}", String.valueOf(currentLevel + 1), false, 4, (Object)null), "{current_earned}", PlayerUtils.INSTANCE.getNicestInteger(currentEarned), false, 4, (Object)null), "{next_goal}", PlayerUtils.INSTANCE.getNicestInteger(nextLevelGoal), false, 4, (Object)null));
          }
 
          List processedLore = (List)destination$iv$iv;

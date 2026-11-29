@@ -91,7 +91,7 @@ public final class RtpManager {
                var22 = CC.INSTANCE;
                String var14 = this.getConfig().getConfig().getString("MESSAGES.COOLDOWN", "&cYou must wait {remaining} seconds before using RTP again.");
                if (var14 != null) {
-                  String var17 = StringsKt.replace$default(var14, "{remaining}", String.valueOf(remaining), false, 4, (Object)null);
+                  String var17 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var14, "{remaining}", String.valueOf(remaining), false, 4, (Object)null);
                   if (var17 != null) {
                      var26 = var17;
                      break label41;
@@ -135,7 +135,7 @@ public final class RtpManager {
                if (var9 != null) {
                   String var24 = targetWorld.getName();
                   Intrinsics.checkNotNullExpressionValue(var24, "getName(...)");
-                  String $this$rtp_u24lambda_u241 = StringsKt.replace$default(var9, "{world}", var24, false, 4, (Object)null);
+                  String $this$rtp_u24lambda_u241 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var9, "{world}", var24, false, 4, (Object)null);
                   if ($this$rtp_u24lambda_u241 != null) {
                      var20 = $this$rtp_u24lambda_u241;
                      break label49;
@@ -223,7 +223,7 @@ public final class RtpManager {
          var10000 = var10000.toLowerCase(Locale.ROOT);
          Intrinsics.checkNotNullExpressionValue(var10000, "toLowerCase(...)");
          String perm = var10000;
-         if (StringsKt.startsWith$default(perm, "economy.rtp.cooldown." + worldName + ".", false, 2, (Object)null)) {
+         if (com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(perm, "economy.rtp.cooldown." + worldName + ".", false, 2, (Object)null)) {
             Long value = StringsKt.toLongOrNull(StringsKt.removePrefix(perm, (CharSequence)("economy.rtp.cooldown." + worldName + ".")));
             if (value != null) {
                cooldown = Math.min(cooldown, value);
@@ -258,7 +258,7 @@ public final class RtpManager {
          var10001 = CC.INSTANCE;
          String var4 = this$0.getConfig().getConfig().getString("MESSAGES.MAX_ATTEMPTS", "&cCould not find a safe location after {attempts} attempts.");
          if (var4 != null) {
-            String var5 = StringsKt.replace$default(var4, "{attempts}", String.valueOf($maxAttempts), false, 4, (Object)null);
+            String var5 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var4, "{attempts}", String.valueOf($maxAttempts), false, 4, (Object)null);
             if (var5 != null) {
                var10002 = var5;
                break label12;
@@ -314,11 +314,11 @@ public final class RtpManager {
       label25: {
          String var6 = this$0.getConfig().getConfig().getString("MESSAGES.SAFE-LOCATION-FOUND", "&aSafe location found at: X:{x} Y:{y} Z:{z}");
          if (var6 != null) {
-            String var7 = StringsKt.replace$default(var6, "{x}", String.valueOf($location.getBlockX()), false, 4, (Object)null);
+            String var7 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var6, "{x}", String.valueOf($location.getBlockX()), false, 4, (Object)null);
             if (var7 != null) {
-               String var8 = StringsKt.replace$default(var7, "{y}", String.valueOf($location.getBlockY()), false, 4, (Object)null);
+               String var8 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var7, "{y}", String.valueOf($location.getBlockY()), false, 4, (Object)null);
                if (var8 != null) {
-                  String var9 = StringsKt.replace$default(var8, "{z}", String.valueOf($location.getBlockZ()), false, 4, (Object)null);
+                  String var9 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var8, "{z}", String.valueOf($location.getBlockZ()), false, 4, (Object)null);
                   if (var9 != null) {
                      var10000 = var9;
                      break label25;

@@ -100,7 +100,7 @@ public final class ShardsService {
                            int increase = booster != null ? booster.getMultiplier() : this.plugin.getMainConfig().getConfig().getInt("SHARDS.BOOSTER-MULTIPLIER", 4);
                            int finalAmount = isBoosted ? this.shards * increase : this.shards;
                            profile.setShards(profile.getShards() + finalAmount);
-                           String message = StringsKt.replace$default(this.receivedMessage, "%amount%", String.valueOf(finalAmount), false, 4, (Object)null);
+                           String message = com.zuq3r.core.economy.utils.KtDefaults.replace$default(this.receivedMessage, "%amount%", String.valueOf(finalAmount), false, 4, (Object)null);
                            PlayerUtils var37 = PlayerUtils.INSTANCE;
                            Intrinsics.checkNotNull(player);
                            var37.sendActionBar(player, message);
@@ -135,7 +135,7 @@ public final class ShardsService {
                   Location var43 = player.getLocation();
                   Intrinsics.checkNotNullExpressionValue(var43, "getLocation(...)");
                   if (var39.contains(var43)) {
-                     String message = StringsKt.replace$default(this.countdownMessage, "%time%", String.valueOf(this.countdown), false, 4, (Object)null);
+                     String message = com.zuq3r.core.economy.utils.KtDefaults.replace$default(this.countdownMessage, "%time%", String.valueOf(this.countdown), false, 4, (Object)null);
                      PlayerUtils var40 = PlayerUtils.INSTANCE;
                      Intrinsics.checkNotNull(player);
                      var40.sendActionBar(player, message);

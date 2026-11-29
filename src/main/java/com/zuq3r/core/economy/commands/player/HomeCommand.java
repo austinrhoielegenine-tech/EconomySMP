@@ -159,7 +159,7 @@ public final class HomeCommand {
                      Intrinsics.checkNotNullExpressionValue(var14, "toLowerCase(...)");
                      String name = var14;
                      boolean var16;
-                     if (!StringsKt.contains$default((CharSequence)name, (CharSequence)"afk", false, 2, (Object)null) && !StringsKt.contains$default((CharSequence)name, (CharSequence)"spawn", false, 2, (Object)null) && !StringsKt.contains$default((CharSequence)name, (CharSequence)"rtp", false, 2, (Object)null)) {
+                     if (!com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)name, (CharSequence)"afk", false, 2, (Object)null) && !com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)name, (CharSequence)"spawn", false, 2, (Object)null) && !com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)name, (CharSequence)"rtp", false, 2, (Object)null)) {
                         var16 = false;
                      } else {
                         CuboidUtils var15 = this.getPlugin().getManagerHandler().getCuboidManager().getCuboidArea(cuboid);

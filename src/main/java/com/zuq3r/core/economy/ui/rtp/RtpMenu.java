@@ -139,7 +139,7 @@ public final class RtpMenu extends Menu {
             for(Object item$iv$iv : $this$map$iv) {
                String line = (String)item$iv$iv;
                int var14 = 0;
-               String it = StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(line, "{players}", String.valueOf(playerCount), false, 4, (Object)null), "{ping}", String.valueOf(player.getPing()), false, 4, (Object)null), "{world}", var6, false, 4, (Object)null);
+               String it = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "{players}", String.valueOf(playerCount), false, 4, (Object)null), "{ping}", String.valueOf(player.getPing()), false, 4, (Object)null), "{world}", var6, false, 4, (Object)null);
                int var16 = 0;
                destination$iv$iv.add(CC.INSTANCE.translate(it));
             }

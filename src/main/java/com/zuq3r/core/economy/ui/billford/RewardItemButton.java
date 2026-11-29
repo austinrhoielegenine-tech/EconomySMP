@@ -46,11 +46,11 @@ public final class RewardItemButton extends Button {
       Intrinsics.checkNotNullExpressionValue(var10000, "getStringList(...)");
       List lore = var10000;
       String displayName = this.getPlugin().getBillfordConfig().getConfig().getString("BILLFORD." + current + ".REWARD.TITLE");
-      String var23 = StringsKt.replace$default(this.material.name(), "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
+      String var23 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(this.material.name(), "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
       Intrinsics.checkNotNullExpressionValue(var23, "toLowerCase(...)");
       CharSequence var24 = (CharSequence)var23;
       String[] var7 = new String[]{" "};
-      String materialName = CollectionsKt.joinToString$default((Iterable)StringsKt.split$default(var24, var7, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, RewardItemButton::getButtonItem$lambda$0, 30, (Object)null);
+      String materialName = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var24, var7, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, RewardItemButton::getButtonItem$lambda$0, 30, (Object)null);
       ItemBuilder var25 = (new ItemBuilder(this.material)).amount(this.quantity);
       String var10001 = displayName;
       if (displayName == null) {
@@ -69,7 +69,7 @@ public final class RewardItemButton extends Button {
          Intrinsics.checkNotNull(enchantmentEntry);
          CharSequence var26 = (CharSequence)enchantmentEntry;
          String enchantmentName = new String[]{":"};
-         List parts = StringsKt.split$default(var26, enchantmentName, false, 0, 6, (Object)null);
+         List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var26, enchantmentName, false, 0, 6, (Object)null);
          if (parts.size() == 2) {
             String var27 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
             Intrinsics.checkNotNullExpressionValue(var27, "toUpperCase(...)");

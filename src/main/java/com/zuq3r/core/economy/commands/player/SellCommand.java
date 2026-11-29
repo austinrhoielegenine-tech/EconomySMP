@@ -112,7 +112,7 @@ public final class SellCommand {
                }
 
                String itemMessage = var23;
-               player.sendMessage(CC.INSTANCE.translate(StringsKt.replace$default(StringsKt.replace$default(itemMessage, "{item}", cachedItem.getCachedName(), false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(cachedItem.getPrice()), false, 4, (Object)null)));
+               player.sendMessage(CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(itemMessage, "{item}", cachedItem.getCachedName(), false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(cachedItem.getPrice()), false, 4, (Object)null)));
             } else if (itemInHand.getType() != Material.AIR) {
                double handItemPrice = WorthCache.INSTANCE.getPrice(itemInHand.getType().name());
                int totalAmount = itemInHand.getAmount();
@@ -123,7 +123,7 @@ public final class SellCommand {
                }
 
                String handItemMessage = var24;
-               player.sendMessage(CC.INSTANCE.translate(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(handItemMessage, "{amount}", String.valueOf(totalAmount), false, 4, (Object)null), "{item}", Utilities.INSTANCE.formatItemName(itemInHand.getType().name()), false, 4, (Object)null), "{total}", PlayerUtils.INSTANCE.getNicestInteger(totalWorth), false, 4, (Object)null)));
+               player.sendMessage(CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(handItemMessage, "{amount}", String.valueOf(totalAmount), false, 4, (Object)null), "{item}", Utilities.INSTANCE.formatItemName(itemInHand.getType().name()), false, 4, (Object)null), "{total}", PlayerUtils.INSTANCE.getNicestInteger(totalWorth), false, 4, (Object)null)));
             } else {
                CC var10001 = CC.INSTANCE;
                String var10002 = this.getPlugin().getMessagesConfig().getConfig().getString("WORTH.NO-SELLABLE");

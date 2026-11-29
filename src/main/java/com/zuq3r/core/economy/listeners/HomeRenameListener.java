@@ -90,7 +90,7 @@ public final class HomeRenameListener implements Listener {
             if (var11 != null) {
                final Profile profile = var11;
                profile.getHomes().setHomeName(homeId, newName);
-               BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+               com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {
@@ -122,7 +122,7 @@ public final class HomeRenameListener implements Listener {
                }
 
                String successMsg = var12;
-               String formattedMsg = CC.INSTANCE.translate(StringsKt.replace$default(successMsg, "{name}", newName, false, 4, (Object)null));
+               String formattedMsg = CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(successMsg, "{name}", newName, false, 4, (Object)null));
                player.sendMessage(formattedMsg);
                this.getPlugin().getFoliaScheduler().entity((Entity)player).run(HomeRenameListener::onChat$lambda$0);
             }

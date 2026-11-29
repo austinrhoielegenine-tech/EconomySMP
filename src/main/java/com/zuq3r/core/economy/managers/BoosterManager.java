@@ -66,7 +66,7 @@ public final class BoosterManager {
       $this$createBooster_u24lambda_u240.setMultiplier(multiplier);
       $this$createBooster_u24lambda_u240.setEnd(System.currentTimeMillis() + (long)86400000);
       this.boosters.put(player.getUniqueId(), $this$createBooster_u24lambda_u240);
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -107,7 +107,7 @@ public final class BoosterManager {
       booster.setMultiplier(multiplier);
       booster.setEnd(now + durationMs);
       this.boosters.put(uuid, booster);
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -160,7 +160,7 @@ public final class BoosterManager {
       if (var10000 != null) {
          final Booster booster = var10000;
          int var3 = 0;
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {

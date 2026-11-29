@@ -77,7 +77,7 @@ public final class Cuboid {
    }
 
    public final void save() {
-      BuildersKt.launch$default(EconomyPlugin.Companion.getINSTANCE().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(EconomyPlugin.Companion.getINSTANCE().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {

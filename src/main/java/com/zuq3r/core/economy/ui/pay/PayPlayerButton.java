@@ -42,7 +42,7 @@ public final class PayPlayerButton extends Button {
          material = var6;
          String var4 = this.getPlugin().getMenusConfig().getConfig().getString("PAY-CONFIRM-MENU.PLAYER-BUTTON.TITLE");
          if (var4 != null) {
-            String var5 = StringsKt.replace$default(var4, "{player}", this.targetName, false, 4, (Object)null);
+            String var5 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var4, "{player}", this.targetName, false, 4, (Object)null);
             if (var5 != null) {
                var10000 = var5;
                break label15;

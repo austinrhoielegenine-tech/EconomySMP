@@ -341,7 +341,7 @@ public final class MoneyCurrency extends AbstractEconomy {
          final Profile cached = var10000.getProfile(var10001);
          if (cached != null) {
             cached.setMoney(cached.getMoney() + amount);
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+            com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -459,7 +459,7 @@ public final class MoneyCurrency extends AbstractEconomy {
                return new EconomyResponse(amount, cached.getMoney(), ResponseType.FAILURE, "Insufficient funds.");
             } else {
                cached.setMoney(cached.getMoney() - amount);
-               BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+               com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {

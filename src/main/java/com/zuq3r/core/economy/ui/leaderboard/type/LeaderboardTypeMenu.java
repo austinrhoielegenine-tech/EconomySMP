@@ -63,7 +63,7 @@ public final class LeaderboardTypeMenu extends PaginatedMenu {
       String displayType = this.getDisplayTypeName(this.type);
       String var10000;
       if (configTitle != null) {
-         var10000 = StringsKt.replace$default(configTitle, "{type}", displayType, false, 4, (Object)null);
+         var10000 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(configTitle, "{type}", displayType, false, 4, (Object)null);
          if (var10000 != null) {
             return var10000;
          }

@@ -79,7 +79,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
    @Nullable
    public String onPlaceholderRequest(@Nullable Player player, @NotNull String params) {
       Intrinsics.checkNotNullParameter(params, "params");
-      if (StringsKt.startsWith$default(params, "players_", false, 2, (Object)null)) {
+      if (com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(params, "players_", false, 2, (Object)null)) {
          String var26 = params.substring(8);
          Intrinsics.checkNotNullExpressionValue(var26, "substring(...)");
          String worldName = var26;
@@ -238,7 +238,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
                      return var21;
                }
 
-               if (StringsKt.startsWith$default(params, "rank_", false, 2, (Object)null)) {
+               if (com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(params, "rank_", false, 2, (Object)null)) {
                   var21 = params.substring(5);
                   Intrinsics.checkNotNullExpressionValue(var21, "substring(...)");
                   String field = var21;

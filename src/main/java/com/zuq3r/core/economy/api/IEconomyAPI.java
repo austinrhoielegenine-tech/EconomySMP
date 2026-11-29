@@ -72,7 +72,7 @@ public final class IEconomyAPI implements EconomyAPI {
          if (result.getTotalWorth() > (double)0.0F) {
             this.getServiceManager().getProgressUpdateService().updatePlayerStats(profile, result.getStatCategoryEarnings());
             final double totalWorth = result.getTotalWorth();
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+            com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {

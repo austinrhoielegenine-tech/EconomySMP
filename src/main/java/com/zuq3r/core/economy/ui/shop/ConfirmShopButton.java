@@ -197,18 +197,18 @@ public final class ConfirmShopButton extends Button {
             var10000.logDebug("SHOP", "Player " + var10002 + " (" + player.getUniqueId() + ") bought " + this.quantity + " " + this.material.name() + " for " + amount + " MONEY");
             String var6 = this.messages.getString("SUCCESS.MONEY");
             if (var6 != null) {
-               String var7 = StringsKt.replace$default(var6, "{quantity}", String.valueOf(this.quantity), false, 4, (Object)null);
+               String var7 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var6, "{quantity}", String.valueOf(this.quantity), false, 4, (Object)null);
                if (var7 != null) {
                   var10002 = this.displayName;
                   if (var10002 == null) {
                      var10002 = "";
                   }
 
-                  String var8 = StringsKt.replace$default(var7, "{item-displayname}", var10002, false, 4, (Object)null);
+                  String var8 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var7, "{item-displayname}", var10002, false, 4, (Object)null);
                   if (var8 != null) {
-                     String var9 = StringsKt.replace$default(var8, "{item-name}", Utilities.INSTANCE.formatItemName(this.material.name()), false, 4, (Object)null);
+                     String var9 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var8, "{item-name}", Utilities.INSTANCE.formatItemName(this.material.name()), false, 4, (Object)null);
                      if (var9 != null) {
-                        String var10 = StringsKt.replace$default(var9, "{amount}", PlayerUtils.INSTANCE.getNicestInteger(amount), false, 4, (Object)null);
+                        String var10 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var9, "{amount}", PlayerUtils.INSTANCE.getNicestInteger(amount), false, 4, (Object)null);
                         if (var10 != null) {
                            var12 = var10;
                            break label37;
@@ -268,11 +268,11 @@ public final class ConfirmShopButton extends Button {
                   var10002 = "";
                }
 
-               String var6 = StringsKt.replace$default(var5, "{item-displayname}", var10002, false, 4, (Object)null);
+               String var6 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var5, "{item-displayname}", var10002, false, 4, (Object)null);
                if (var6 != null) {
-                  String var7 = StringsKt.replace$default(var6, "{item-name}", Utilities.INSTANCE.formatItemName(this.material.name()), false, 4, (Object)null);
+                  String var7 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var6, "{item-name}", Utilities.INSTANCE.formatItemName(this.material.name()), false, 4, (Object)null);
                   if (var7 != null) {
-                     String var8 = StringsKt.replace$default(var7, "{amount}", String.valueOf(amount), false, 4, (Object)null);
+                     String var8 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var7, "{amount}", String.valueOf(amount), false, 4, (Object)null);
                      if (var8 != null) {
                         var10 = var8;
                         break label35;
@@ -310,6 +310,6 @@ public final class ConfirmShopButton extends Button {
       String var10002 = this$0.command;
       String var10004 = $player.getName();
       Intrinsics.checkNotNullExpressionValue(var10004, "getName(...)");
-      var10000.dispatchCommand(var10001, StringsKt.replace$default(StringsKt.replace$default(var10002, "{username}", var10004, false, 4, (Object)null), "{amount}", String.valueOf(this$0.quantity), false, 4, (Object)null));
+      var10000.dispatchCommand(var10001, com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{username}", var10004, false, 4, (Object)null), "{amount}", String.valueOf(this$0.quantity), false, 4, (Object)null));
    }
 }

@@ -121,7 +121,7 @@ public final class ItemShopButton extends Button {
          int var41 = 0;
          CharSequence var53 = (CharSequence)enchantmentEntry;
          String enchantmentName = new String[]{":"};
-         List parts = StringsKt.split$default(var53, enchantmentName, false, 0, 6, (Object)null);
+         List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var53, enchantmentName, false, 0, 6, (Object)null);
          if (parts.size() == 2) {
             String var54 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
             Intrinsics.checkNotNullExpressionValue(var54, "toUpperCase(...)");
@@ -172,7 +172,7 @@ public final class ItemShopButton extends Button {
                int var49 = 0;
                CharSequence var57 = (CharSequence)effectEntry;
                String[] it = new String[]{":"};
-               List parts = StringsKt.split$default(var57, it, false, 0, 6, (Object)null);
+               List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var57, it, false, 0, 6, (Object)null);
                if (parts.size() >= 3) {
                   String var58 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
                   Intrinsics.checkNotNullExpressionValue(var58, "toUpperCase(...)");

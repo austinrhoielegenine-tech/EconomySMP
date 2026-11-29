@@ -67,7 +67,7 @@ public final class EconomyWipeMenu extends Menu {
    private static final Unit getButtons$lambda$0(final int $currentProfiles, final EconomyWipeMenu this$0, final Player $player) {
       if ($currentProfiles >= 1) {
          final long start = System.currentTimeMillis();
-         BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -103,7 +103,7 @@ public final class EconomyWipeMenu extends Menu {
    private static final Unit getButtons$lambda$1(final int $currentBounties, final EconomyWipeMenu this$0, final Player $player) {
       if ($currentBounties >= 1) {
          final long start = System.currentTimeMillis();
-         BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -139,7 +139,7 @@ public final class EconomyWipeMenu extends Menu {
    private static final Unit getButtons$lambda$2(final int $currentTeams, final EconomyWipeMenu this$0, final Player $player) {
       if ($currentTeams >= 1) {
          final long start = System.currentTimeMillis();
-         BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {

@@ -167,7 +167,7 @@ public final class InventoryUtils {
          int var12 = 0;
          CharSequence var10000 = (CharSequence)enchantmentEntry;
          String[] var13 = new String[]{":"};
-         List parts = StringsKt.split$default(var10000, var13, false, 0, 6, (Object)null);
+         List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var10000, var13, false, 0, 6, (Object)null);
          if (parts.size() == 2) {
             String var42 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
             Intrinsics.checkNotNullExpressionValue(var42, "toUpperCase(...)");
@@ -214,7 +214,7 @@ public final class InventoryUtils {
                int var39 = 0;
                CharSequence var45 = (CharSequence)effectEntry;
                String[] effectType = new String[]{":"};
-               List parts = StringsKt.split$default(var45, effectType, false, 0, 6, (Object)null);
+               List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var45, effectType, false, 0, 6, (Object)null);
                if (parts.size() >= 3) {
                   String var46 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
                   Intrinsics.checkNotNullExpressionValue(var46, "toUpperCase(...)");

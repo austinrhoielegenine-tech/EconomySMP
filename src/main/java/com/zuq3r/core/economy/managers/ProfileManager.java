@@ -74,7 +74,7 @@ public final class ProfileManager {
          DebugUtils var10000 = DebugUtils.INSTANCE;
          String var7 = player.getName();
          var10000.logDebug("PROFILE", "Creating new profile object for " + var7 + " (" + player.getUniqueId() + ")");
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -124,7 +124,7 @@ public final class ProfileManager {
    public final void removeProfile(@NotNull final Profile profile) {
       Intrinsics.checkNotNullParameter(profile, "profile");
       DebugUtils.INSTANCE.logDebug("PROFILE", "Initiating removal/save for " + profile.getUuid() + ".");
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -163,7 +163,7 @@ public final class ProfileManager {
 
    public final void deleteProfile(@NotNull final UUID uuid) {
       Intrinsics.checkNotNullParameter(uuid, "uuid");
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -244,8 +244,8 @@ public final class ProfileManager {
       } else {
          DebugUtils.INSTANCE.logDebug("HOME", "Saving home " + home + " for " + profile.getUuid() + " at " + newCoords);
          String currentRaw = this.getRawHome(profile, home);
-         if (StringsKt.contains$default((CharSequence)currentRaw, (CharSequence)"|", false, 2, (Object)null)) {
-            String name = StringsKt.substringAfter$default(currentRaw, "|", (String)null, 2, (Object)null);
+         if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)currentRaw, (CharSequence)"|", false, 2, (Object)null)) {
+            String name = com.zuq3r.core.economy.utils.KtDefaults.substringAfter$default(currentRaw, "|", (String)null, 2, (Object)null);
             var10000 = newCoords + "|" + name;
          } else {
             var10000 = newCoords;
@@ -292,7 +292,7 @@ public final class ProfileManager {
    }
 
    public final void saveAllProfiles() {
-      BuildersKt.runBlocking$default((CoroutineContext)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.runBlocking$default((CoroutineContext)null, new SuspendFn2<Unit>((Continuation)null) {
          Object L$0;
          Object L$1;
          Object L$2;
@@ -462,15 +462,11 @@ public final class ProfileManager {
    }
 
    private final Object load(final Profile profile, Continuation<? super Unit> $completion) {
-      label48: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label48;
-            }
+      class $Cont1_15603 extends ContinuationImpl {
+         $Cont1_15603(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             // $FF: synthetic field
             Object result;
@@ -482,7 +478,14 @@ public final class ProfileManager {
                this.label |= Integer.MIN_VALUE;
                return ProfileManager.this.load((Profile)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont1_15603 $continuation;
+      if ($completion instanceof $Cont1_15603 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont1_15603((Continuation)$completion);
       }
 
       Exception var10000;

@@ -120,7 +120,7 @@ public final class KeyAllService {
          Intrinsics.checkNotNull(message);
          String var10002 = $player.getName();
          Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-         String processedMessage = StringsKt.replace$default(message, "%player%", var10002, false, 4, (Object)null);
+         String processedMessage = com.zuq3r.core.economy.utils.KtDefaults.replace$default(message, "%player%", var10002, false, 4, (Object)null);
          $player.sendMessage(CC.INSTANCE.translate(processedMessage));
       }
 

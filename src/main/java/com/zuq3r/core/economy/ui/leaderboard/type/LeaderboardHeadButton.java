@@ -79,7 +79,7 @@ public final class LeaderboardHeadButton extends Button {
          if (buttonSection != null) {
             var10000 = buttonSection.getString("DISPLAY-NAME");
             if (var10000 != null) {
-               var10000 = StringsKt.replace$default(var10000, "{player}", this.username, false, 4, (Object)null);
+               var10000 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10000, "{player}", this.username, false, 4, (Object)null);
                if (var10000 != null) {
                   break label32;
                }
@@ -109,7 +109,7 @@ public final class LeaderboardHeadButton extends Button {
       }
 
       String loreFormat = var10000;
-      String lore = StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(loreFormat, "{value}", this.value, false, 4, (Object)null), "{position}", String.valueOf(this.position), false, 4, (Object)null), "{type}", displayType, false, 4, (Object)null);
+      String lore = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(loreFormat, "{value}", this.value, false, 4, (Object)null), "{position}", String.valueOf(this.position), false, 4, (Object)null), "{type}", displayType, false, 4, (Object)null);
       ItemBuilder var16 = (new ItemBuilder(material)).name(displayName);
       String[] $this$getButtonItem_u24lambda_u240 = new String[]{lore};
       ItemBuilder $this$getButtonItem_u24lambda_u240 = var16.lore($this$getButtonItem_u24lambda_u240);

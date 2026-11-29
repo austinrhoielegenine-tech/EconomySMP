@@ -44,7 +44,7 @@ public final class LeaderboardService {
 
    private final void update() {
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {

@@ -92,7 +92,7 @@ public final class SellHistoryMenu extends PaginatedMenu {
       }
 
       String name = var5;
-      return CC.INSTANCE.translate(StringsKt.replace$default(title, "{player}", name, false, 4, (Object)null));
+      return CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(title, "{player}", name, false, 4, (Object)null));
    }
 
    public int getSize() {

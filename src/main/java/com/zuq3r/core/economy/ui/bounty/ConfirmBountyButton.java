@@ -73,7 +73,7 @@ public final class ConfirmBountyButton extends Button {
          int var13 = 0;
          CC var19 = CC.INSTANCE;
          Intrinsics.checkNotNull(it);
-         destination$iv$iv.add(var19.translate(StringsKt.replace$default(it, "{amount}", PlayerUtils.INSTANCE.getNicestInteger(this.price).toString(), false, 4, (Object)null)));
+         destination$iv$iv.add(var19.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{amount}", PlayerUtils.INSTANCE.getNicestInteger(this.price).toString(), false, 4, (Object)null)));
       }
 
       List lore = (List)destination$iv$iv;
@@ -138,7 +138,7 @@ public final class ConfirmBountyButton extends Button {
                      var10002 = "&aThe bounty for " + this.username + " has been increased by $" + PlayerUtils.INSTANCE.getNicestInteger(this.price) + "!";
                   }
 
-                  player.sendMessage(StringsKt.replace$default(StringsKt.replace$default(var24.translate(var10002), "{player}", this.username, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null));
+                  player.sendMessage(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var24.translate(var10002), "{player}", this.username, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null));
                } else {
                   CC var25 = CC.INSTANCE;
                   String var29 = this.getPlugin().getMessagesConfig().getConfig().getString("BOUNTY.NEW");
@@ -146,7 +146,7 @@ public final class ConfirmBountyButton extends Button {
                      var29 = "&aA new bounty of $" + PlayerUtils.INSTANCE.getNicestInteger(this.price) + " has been placed on " + this.username + "!";
                   }
 
-                  player.sendMessage(StringsKt.replace$default(StringsKt.replace$default(var25.translate(var29), "{player}", this.username, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null));
+                  player.sendMessage(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var25.translate(var29), "{player}", this.username, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null));
                   if (targetPlayer.isOnline()) {
                      ProfileManager var21 = this.getPlugin().getManagerHandler().getProfileManager();
                      UUID var26 = targetPlayer.getUniqueId();
@@ -169,7 +169,7 @@ public final class ConfirmBountyButton extends Button {
                            String var28 = var27.translate(var29);
                            String var10003 = player.getName();
                            Intrinsics.checkNotNullExpressionValue(var10003, "getName(...)");
-                           var23.sendMessage(StringsKt.replace$default(StringsKt.replace$default(var28, "{who}", var10003, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null));
+                           var23.sendMessage(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var28, "{who}", var10003, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null));
                         }
                      }
                   }

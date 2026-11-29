@@ -61,7 +61,7 @@ public final class BountyPlayerButton extends Button {
       String bountyName = var22;
       var22 = this.config.getString("NAME");
       Intrinsics.checkNotNull(var22);
-      String name = StringsKt.replace$default(var22, "{player}", bountyName, false, 4, (Object)null);
+      String name = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var22, "{player}", bountyName, false, 4, (Object)null);
       List var24 = this.config.getStringList("LORE");
       Intrinsics.checkNotNullExpressionValue(var24, "getStringList(...)");
       Iterable $this$map$iv = (Iterable)var24;
@@ -73,7 +73,7 @@ public final class BountyPlayerButton extends Button {
          String it = (String)item$iv$iv;
          int var15 = 0;
          Intrinsics.checkNotNull(it);
-         destination$iv$iv.add(StringsKt.replace$default(StringsKt.replace$default(it, "{player}", bountyName, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.bounty.getPrice()), false, 4, (Object)null));
+         destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{player}", bountyName, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.bounty.getPrice()), false, 4, (Object)null));
       }
 
       List lore = (List)destination$iv$iv;

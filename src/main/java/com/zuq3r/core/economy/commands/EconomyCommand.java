@@ -151,7 +151,7 @@ public final class EconomyCommand {
          for(Object element$iv : $this$forEach$iv) {
             final Profile profile = (Profile)element$iv;
             int var9 = 0;
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+            com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -194,7 +194,7 @@ public final class EconomyCommand {
          for(Object element$iv : $this$forEach$iv) {
             final Team team = (Team)element$iv;
             int var9 = 0;
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+            com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {
@@ -332,7 +332,7 @@ public final class EconomyCommand {
             player.sendMessage(CC.INSTANCE.translate("&cUse &7mysql &cor &7sqlite"));
          } else {
             player.sendMessage(CC.INSTANCE.translate("&bStarting migration &7(MongoDB ➝ " + t + ")&b..."));
-            BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+            com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                Object L$1;
                Object L$2;
                Object L$3;

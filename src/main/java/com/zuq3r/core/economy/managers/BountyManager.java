@@ -80,7 +80,7 @@ public final class BountyManager {
       final Bounty existingBounty = (Bounty)var10000;
       if (existingBounty != null) {
          existingBounty.setPrice(existingBounty.getPrice() + price);
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -111,13 +111,13 @@ public final class BountyManager {
          Intrinsics.checkNotNullExpressionValue(var14, "toString(...)");
          CharSequence var15 = (CharSequence)var14;
          String[] var11 = new String[]{"-"};
-         String id = (String)StringsKt.split$default(var15, var11, false, 0, 6, (Object)null).get(0);
+         String id = (String)com.zuq3r.core.economy.utils.KtDefaults.split$default(var15, var11, false, 0, 6, (Object)null).get(0);
          final Bounty $this$addBounty_u24lambda_u241 = new Bounty(id);
          int var13 = 0;
          $this$addBounty_u24lambda_u241.setUuid(uuid);
          $this$addBounty_u24lambda_u241.setPrice(price);
          this.bounties.put(id, $this$addBounty_u24lambda_u241);
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -179,7 +179,7 @@ public final class BountyManager {
       Bounty var10000 = (Bounty)this.bounties.get(id);
       if (var10000 != null) {
          final Bounty bounty = var10000;
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {

@@ -111,7 +111,7 @@ public abstract class Button {
                if (meta != null) {
                   String[] var5 = title;
                   int var7 = 0;
-                  meta.setDisplayName(ArraysKt.joinToString$default(var5, (CharSequence)"", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (Function1)null, 62, (Object)null));
+                  meta.setDisplayName(com.zuq3r.core.economy.utils.KtDefaults.joinToString$default(var5, (CharSequence)"", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (Function1)null, 62, (Object)null));
                   item.setItemMeta(meta);
                }
 

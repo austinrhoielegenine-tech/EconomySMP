@@ -202,7 +202,7 @@ public final class TpaCommand {
                      Intrinsics.checkNotNull(var10002);
                      String var10004 = tpaTarget.getName();
                      Intrinsics.checkNotNullExpressionValue(var10004, "getName(...)");
-                     player.sendMessage(var23.translate(StringsKt.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
+                     player.sendMessage(var23.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
                   }
                } else if (hasNormalInvite) {
                   this.getPlugin().getManagerHandler().getTpaManager().acceptTpaInvite(player, tpaTarget);
@@ -214,7 +214,7 @@ public final class TpaCommand {
                   Intrinsics.checkNotNull(var26);
                   String var28 = tpaTarget.getName();
                   Intrinsics.checkNotNullExpressionValue(var28, "getName(...)");
-                  player.sendMessage(var24.translate(StringsKt.replace$default(var26, "{player}", var28, false, 4, (Object)null)));
+                  player.sendMessage(var24.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var26, "{player}", var28, false, 4, (Object)null)));
                }
 
             }

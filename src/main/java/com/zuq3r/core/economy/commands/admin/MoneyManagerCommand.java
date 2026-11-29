@@ -73,7 +73,7 @@ public final class MoneyManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(playerName, "playerName");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$0;
             int label;
 
@@ -137,7 +137,7 @@ public final class MoneyManagerCommand {
    public final void onGiveAll(@NotNull final CommandSender sender, final double amount) {
       Intrinsics.checkNotNullParameter(sender, "sender");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -184,7 +184,7 @@ public final class MoneyManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(playerName, "playerName");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$0;
             int label;
 
@@ -249,7 +249,7 @@ public final class MoneyManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(playerName, "playerName");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$0;
             int label;
 

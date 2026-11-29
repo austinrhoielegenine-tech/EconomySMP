@@ -58,7 +58,7 @@ public final class WorthItemSuggestions {
       for(Object element$iv$iv : $this$filterIsInstance$iv) {
          ItemButton button = (ItemButton)element$iv$iv;
          int var9 = 0;
-         if (!StringsKt.startsWith$default(button.getCachedName(), "&e", false, 2, (Object)null)) {
+         if (!com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(button.getCachedName(), "&e", false, 2, (Object)null)) {
             destination$iv$iv.add(element$iv$iv);
          }
       }

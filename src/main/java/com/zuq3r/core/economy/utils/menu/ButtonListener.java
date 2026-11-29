@@ -160,7 +160,7 @@ public final class ButtonListener implements Listener {
          }
       }
 
-      BuildersKt.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -205,7 +205,7 @@ public final class ButtonListener implements Listener {
                         if (meta.hasDisplayName()) {
                            String var12 = meta.getDisplayName();
                            Intrinsics.checkNotNullExpressionValue(var12, "getDisplayName(...)");
-                           if (StringsKt.contains$default((CharSequence)var12, (CharSequence)"§b§c§d§e", false, 2, (Object)null)) {
+                           if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)var12, (CharSequence)"§b§c§d§e", false, 2, (Object)null)) {
                               $player.getInventory().remove(item);
                            }
                         }

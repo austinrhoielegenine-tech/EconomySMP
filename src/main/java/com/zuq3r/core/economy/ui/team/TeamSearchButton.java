@@ -49,7 +49,7 @@ public final class TeamSearchButton extends Button {
          List var11 = config.getStringList("LORE");
          Intrinsics.checkNotNullExpressionValue(var11, "getStringList(...)");
          List loreList = var11;
-         String lore = loreList.isEmpty() ? "&cIn development." : CollectionsKt.joinToString$default((Iterable)loreList, (CharSequence)"\n", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (Function1)null, 62, (Object)null);
+         String lore = loreList.isEmpty() ? "&cIn development." : com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)loreList, (CharSequence)"\n", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (Function1)null, 62, (Object)null);
          ItemBuilder var12 = (new ItemBuilder(material)).name(title);
          String[] var7 = new String[]{lore};
          return var12.lore(var7).build();

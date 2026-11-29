@@ -93,10 +93,10 @@ public final class ChatListener implements Listener {
                   }
 
                   String format = var27;
-                  var27 = StringsKt.replace$default(format, "%prefix%", prefix, false, 4, (Object)null);
+                  var27 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(format, "%prefix%", prefix, false, 4, (Object)null);
                   String var10002 = player.getName();
                   Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-                  format = StringsKt.replace$default(var27, "%player%", var10002, false, 4, (Object)null);
+                  format = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var27, "%player%", var10002, false, 4, (Object)null);
                   if (this.getPapi()) {
                      var27 = PlaceholderAPI.setPlaceholders(player, format);
                      Intrinsics.checkNotNullExpressionValue(var27, "setPlaceholders(...)");
@@ -104,12 +104,12 @@ public final class ChatListener implements Listener {
                   }
 
                   String translatedFormat = CC.INSTANCE.translate(format);
-                  String finalContent = StringsKt.replace$default(translatedFormat, "%message%", message, false, 4, (Object)null);
+                  String finalContent = com.zuq3r.core.economy.utils.KtDefaults.replace$default(translatedFormat, "%message%", message, false, 4, (Object)null);
                   CharSequence var10 = (CharSequence)translatedFormat;
                   Regex var11 = new Regex("&[0-9a-fk-orA-FK-OR]");
                   String var12 = "";
-                  String escapedFormat = StringsKt.replace$default(var11.replace(var10, var12), "%", "%%", false, 4, (Object)null);
-                  event.setFormat(StringsKt.replace$default(escapedFormat, "%%message%%", "%2$s", false, 4, (Object)null));
+                  String escapedFormat = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var11.replace(var10, var12), "%", "%%", false, 4, (Object)null);
+                  event.setFormat(com.zuq3r.core.economy.utils.KtDefaults.replace$default(escapedFormat, "%%message%%", "%2$s", false, 4, (Object)null));
                   TextComponent var31 = this.legacySerializer.deserialize(finalContent);
                   Intrinsics.checkNotNullExpressionValue(var31, "deserialize(...)");
                   TextComponent chatComponent = var31;
@@ -124,7 +124,7 @@ public final class ChatListener implements Listener {
                   }
 
                   List hoverLore = (List)var32;
-                  String it = CollectionsKt.joinToString$default((Iterable)hoverLore, (CharSequence)"\n", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, ChatListener::onPlayerChat$lambda$1, 30, (Object)null);
+                  String it = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)hoverLore, (CharSequence)"\n", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, ChatListener::onPlayerChat$lambda$1, 30, (Object)null);
                   int var16 = 0;
                   TextComponent var33 = this.legacySerializer.deserialize(it);
                   Intrinsics.checkNotNullExpressionValue(var33, "let(...)");
@@ -140,10 +140,10 @@ public final class ChatListener implements Listener {
                   String rawClickCommand = var34;
                   var10002 = player.getName();
                   Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-                  var34 = StringsKt.replace$default(rawClickCommand, "%player%", var10002, false, 4, (Object)null);
+                  var34 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(rawClickCommand, "%player%", var10002, false, 4, (Object)null);
                   var10002 = player.getName();
                   Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-                  String clickCommand = StringsKt.replace$default(var34, "{player}", var10002, false, 4, (Object)null);
+                  String clickCommand = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var34, "{player}", var10002, false, 4, (Object)null);
                   Component var36 = ((TextComponent)chatComponent.hoverEvent(HoverEvent.showText(hoverText))).clickEvent(ClickEvent.runCommand(clickCommand));
                   Intrinsics.checkNotNullExpressionValue(var36, "clickEvent(...)");
                   TextComponent finalComponent = (TextComponent)var36;
@@ -166,10 +166,10 @@ public final class ChatListener implements Listener {
    private static final CharSequence onPlayerChat$lambda$1(String $prefix, Player $player, Profile $profile, ChatListener this$0, String line) {
       CC var10000 = CC.INSTANCE;
       Intrinsics.checkNotNull(line);
-      String var10001 = StringsKt.replace$default(line, "%prefix%", $prefix, false, 4, (Object)null);
+      String var10001 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "%prefix%", $prefix, false, 4, (Object)null);
       String var10003 = $player.getName();
       Intrinsics.checkNotNullExpressionValue(var10003, "getName(...)");
-      String processedLine = var10000.translate(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(var10001, "%player%", var10003, false, 4, (Object)null), "%money%", PlayerUtils.INSTANCE.getNicestInteger($profile.getMoney()), false, 4, (Object)null), "%kills%", String.valueOf($profile.getKills()), false, 4, (Object)null), "%playtime%", PlayerUtils.INSTANCE.getPlaytime($player), false, 4, (Object)null), "%deaths%", String.valueOf($profile.getDeaths()), false, 4, (Object)null), "%shards%", PlayerUtils.INSTANCE.getNicestInteger((double)$profile.getShards()), false, 4, (Object)null));
+      String processedLine = var10000.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10001, "%player%", var10003, false, 4, (Object)null), "%money%", PlayerUtils.INSTANCE.getNicestInteger($profile.getMoney()), false, 4, (Object)null), "%kills%", String.valueOf($profile.getKills()), false, 4, (Object)null), "%playtime%", PlayerUtils.INSTANCE.getPlaytime($player), false, 4, (Object)null), "%deaths%", String.valueOf($profile.getDeaths()), false, 4, (Object)null), "%shards%", PlayerUtils.INSTANCE.getNicestInteger((double)$profile.getShards()), false, 4, (Object)null));
       if (this$0.getPapi()) {
          String var6 = PlaceholderAPI.setPlaceholders($player, processedLine);
          Intrinsics.checkNotNullExpressionValue(var6, "setPlaceholders(...)");

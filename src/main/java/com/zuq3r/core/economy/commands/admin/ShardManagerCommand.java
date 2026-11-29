@@ -75,7 +75,7 @@ public final class ShardManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(username, "username");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -123,7 +123,7 @@ public final class ShardManagerCommand {
    public final void onGiveAll(@NotNull final CommandSender sender, final int amount) {
       Intrinsics.checkNotNullParameter(sender, "sender");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -167,7 +167,7 @@ public final class ShardManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(username, "username");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -216,7 +216,7 @@ public final class ShardManagerCommand {
       Intrinsics.checkNotNullParameter(sender, "sender");
       Intrinsics.checkNotNullParameter(username, "username");
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -343,15 +343,11 @@ public final class ShardManagerCommand {
    }
 
    private final Object editShards(CommandSender sender, OfflinePlayer player, Function1<? super Integer, Integer> operation, Continuation<? super Boolean> $completion) {
-      label43: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label43;
-            }
+      class $Cont1_63433 extends ContinuationImpl {
+         $Cont1_63433(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             Object L$2;
@@ -366,7 +362,14 @@ public final class ShardManagerCommand {
                this.label |= Integer.MIN_VALUE;
                return ShardManagerCommand.this.editShards((CommandSender)null, (OfflinePlayer)null, (Function1)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont1_63433 $continuation;
+      if ($completion instanceof $Cont1_63433 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont1_63433((Continuation)$completion);
       }
 
       Object var10;

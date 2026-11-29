@@ -104,7 +104,7 @@ public final class CategoryButton extends Button {
          String msg = var10;
          player.sendMessage(CC.INSTANCE.translate(msg));
       } else {
-         if (StringsKt.startsWith$default(this.menu, "{extra-", false, 2, (Object)null) && StringsKt.endsWith$default(this.menu, "-menu}", false, 2, (Object)null)) {
+         if (com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(this.menu, "{extra-", false, 2, (Object)null) && com.zuq3r.core.economy.utils.KtDefaults.endsWith$default(this.menu, "-menu}", false, 2, (Object)null)) {
             Integer var10000 = StringsKt.toIntOrNull(StringsKt.removeSuffix(StringsKt.removePrefix(this.menu, (CharSequence)"{extra-"), (CharSequence)"-menu}"));
             int menuNumber = var10000 != null ? var10000 : 1;
             (new ExtraShopMenu(menuNumber)).openMenu(player);

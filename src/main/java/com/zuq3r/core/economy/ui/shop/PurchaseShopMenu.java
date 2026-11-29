@@ -102,7 +102,7 @@ public final class PurchaseShopMenu extends Menu {
       }
 
       String rawTitle = var10000;
-      String formattedTitle = StringsKt.replace$default(rawTitle, "{item_displayname}", this.displayName, false, 4, (Object)null);
+      String formattedTitle = com.zuq3r.core.economy.utils.KtDefaults.replace$default(rawTitle, "{item_displayname}", this.displayName, false, 4, (Object)null);
       return CC.INSTANCE.translate(formattedTitle);
    }
 

@@ -156,7 +156,7 @@ public final class TeamManagerCommand {
 
                team.getMembers().add(uuid);
                team.getMembersEditChat().add(uuid);
-               BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+               com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {

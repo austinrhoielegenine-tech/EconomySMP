@@ -102,7 +102,7 @@ public final class ShardPayCommand {
          int var10 = 0;
          String k = (String)((Pair)element$iv).component1();
          String v = (String)((Pair)element$iv).component2();
-         var13 = StringsKt.replace$default(var13, k, v, false, 4, (Object)null);
+         var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, k, v, false, 4, (Object)null);
       }
 
       return CC.INSTANCE.translate(var13);
@@ -118,7 +118,7 @@ public final class ShardPayCommand {
       Intrinsics.checkNotNullParameter(targetName, "targetName");
       Intrinsics.checkNotNullParameter(amount, "amount");
       if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$1;
             Object L$2;
             Object L$3;

@@ -112,7 +112,7 @@ public final class EconomyPlugin implements CuyLoader {
    public EconomyPlugin() {
       this.CUY = CuyPlugin.Companion.getINSTANCE();
       CoroutineDispatcher var10001 = Dispatchers.getIO();
-      CompletableJob var10002 = SupervisorKt.SupervisorJob$default((Job)null, 1, (Object)null);
+      CompletableJob var10002 = com.zuq3r.core.economy.utils.KtDefaults.SupervisorJob$default((Job)null, 1, (Object)null);
       Intrinsics.checkNotNull(var10002, "null cannot be cast to non-null type kotlin.coroutines.CoroutineContext");
       this.coroutineScope = CoroutineScopeKt.CoroutineScope(var10001.plus((CoroutineContext)var10002));
    }
@@ -602,7 +602,7 @@ public final class EconomyPlugin implements CuyLoader {
    public void onDisable() {
       if (initialized) {
          try {
-            BuildersKt.runBlocking$default((CoroutineContext)null, new SuspendFn2<Unit>((Continuation)null) {
+            com.zuq3r.core.economy.utils.KtDefaults.runBlocking$default((CoroutineContext)null, new SuspendFn2<Unit>((Continuation)null) {
                int label;
 
                public final Object invokeSuspend(Object $result) {

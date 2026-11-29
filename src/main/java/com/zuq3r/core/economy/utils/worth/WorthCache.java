@@ -81,7 +81,7 @@ public final class WorthCache {
                      Intrinsics.checkNotNull(configKey);
                      CharSequence var48 = (CharSequence)configKey;
                      String baseKey = new String[]{":"};
-                     List parts = StringsKt.split$default(var48, baseKey, false, 0, 6, (Object)null);
+                     List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var48, baseKey, false, 0, 6, (Object)null);
                      String var49 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
                      Intrinsics.checkNotNullExpressionValue(var49, "toUpperCase(...)");
                      baseKey = var49;
@@ -132,7 +132,7 @@ public final class WorthCache {
 
                            PotionType potionType = level;
                            var51 = Utilities.INSTANCE.formatItemName(baseKey);
-                           String var10001 = StringsKt.replace$default(level.name(), "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
+                           String var10001 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(level.name(), "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
                            Intrinsics.checkNotNullExpressionValue(var10001, "toLowerCase(...)");
                            String var38 = var10001;
                            if (((CharSequence)var38).length() > 0) {

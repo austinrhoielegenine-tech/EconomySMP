@@ -52,7 +52,7 @@ public final class BillfordMenu extends Menu {
       if (selectedSection != null) {
          for(String key : selectedSection.getKeys(false)) {
             Intrinsics.checkNotNull(key);
-            if (StringsKt.startsWith$default(key, "ITEM_", false, 2, (Object)null)) {
+            if (com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(key, "ITEM_", false, 2, (Object)null)) {
                int slot = selectedSection.getInt(key + ".SLOT");
                String var10000 = selectedSection.getString(key + ".MATERIAL");
                if (var10000 == null) {

@@ -84,7 +84,7 @@ public final class ConfirmTradeButton extends Button {
 
          for(String key : selectedSection.getKeys(false)) {
             Intrinsics.checkNotNull(key);
-            if (StringsKt.startsWith$default(key, "ITEM_", false, 2, (Object)null)) {
+            if (com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(key, "ITEM_", false, 2, (Object)null)) {
                String var40 = selectedSection.getString(key + ".MATERIAL");
                if (var40 == null) {
                   var40 = "AIR";
@@ -160,13 +160,13 @@ public final class ConfirmTradeButton extends Button {
             if (remainingReward != null && remainingReward.length() != 0) {
                String var10002 = player.getName();
                Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-               String formattedCommand = StringsKt.replace$default(rewardCommand, "{player}", var10002, false, 4, (Object)null);
+               String formattedCommand = com.zuq3r.core.economy.utils.KtDefaults.replace$default(rewardCommand, "{player}", var10002, false, 4, (Object)null);
                this.getPlugin().getFoliaScheduler().global().run(ConfirmTradeButton::clicked$lambda$1);
             }
 
             for(String key : selectedSection.getKeys(false)) {
                Intrinsics.checkNotNull(key);
-               if (StringsKt.startsWith$default(key, "ITEM_", false, 2, (Object)null)) {
+               if (com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(key, "ITEM_", false, 2, (Object)null)) {
                   String var46 = selectedSection.getString(key + ".MATERIAL");
                   if (var46 == null) {
                      var46 = "AIR";

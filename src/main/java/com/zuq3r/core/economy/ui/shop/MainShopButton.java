@@ -90,7 +90,7 @@ public final class MainShopButton extends Button {
       for(Object item$iv$iv : var16) {
          String it = (String)item$iv$iv;
          int var14 = 0;
-         destination$iv$iv.add(StringsKt.replace$default(StringsKt.replace$default(it, "{price}", formattedPrice, false, 4, (Object)null), "${price}", formattedPrice, false, 4, (Object)null));
+         destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{price}", formattedPrice, false, 4, (Object)null), "${price}", formattedPrice, false, 4, (Object)null));
       }
 
       List priceLore = (List)destination$iv$iv;
@@ -107,7 +107,7 @@ public final class MainShopButton extends Button {
          int var14 = 0;
          CharSequence var10000 = (CharSequence)enchantmentEntry;
          String enchantmentName = new String[]{":"};
-         List parts = StringsKt.split$default(var10000, enchantmentName, false, 0, 6, (Object)null);
+         List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var10000, enchantmentName, false, 0, 6, (Object)null);
          if (parts.size() == 2) {
             String var45 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
             Intrinsics.checkNotNullExpressionValue(var45, "toUpperCase(...)");
@@ -155,7 +155,7 @@ public final class MainShopButton extends Button {
                int var41 = 0;
                CharSequence var48 = (CharSequence)effectEntry;
                String[] it = new String[]{":"};
-               List parts = StringsKt.split$default(var48, it, false, 0, 6, (Object)null);
+               List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var48, it, false, 0, 6, (Object)null);
                if (parts.size() >= 3) {
                   String var49 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
                   Intrinsics.checkNotNullExpressionValue(var49, "toUpperCase(...)");

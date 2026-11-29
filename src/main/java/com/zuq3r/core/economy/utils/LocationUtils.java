@@ -48,7 +48,7 @@ public final class LocationUtils {
       Intrinsics.checkNotNullParameter(location, "location");
       CharSequence var10000 = (CharSequence)location;
       String[] var3 = new String[]{","};
-      List parts = StringsKt.split$default(var10000, var3, false, 0, 6, (Object)null);
+      List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var10000, var3, false, 0, 6, (Object)null);
       if (parts.size() == 6) {
          World var13 = Bukkit.getWorld((String)parts.get(5));
          if (var13 == null) {

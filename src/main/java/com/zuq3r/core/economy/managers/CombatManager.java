@@ -172,7 +172,7 @@ public final class CombatManager {
             label20: {
                String var9 = this$0.getPlugin().getMainConfig().getConfig().getString("COMBAT-MANAGER.ACTION-BAR");
                if (var9 != null) {
-                  String var10 = StringsKt.replace$default(var9, "{time}", String.valueOf(remainingTime), false, 4, (Object)null);
+                  String var10 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var9, "{time}", String.valueOf(remainingTime), false, 4, (Object)null);
                   if (var10 != null) {
                      var10000 = var10;
                      break label20;

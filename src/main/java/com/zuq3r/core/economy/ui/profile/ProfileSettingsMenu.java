@@ -306,7 +306,7 @@ public final class ProfileSettingsMenu extends Menu {
             var20 = section.getString("DISPLAY-NAME", "&7Undefined");
             Intrinsics.checkNotNull(var20);
             String displayName = var20;
-            String processedDisplayName = StringsKt.replace$default(Utilities.INSTANCE.processPlaceholders(player, displayName), "{status}", status, false, 4, (Object)null);
+            String processedDisplayName = com.zuq3r.core.economy.utils.KtDefaults.replace$default(Utilities.INSTANCE.processPlaceholders(player, displayName), "{status}", status, false, 4, (Object)null);
             List var22;
             if (section.isList("LORE")) {
                var22 = section.getStringList("LORE");
@@ -341,7 +341,7 @@ public final class ProfileSettingsMenu extends Menu {
                CC var24 = CC.INSTANCE;
                Utilities var10001 = Utilities.INSTANCE;
                Intrinsics.checkNotNull(line);
-               destination$iv$iv.add(var24.translate(StringsKt.replace$default(var10001.processPlaceholders(player, line), "{status}", status, false, 4, (Object)null)));
+               destination$iv$iv.add(var24.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10001.processPlaceholders(player, line), "{status}", status, false, 4, (Object)null)));
             }
 
             List lore = (List)destination$iv$iv;

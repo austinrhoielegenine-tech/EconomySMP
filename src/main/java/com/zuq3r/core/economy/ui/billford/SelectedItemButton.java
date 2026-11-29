@@ -34,11 +34,11 @@ public final class SelectedItemButton extends Button {
    @NotNull
    public ItemStack getButtonItem(@NotNull Player player) {
       Intrinsics.checkNotNullParameter(player, "player");
-      String var10000 = StringsKt.replace$default(this.material.name(), "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
+      String var10000 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(this.material.name(), "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
       Intrinsics.checkNotNullExpressionValue(var10000, "toLowerCase(...)");
       CharSequence var4 = (CharSequence)var10000;
       String[] var3 = new String[]{" "};
-      String materialName = CollectionsKt.joinToString$default((Iterable)StringsKt.split$default(var4, var3, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, SelectedItemButton::getButtonItem$lambda$0, 30, (Object)null);
+      String materialName = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var4, var3, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, SelectedItemButton::getButtonItem$lambda$0, 30, (Object)null);
       return (new ItemBuilder(this.material)).amount(this.quantity).name("&f" + materialName).build();
    }
 

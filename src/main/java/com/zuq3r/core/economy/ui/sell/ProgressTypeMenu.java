@@ -257,14 +257,14 @@ public final class ProgressTypeMenu extends Menu {
          for(Object item$iv$iv : $this$map$iv) {
             String line = (String)item$iv$iv;
             int var18 = 0;
-            String var10000 = StringsKt.replace$default(line, "{porcentage_level}", this.buildProgressBar(percentageCompleted), false, 4, (Object)null);
+            String var10000 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "{porcentage_level}", this.buildProgressBar(percentageCompleted), false, 4, (Object)null);
             String var19 = "%.1f";
             Object[] var20 = new Object[]{LevelSystem.INSTANCE.getMultiplierForLevel(this.level)};
             String var10002 = String.format(var19, Arrays.copyOf(var20, var20.length));
             Intrinsics.checkNotNullExpressionValue(var10002, "format(...)");
-            var10000 = StringsKt.replace$default(var10000, "{next_multiplier}", "x" + var10002, false, 4, (Object)null);
+            var10000 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10000, "{next_multiplier}", "x" + var10002, false, 4, (Object)null);
             Intrinsics.checkNotNull(formattedPercentage);
-            destination$iv$iv.add(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(var10000, "{porcentage}", formattedPercentage, false, 4, (Object)null), "{current_earned}", PlayerUtils.INSTANCE.getNicestInteger(currentAmount), false, 4, (Object)null), "{next_goal}", PlayerUtils.INSTANCE.getNicestInteger(this.goalAmount), false, 4, (Object)null));
+            destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10000, "{porcentage}", formattedPercentage, false, 4, (Object)null), "{current_earned}", PlayerUtils.INSTANCE.getNicestInteger(currentAmount), false, 4, (Object)null), "{next_goal}", PlayerUtils.INSTANCE.getNicestInteger(this.goalAmount), false, 4, (Object)null));
          }
 
          List processedLore = (List)destination$iv$iv;

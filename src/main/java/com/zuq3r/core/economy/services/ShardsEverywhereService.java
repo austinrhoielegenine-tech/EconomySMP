@@ -118,10 +118,10 @@ public final class ShardsEverywhereService {
                      String var39 = perm.getPermission();
                      Intrinsics.checkNotNullExpressionValue(var39, "getPermission(...)");
                      Integer var41;
-                     if (StringsKt.startsWith$default(var39, "economy.shards.everywhere.", false, 2, (Object)null)) {
+                     if (com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(var39, "economy.shards.everywhere.", false, 2, (Object)null)) {
                         String var40 = perm.getPermission();
                         Intrinsics.checkNotNullExpressionValue(var40, "getPermission(...)");
-                        var41 = StringsKt.toIntOrNull(StringsKt.substringAfterLast$default(var40, ".", (String)null, 2, (Object)null));
+                        var41 = StringsKt.toIntOrNull(com.zuq3r.core.economy.utils.KtDefaults.substringAfterLast$default(var40, ".", (String)null, 2, (Object)null));
                      } else {
                         var41 = null;
                      }
@@ -144,7 +144,7 @@ public final class ShardsEverywhereService {
                      int increase = booster != null ? booster.getMultiplier() : this.plugin.getMainConfig().getConfig().getInt("SHARDS.BOOSTER-MULTIPLIER", 4);
                      int finalAmount = $i$f$mapNotNull ? $i$f$any * increase : $i$f$any;
                      profile.setShards(profile.getShards() + finalAmount);
-                     String message = StringsKt.replace$default(this.receivedMessage, "%amount%", String.valueOf(finalAmount), false, 4, (Object)null);
+                     String message = com.zuq3r.core.economy.utils.KtDefaults.replace$default(this.receivedMessage, "%amount%", String.valueOf(finalAmount), false, 4, (Object)null);
                      PlayerUtils var43 = PlayerUtils.INSTANCE;
                      Intrinsics.checkNotNull(player);
                      var43.sendActionBar(player, message);

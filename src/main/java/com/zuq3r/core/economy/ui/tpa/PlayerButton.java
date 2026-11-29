@@ -54,7 +54,7 @@ public final class PlayerButton extends Button {
          if (var10000 != null) {
             String var10002 = this.target.getName();
             Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-            var10000 = StringsKt.replace$default(var10000, "{player}", var10002, false, 4, (Object)null);
+            var10000 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10000, "{player}", var10002, false, 4, (Object)null);
             if (var10000 != null) {
                break label32;
             }
@@ -78,7 +78,7 @@ public final class PlayerButton extends Button {
          Intrinsics.checkNotNull(it);
          String var23 = this.target.getName();
          Intrinsics.checkNotNullExpressionValue(var23, "getName(...)");
-         destination$iv$iv.add(StringsKt.replace$default(it, "{player}", var23, false, 4, (Object)null));
+         destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{player}", var23, false, 4, (Object)null));
       }
 
       List loreList = (List)destination$iv$iv;

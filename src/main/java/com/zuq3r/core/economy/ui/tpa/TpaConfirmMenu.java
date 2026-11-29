@@ -61,7 +61,7 @@ public final class TpaConfirmMenu extends Menu {
 
       String rawTitle = var10000;
       String hereSuffix = this.isTpaHere ? "ʜᴇʀᴇ" : "";
-      return StringsKt.replace$default(rawTitle, "{here}", hereSuffix, false, 4, (Object)null);
+      return com.zuq3r.core.economy.utils.KtDefaults.replace$default(rawTitle, "{here}", hereSuffix, false, 4, (Object)null);
    }
 
    public int getSize() {

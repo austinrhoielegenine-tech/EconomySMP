@@ -76,7 +76,7 @@ public final class TeamEditMemberMenu extends Menu {
                var10002 = "Unknown";
             }
 
-            var3 = StringsKt.replace$default(var3, "{player}", var10002, false, 4, (Object)null);
+            var3 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var3, "{player}", var10002, false, 4, (Object)null);
             if (var3 != null) {
                return var3;
             }
@@ -216,7 +216,7 @@ public final class TeamEditMemberMenu extends Menu {
                var10002 = "Unknown";
             }
 
-            destination$iv$iv.add(StringsKt.replace$default(StringsKt.replace$default(line, "{player}", var10002, false, 4, (Object)null), "{state}", permission ? onState : offState, false, 4, (Object)null));
+            destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "{player}", var10002, false, 4, (Object)null), "{state}", permission ? onState : offState, false, 4, (Object)null));
          }
 
          var31 = (List)destination$iv$iv;
@@ -230,7 +230,7 @@ public final class TeamEditMemberMenu extends Menu {
          var10004 = "Unknown";
       }
 
-      var32 = new TeamEditButton(StringsKt.replace$default(title, "{player}", var10004, false, 4, (Object)null), lore, material, false, TeamEditMemberMenu::addPermissionButton$lambda$1, 8, (DefaultConstructorMarker)null);
+      var32 = new TeamEditButton(com.zuq3r.core.economy.utils.KtDefaults.replace$default(title, "{player}", var10004, false, 4, (Object)null), lore, material, false, TeamEditMemberMenu::addPermissionButton$lambda$1, 8, (DefaultConstructorMarker)null);
       TeamEditButton $this$mapTo$iv$iv = var32;
       buttons.put(var27, $this$mapTo$iv$iv);
    }
@@ -253,7 +253,7 @@ public final class TeamEditMemberMenu extends Menu {
                   var10002 = "Unknown";
                }
 
-               var22 = StringsKt.replace$default(var21, "{player}", var10002, false, 4, (Object)null);
+               var22 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var21, "{player}", var10002, false, 4, (Object)null);
                if (var22 != null) {
                   break label63;
                }
@@ -284,7 +284,7 @@ public final class TeamEditMemberMenu extends Menu {
                var24 = "Unknown";
             }
 
-            destination$iv$iv.add(StringsKt.replace$default(it, "{player}", var24, false, 4, (Object)null));
+            destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{player}", var24, false, 4, (Object)null));
          }
 
          var23 = (List)destination$iv$iv;
@@ -381,7 +381,7 @@ public final class TeamEditMemberMenu extends Menu {
             return var10000;
       }
 
-      var10000 = "&#6BF18D" + StringsKt.replace$default(configKey, "-BUTTON", "", false, 4, (Object)null);
+      var10000 = "&#6BF18D" + com.zuq3r.core.economy.utils.KtDefaults.replace$default(configKey, "-BUTTON", "", false, 4, (Object)null);
       return var10000;
    }
 
@@ -445,7 +445,7 @@ public final class TeamEditMemberMenu extends Menu {
          $team.addPermission(var4, $teamPermission);
       }
 
-      BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {

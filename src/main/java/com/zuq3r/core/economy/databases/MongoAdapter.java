@@ -625,7 +625,7 @@ public final class MongoAdapter implements DatabaseAdapter {
    private final Object getNestedValue(Document document, String path) {
       CharSequence var10000 = (CharSequence)path;
       char[] var4 = new char[]{'.'};
-      List keys = StringsKt.split$default(var10000, var4, false, 0, 6, (Object)null);
+      List keys = com.zuq3r.core.economy.utils.KtDefaults.split$default(var10000, var4, false, 0, 6, (Object)null);
       Object current = document;
 
       for(String key : keys) {

@@ -72,7 +72,7 @@ public final class BountyListener implements Listener {
                Intrinsics.checkNotNullExpressionValue(var7, "getName(...)");
                String currentWorld = var7;
                if (!excludedWorlds.contains(currentWorld)) {
-                  BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+                  com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                      Object L$0;
                      int label;
 
@@ -151,11 +151,11 @@ public final class BountyListener implements Listener {
                                     String var5 = BountyListener.this.getPlugin().getMessagesConfig().getConfig().getString("BOUNTY.CLAIM-SUCCESS");
                                     if (var5 != null) {
                                        PlayerUtils var27 = PlayerUtils.INSTANCE;
-                                       String var17 = StringsKt.replace$default(var5, "{amount}", "$" + var27.getNicestInteger(bounty.getPrice()), false, 4, (Object)null);
+                                       String var17 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var5, "{amount}", "$" + var27.getNicestInteger(bounty.getPrice()), false, 4, (Object)null);
                                        if (var17 != null) {
                                           String var28 = player.getName();
                                           Intrinsics.checkNotNullExpressionValue(var28, "getName(...)");
-                                          var21 = StringsKt.replace$default(var17, "{player}", var28, false, 4, (Object)null);
+                                          var21 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var17, "{player}", var28, false, 4, (Object)null);
                                           break label41;
                                        }
                                     }

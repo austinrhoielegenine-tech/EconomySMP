@@ -60,7 +60,7 @@ public final class CancelShopButton extends Button {
    public void clicked(@NotNull Player player, int slot, @NotNull ClickType clickType, int hotbarSlot) {
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(clickType, "clickType");
-      if (StringsKt.startsWith$default(this.back, "{extra-", false, 2, (Object)null) && StringsKt.endsWith$default(this.back, "-menu}", false, 2, (Object)null)) {
+      if (com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(this.back, "{extra-", false, 2, (Object)null) && com.zuq3r.core.economy.utils.KtDefaults.endsWith$default(this.back, "-menu}", false, 2, (Object)null)) {
          Integer var10000 = StringsKt.toIntOrNull(StringsKt.removeSuffix(StringsKt.removePrefix(this.back, (CharSequence)"{extra-"), (CharSequence)"-menu}"));
          int menuNumber = var10000 != null ? var10000 : 1;
          (new ExtraShopMenu(menuNumber)).openMenu(player);

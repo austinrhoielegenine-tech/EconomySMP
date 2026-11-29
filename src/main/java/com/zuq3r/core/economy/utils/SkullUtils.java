@@ -105,7 +105,7 @@ public final class SkullUtils {
             } else {
                if (!fetchingNames.contains(cacheKey)) {
                   fetchingNames.add(cacheKey);
-                  BuildersKt.launch$default(scope, (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+                  com.zuq3r.core.economy.utils.KtDefaults.launch$default(scope, (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                      int label;
 
                      public final Object invokeSuspend(Object $result) {
@@ -174,7 +174,7 @@ public final class SkullUtils {
             } else {
                if (!fetchingUuids.contains(uuid)) {
                   fetchingUuids.add(uuid);
-                  BuildersKt.launch$default(scope, (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+                  com.zuq3r.core.economy.utils.KtDefaults.launch$default(scope, (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                      int label;
 
                      public final Object invokeSuspend(Object $result) {

@@ -59,7 +59,7 @@ public final class TeamRefreshButton extends Button {
                String it = var19;
                int var9 = 0;
                var19 = config.getString("TITLE");
-               var21 = var19 != null ? StringsKt.replace$default(var19, "{team_name}", it, false, 4, (Object)null) : null;
+               var21 = var19 != null ? com.zuq3r.core.economy.utils.KtDefaults.replace$default(var19, "{team_name}", it, false, 4, (Object)null) : null;
                if (var21 != null) {
                   break label38;
                }
@@ -87,7 +87,7 @@ public final class TeamRefreshButton extends Button {
                int var12 = 0;
                String[] var13 = new String[1];
                Intrinsics.checkNotNull(line);
-               var13[0] = StringsKt.replace$default(line, "{max_members}", String.valueOf(this.getPlugin().getMainConfig().getConfig().getInt("TEAM.LIMIT-MEMBERS")), false, 4, (Object)null);
+               var13[0] = com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "{max_members}", String.valueOf(this.getPlugin().getMainConfig().getConfig().getInt("TEAM.LIMIT-MEMBERS")), false, 4, (Object)null);
                builder.addLore(var13);
             }
          }

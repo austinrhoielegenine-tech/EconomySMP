@@ -547,7 +547,7 @@ public final class DrillUtils {
             Intrinsics.checkNotNull(enchStr);
             CharSequence var55 = (CharSequence)enchStr;
             String enchName = new String[]{":"};
-            List parts = StringsKt.split$default(var55, enchName, false, 0, 6, (Object)null);
+            List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var55, enchName, false, 0, 6, (Object)null);
             if (parts.size() == 2) {
                String var56 = ((String)parts.get(0)).toUpperCase(Locale.ROOT);
                Intrinsics.checkNotNullExpressionValue(var56, "toUpperCase(...)");
@@ -647,7 +647,7 @@ public final class DrillUtils {
          String it = (String)item$iv$iv;
          int var23 = 0;
          Intrinsics.checkNotNull(it);
-         destination$iv$iv.add(StringsKt.replace$default(it, "{time}", timeString, false, 4, (Object)null));
+         destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{time}", timeString, false, 4, (Object)null));
       }
 
       List finalLore = (List)destination$iv$iv;
@@ -728,7 +728,7 @@ public final class DrillUtils {
       Regex regex = new Regex("(\\d+)([smhd])");
       String var10001 = input.toLowerCase(Locale.ROOT);
       Intrinsics.checkNotNullExpressionValue(var10001, "toLowerCase(...)");
-      Sequence matches = Regex.findAll$default(regex, (CharSequence)var10001, 0, 2, (Object)null);
+      Sequence matches = com.zuq3r.core.economy.utils.KtDefaults.findAll$default(regex, (CharSequence)var10001, 0, 2, (Object)null);
       if (!SequencesKt.any(matches)) {
          return 86400000L;
       } else {
@@ -908,7 +908,7 @@ public final class DrillUtils {
                            String var32 = var31.stripColor(it).toLowerCase(Locale.ROOT);
                            Intrinsics.checkNotNullExpressionValue(var32, "toLowerCase(...)");
                            String stripped = var32;
-                           if (StringsKt.contains$default((CharSequence)stripped, (CharSequence)"self destruct", false, 2, (Object)null) || StringsKt.contains$default((CharSequence)stripped, (CharSequence)"tự hủy", false, 2, (Object)null) || StringsKt.contains$default((CharSequence)stripped, (CharSequence)"destrucción", false, 2, (Object)null)) {
+                           if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)stripped, (CharSequence)"self destruct", false, 2, (Object)null) || com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)stripped, (CharSequence)"tự hủy", false, 2, (Object)null) || com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)stripped, (CharSequence)"destrucción", false, 2, (Object)null)) {
                               var33 = index$iv;
                               break;
                            }
@@ -938,7 +938,7 @@ public final class DrillUtils {
 
    private final String getFirstColorCode(String input) {
       Regex regex = new Regex("§[0-9a-fk-orA-FK-OR]|§x(§[A-Fa-f0-9]){6}");
-      MatchResult var10000 = Regex.find$default(regex, (CharSequence)input, 0, 2, (Object)null);
+      MatchResult var10000 = com.zuq3r.core.economy.utils.KtDefaults.find$default(regex, (CharSequence)input, 0, 2, (Object)null);
       String var3;
       if (var10000 != null) {
          var3 = var10000.getValue();

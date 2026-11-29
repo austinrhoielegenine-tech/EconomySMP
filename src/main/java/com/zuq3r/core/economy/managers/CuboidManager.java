@@ -59,7 +59,7 @@ public final class CuboidManager {
       Intrinsics.checkNotNullParameter(pos2, "pos2");
       final Cuboid cuboid = new Cuboid(name, LocationUtils.INSTANCE.toLocationString(pos1), LocationUtils.INSTANCE.toLocationString(pos2));
       this.cuboids.put(cuboid.getName(), cuboid);
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -104,7 +104,7 @@ public final class CuboidManager {
       if (var10000 != null) {
          final Cuboid cuboid = var10000;
          int var3 = 0;
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {

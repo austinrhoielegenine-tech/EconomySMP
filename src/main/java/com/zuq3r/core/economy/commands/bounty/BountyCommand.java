@@ -72,7 +72,7 @@ public final class BountyCommand {
             int var10 = 0;
             String key = (String)((Pair)element$iv).component1();
             String value = (String)((Pair)element$iv).component2();
-            var13 = StringsKt.replace$default(var13, key, value, false, 4, (Object)null);
+            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key, value, false, 4, (Object)null);
          }
 
          return CC.INSTANCE.translate(var13);

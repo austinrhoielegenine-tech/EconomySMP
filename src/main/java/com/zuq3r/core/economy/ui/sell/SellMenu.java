@@ -169,7 +169,7 @@ public final class SellMenu extends Menu {
 
    private final void processSellReward(final Player player, final double totalWorth) {
       final String formattedWorth = PlayerUtils.INSTANCE.getNicestInteger(totalWorth);
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -213,7 +213,7 @@ public final class SellMenu extends Menu {
             label12: {
                String var5 = this$0.getPlugin().getMainConfig().getConfig().getString("SETTINGS.SELL-MESSAGE");
                if (var5 != null) {
-                  String var6 = StringsKt.replace$default(var5, "%price%", $formattedWorth, false, 4, (Object)null);
+                  String var6 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var5, "%price%", $formattedWorth, false, 4, (Object)null);
                   if (var6 != null) {
                      var10000 = var6;
                      break label12;
@@ -258,7 +258,7 @@ public final class SellMenu extends Menu {
             DebugUtils var7 = DebugUtils.INSTANCE;
             String var8 = $player.getName();
             var7.logDebug("SELL", "Player " + var8 + " (" + $player.getUniqueId() + ") attempted to sell, but total worth was 0");
-            BuildersKt.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+            com.zuq3r.core.economy.utils.KtDefaults.launch$default(this$0.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                Object L$0;
                Object L$1;
                int I$0;

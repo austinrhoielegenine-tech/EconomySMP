@@ -45,9 +45,9 @@ public final class CommandListener implements Listener {
             Intrinsics.checkNotNullExpressionValue(var7, "getMessage(...)");
             CharSequence var8 = (CharSequence)var7;
             String[] var4 = new String[]{" "};
-            var8 = (CharSequence)StringsKt.split$default(var8, var4, false, 0, 6, (Object)null).get(0);
+            var8 = (CharSequence)com.zuq3r.core.economy.utils.KtDefaults.split$default(var8, var4, false, 0, 6, (Object)null).get(0);
             var4 = new String[]{":"};
-            String command = (String)StringsKt.split$default(var8, var4, false, 0, 6, (Object)null).get(0);
+            String command = (String)com.zuq3r.core.economy.utils.KtDefaults.split$default(var8, var4, false, 0, 6, (Object)null).get(0);
             List var10 = this.getPlugin().getMainConfig().getConfig().getStringList("COMBAT-MANAGER.BLOCK-COMMANDS");
             Intrinsics.checkNotNullExpressionValue(var10, "getStringList(...)");
             List blockedCommands = var10;

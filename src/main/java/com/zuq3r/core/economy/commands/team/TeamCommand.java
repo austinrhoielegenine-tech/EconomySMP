@@ -87,7 +87,7 @@ public final class TeamCommand {
             int var10 = 0;
             String key = (String)((Pair)element$iv).component1();
             String value = (String)((Pair)element$iv).component2();
-            var13 = StringsKt.replace$default(var13, key, value, false, 4, (Object)null);
+            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key, value, false, 4, (Object)null);
          }
 
          return CC.INSTANCE.translate(var13);
@@ -193,7 +193,7 @@ public final class TeamCommand {
                   Intrinsics.checkNotNullExpressionValue(var25, "toString(...)");
                   CharSequence var26 = (CharSequence)var25;
                   String[] var15 = new String[]{"-"};
-                  String var27 = (String)StringsKt.split$default(var26, var15, false, 0, 6, (Object)null).get(0);
+                  String var27 = (String)com.zuq3r.core.economy.utils.KtDefaults.split$default(var26, var15, false, 0, 6, (Object)null).get(0);
                   UUID var10003 = player.getUniqueId();
                   Intrinsics.checkNotNullExpressionValue(var10003, "getUniqueId(...)");
                   var24.createTeam(var27, teamName, var10003, TimeUtils.INSTANCE.nowDate());

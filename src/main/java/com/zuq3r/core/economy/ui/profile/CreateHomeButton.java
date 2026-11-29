@@ -184,7 +184,7 @@ public final class CreateHomeButton extends Button {
                      Intrinsics.checkNotNullExpressionValue(var15, "toLowerCase(...)");
                      String name = var15;
                      boolean var17;
-                     if (!StringsKt.contains$default((CharSequence)name, (CharSequence)"afk", false, 2, (Object)null) && !StringsKt.contains$default((CharSequence)name, (CharSequence)"spawn", false, 2, (Object)null) && !StringsKt.contains$default((CharSequence)name, (CharSequence)"rtp", false, 2, (Object)null)) {
+                     if (!com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)name, (CharSequence)"afk", false, 2, (Object)null) && !com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)name, (CharSequence)"spawn", false, 2, (Object)null) && !com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)name, (CharSequence)"rtp", false, 2, (Object)null)) {
                         var17 = false;
                      } else {
                         CuboidUtils var16 = this.getPlugin().getManagerHandler().getCuboidManager().getCuboidArea(cuboid);

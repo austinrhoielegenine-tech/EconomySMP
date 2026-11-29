@@ -140,7 +140,7 @@ public final class ProfileHomes {
       if (((CharSequence)raw).length() == 0) {
          return "";
       } else {
-         return StringsKt.contains$default((CharSequence)raw, (CharSequence)"|", false, 2, (Object)null) ? StringsKt.substringAfter$default(raw, "|", (String)null, 2, (Object)null) : "";
+         return com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)raw, (CharSequence)"|", false, 2, (Object)null) ? com.zuq3r.core.economy.utils.KtDefaults.substringAfter$default(raw, "|", (String)null, 2, (Object)null) : "";
       }
    }
 
@@ -148,7 +148,7 @@ public final class ProfileHomes {
       Intrinsics.checkNotNullParameter(name, "name");
       String raw = this.getRawHome(id);
       if (((CharSequence)raw).length() != 0) {
-         String coords = StringsKt.contains$default((CharSequence)raw, (CharSequence)"|", false, 2, (Object)null) ? StringsKt.substringBefore$default(raw, "|", (String)null, 2, (Object)null) : raw;
+         String coords = com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)raw, (CharSequence)"|", false, 2, (Object)null) ? com.zuq3r.core.economy.utils.KtDefaults.substringBefore$default(raw, "|", (String)null, 2, (Object)null) : raw;
          String newValue = coords + "|" + name;
          this.setRawHome(id, newValue);
       }
@@ -157,7 +157,7 @@ public final class ProfileHomes {
    @NotNull
    public final String getHomeCoords(int id) {
       String raw = this.getRawHome(id);
-      return StringsKt.contains$default((CharSequence)raw, (CharSequence)"|", false, 2, (Object)null) ? StringsKt.substringBefore$default(raw, "|", (String)null, 2, (Object)null) : raw;
+      return com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)raw, (CharSequence)"|", false, 2, (Object)null) ? com.zuq3r.core.economy.utils.KtDefaults.substringBefore$default(raw, "|", (String)null, 2, (Object)null) : raw;
    }
 
    private final String getRawHome(int id) {

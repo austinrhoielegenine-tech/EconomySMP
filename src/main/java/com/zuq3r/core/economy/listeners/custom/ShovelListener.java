@@ -210,7 +210,7 @@ public final class ShovelListener implements Listener {
                   String it = (String)item$iv;
                   int var11 = 0;
                   Intrinsics.checkNotNull(it);
-                  if (StringsKt.contains$default((CharSequence)it, (CharSequence)"Uses:", false, 2, (Object)null)) {
+                  if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)it, (CharSequence)"Uses:", false, 2, (Object)null)) {
                      var20 = index$iv;
                      break;
                   }
@@ -228,8 +228,8 @@ public final class ShovelListener implements Listener {
                CharSequence var13 = (CharSequence)usesLine;
                Regex var15 = new Regex("&#[A-Fa-f0-9]{6}");
                String var17 = "";
-               String cleanLine = StringsKt.replace$default(var15.replace(var13, var17), "§[0-9a-fk-or]", "", false, 4, (Object)null);
-               MatchResult var21 = Regex.find$default(new Regex("\\d+"), (CharSequence)cleanLine, 0, 2, (Object)null);
+               String cleanLine = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var15.replace(var13, var17), "§[0-9a-fk-or]", "", false, 4, (Object)null);
+               MatchResult var21 = com.zuq3r.core.economy.utils.KtDefaults.find$default(new Regex("\\d+"), (CharSequence)cleanLine, 0, 2, (Object)null);
                if (var21 != null) {
                   String var22 = var21.getValue();
                   if (var22 != null) {

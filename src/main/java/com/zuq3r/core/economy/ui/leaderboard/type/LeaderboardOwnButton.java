@@ -145,7 +145,7 @@ final class LeaderboardOwnButton extends Button {
                if (var23 != null) {
                   String var10002 = player.getName();
                   Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-                  var24 = StringsKt.replace$default(var23, "{player}", var10002, false, 4, (Object)null);
+                  var24 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var23, "{player}", var10002, false, 4, (Object)null);
                   if (var24 != null) {
                      break label76;
                   }
@@ -174,7 +174,7 @@ final class LeaderboardOwnButton extends Button {
          }
 
          String loreFormat = var25;
-         String lore = StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(loreFormat, "{value}", value, false, 4, (Object)null), "{position}", positionText, false, 4, (Object)null), "{type}", displayType, false, 4, (Object)null);
+         String lore = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(loreFormat, "{value}", value, false, 4, (Object)null), "{position}", positionText, false, 4, (Object)null), "{type}", displayType, false, 4, (Object)null);
          ItemBuilder var27 = (new ItemBuilder(Material.PLAYER_HEAD)).name(displayName);
          String[] var19 = new String[]{lore};
          return var27.lore(var19).owner(player).data(3).build();

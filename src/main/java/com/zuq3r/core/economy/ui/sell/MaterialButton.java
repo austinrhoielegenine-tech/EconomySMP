@@ -59,7 +59,7 @@ public final class MaterialButton extends Button {
          String it = (String)item$iv$iv;
          int var12 = 0;
          Intrinsics.checkNotNull(it);
-         destination$iv$iv.add(StringsKt.replace$default(StringsKt.replace$default(it, "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null), "{amount}", String.valueOf(this.amount), false, 4, (Object)null));
+         destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{price}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null), "{amount}", String.valueOf(this.amount), false, 4, (Object)null));
       }
 
       List lore = (List)destination$iv$iv;

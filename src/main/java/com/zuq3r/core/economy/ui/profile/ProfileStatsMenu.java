@@ -57,7 +57,7 @@ public final class ProfileStatsMenu extends Menu {
          Intrinsics.checkNotNullParameter(player, "player");
          String var3 = this.config.getString("STATS-MENU.TITLE", "&8{username} ѕᴛᴀᴛѕ");
          if (var3 != null) {
-            String var4 = StringsKt.replace$default(var3, "{username}", this.profile.getUsername(), false, 4, (Object)null);
+            String var4 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var3, "{username}", this.profile.getUsername(), false, 4, (Object)null);
             if (var4 != null) {
                var10000 = var4;
                break label12;
@@ -157,7 +157,7 @@ public final class ProfileStatsMenu extends Menu {
             var10000 = section.getString("DISPLAY-NAME", "&7Undefined");
             Intrinsics.checkNotNull(var10000);
             String displayName = var10000;
-            String processedDisplayName = StringsKt.replace$default(Utilities.INSTANCE.processPlaceholders(player, displayName), "{value}", value, false, 4, (Object)null);
+            String processedDisplayName = com.zuq3r.core.economy.utils.KtDefaults.replace$default(Utilities.INSTANCE.processPlaceholders(player, displayName), "{value}", value, false, 4, (Object)null);
             List var28 = section.getStringList("LORE");
             Intrinsics.checkNotNullExpressionValue(var28, "getStringList(...)");
             Iterable $this$map$iv = (Iterable)var28;
@@ -170,7 +170,7 @@ public final class ProfileStatsMenu extends Menu {
                int var14 = 0;
                Utilities var29 = Utilities.INSTANCE;
                Intrinsics.checkNotNull(line);
-               destination$iv$iv.add(StringsKt.replace$default(var29.processPlaceholders(player, line), "{value}", value, false, 4, (Object)null));
+               destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var29.processPlaceholders(player, line), "{value}", value, false, 4, (Object)null));
             }
 
             List lore = (List)destination$iv$iv;

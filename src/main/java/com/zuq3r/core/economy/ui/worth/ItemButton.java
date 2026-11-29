@@ -98,7 +98,7 @@ public final class ItemButton extends Button {
       }
 
       String format = var10000;
-      String loreLine = StringsKt.replace$default(StringsKt.replace$default(format, "{item}", this$0.cachedName, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this$0.price), false, 4, (Object)null);
+      String loreLine = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(format, "{item}", this$0.cachedName, false, 4, (Object)null), "{price}", PlayerUtils.INSTANCE.getNicestInteger(this$0.price), false, 4, (Object)null);
       ItemBuilder var20 = (new ItemBuilder(this$0.material)).name("&f" + this$0.cachedName);
       String[] var4 = new String[]{loreLine};
       ItemBuilder builder = var20.lore(var4);

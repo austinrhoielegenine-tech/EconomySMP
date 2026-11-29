@@ -42,7 +42,7 @@ public final class ConfirmKickMemberMenu extends Menu {
          var10003 = "Unknown";
       }
 
-      return var10000.translate(StringsKt.replace$default(var10001, "{player}", var10003, false, 4, (Object)null));
+      return var10000.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10001, "{player}", var10003, false, 4, (Object)null));
    }
 
    @NotNull

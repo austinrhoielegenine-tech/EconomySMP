@@ -40,12 +40,12 @@ import com.zuq3r.core.economy.utils.Utilities;
 public final class AxeTreeChopperListener implements Listener {
    private final boolean isLog(Material material) {
       String name = material.name();
-      return StringsKt.endsWith$default(name, "_LOG", false, 2, (Object)null) || StringsKt.endsWith$default(name, "_WOOD", false, 2, (Object)null) || StringsKt.endsWith$default(name, "_STEM", false, 2, (Object)null) || StringsKt.endsWith$default(name, "_HYPHAE", false, 2, (Object)null);
+      return com.zuq3r.core.economy.utils.KtDefaults.endsWith$default(name, "_LOG", false, 2, (Object)null) || com.zuq3r.core.economy.utils.KtDefaults.endsWith$default(name, "_WOOD", false, 2, (Object)null) || com.zuq3r.core.economy.utils.KtDefaults.endsWith$default(name, "_STEM", false, 2, (Object)null) || com.zuq3r.core.economy.utils.KtDefaults.endsWith$default(name, "_HYPHAE", false, 2, (Object)null);
    }
 
    private final boolean isLeaf(Material material) {
       String name = material.name();
-      return StringsKt.endsWith$default(name, "_LEAVES", false, 2, (Object)null) || material == Material.NETHER_WART_BLOCK || material == Material.WARPED_WART_BLOCK || material == Material.MANGROVE_ROOTS || material == Material.MUDDY_MANGROVE_ROOTS || material == Material.SHROOMLIGHT;
+      return com.zuq3r.core.economy.utils.KtDefaults.endsWith$default(name, "_LEAVES", false, 2, (Object)null) || material == Material.NETHER_WART_BLOCK || material == Material.WARPED_WART_BLOCK || material == Material.MANGROVE_ROOTS || material == Material.MUDDY_MANGROVE_ROOTS || material == Material.SHROOMLIGHT;
    }
 
    @EventHandler(
@@ -189,7 +189,7 @@ public final class AxeTreeChopperListener implements Listener {
                   String it = (String)item$iv;
                   int var11 = 0;
                   Intrinsics.checkNotNull(it);
-                  if (StringsKt.contains$default((CharSequence)it, (CharSequence)"Uses:", false, 2, (Object)null)) {
+                  if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)it, (CharSequence)"Uses:", false, 2, (Object)null)) {
                      var20 = index$iv;
                      break;
                   }
@@ -207,8 +207,8 @@ public final class AxeTreeChopperListener implements Listener {
                CharSequence var13 = (CharSequence)usesLine;
                Regex var15 = new Regex("&#[A-Fa-f0-9]{6}");
                String var17 = "";
-               String cleanLine = StringsKt.replace$default(var15.replace(var13, var17), "§[0-9a-fk-or]", "", false, 4, (Object)null);
-               MatchResult var21 = Regex.find$default(new Regex("\\d+"), (CharSequence)cleanLine, 0, 2, (Object)null);
+               String cleanLine = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var15.replace(var13, var17), "§[0-9a-fk-or]", "", false, 4, (Object)null);
+               MatchResult var21 = com.zuq3r.core.economy.utils.KtDefaults.find$default(new Regex("\\d+"), (CharSequence)cleanLine, 0, 2, (Object)null);
                if (var21 != null) {
                   String var22 = var21.getValue();
                   if (var22 != null) {

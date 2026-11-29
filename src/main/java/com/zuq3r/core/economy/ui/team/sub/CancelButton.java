@@ -55,7 +55,7 @@ public final class CancelButton extends Button {
          var10004 = "Unknown";
       }
 
-      var14 = var14.name(var10001.translate(StringsKt.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
+      var14 = var14.name(var10001.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
       List var17 = section.getStringList("LORE");
       Intrinsics.checkNotNullExpressionValue(var17, "getStringList(...)");
       Iterable $this$map$iv = (Iterable)var17;
@@ -74,7 +74,7 @@ public final class CancelButton extends Button {
             var10003 = "Unknown";
          }
 
-         destination$iv$iv.add(var16.translate(StringsKt.replace$default(it, "{player}", var10003, false, 4, (Object)null)));
+         destination$iv$iv.add(var16.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{player}", var10003, false, 4, (Object)null)));
       }
 
       return var12.lore((List)destination$iv$iv).build();

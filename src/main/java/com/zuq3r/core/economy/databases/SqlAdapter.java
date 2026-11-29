@@ -70,7 +70,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    @NotNull
    private final Gson gson;
    @NotNull
-   private static final Mutex dbLock = MutexKt.Mutex$default(false, 1, (Object)null);
+   private static final Mutex dbLock = com.zuq3r.core.economy.utils.KtDefaults.Mutex$default(false, 1, (Object)null);
 
    public SqlAdapter(@NotNull SqlHandler sql) {
       Intrinsics.checkNotNullParameter(sql, "sql");
@@ -80,20 +80,16 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    private final String placeholders(int n) {
-      return CollectionsKt.joinToString$default((Iterable)(new IntRange(1, n)), (CharSequence)",", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, SqlAdapter::placeholders$lambda$0, 30, (Object)null);
+      return com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)(new IntRange(1, n)), (CharSequence)",", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, SqlAdapter::placeholders$lambda$0, 30, (Object)null);
    }
 
    @Nullable
    public Object loadProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
-      label212: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label212;
-            }
+      class $Cont1_10219 extends ContinuationImpl {
+         $Cont1_10219(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -108,7 +104,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.loadProfile((UUID)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont1_10219 $continuation;
+      if ($completion instanceof $Cont1_10219 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont1_10219((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -261,15 +264,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object loadStatsOnly(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
-      label212: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label212;
-            }
+      class $Cont2_90426 extends ContinuationImpl {
+         $Cont2_90426(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -284,7 +283,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.loadStatsOnly((UUID)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont2_90426 $continuation;
+      if ($completion instanceof $Cont2_90426 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont2_90426((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -452,15 +458,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object playerExistsByUsername(@NotNull final String username, @NotNull Continuation<? super UUID> $completion) {
-      label212: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label212;
-            }
+      class $Cont3_88603 extends ContinuationImpl {
+         $Cont3_88603(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -475,7 +477,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.playerExistsByUsername((String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont3_88603 $continuation;
+      if ($completion instanceof $Cont3_88603 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont3_88603((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -614,15 +623,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveProfile(@NotNull final Profile profile, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont4_5765 extends ContinuationImpl {
+         $Cont4_5765(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -637,7 +642,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.saveProfile((Profile)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont4_5765 $continuation;
+      if ($completion instanceof $Cont4_5765 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont4_5765((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -854,15 +866,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont5_11022 extends ContinuationImpl {
+         $Cont5_11022(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -877,7 +885,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.deleteProfile((UUID)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont5_11022 $continuation;
+      if ($completion instanceof $Cont5_11022 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont5_11022((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -1029,15 +1044,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object getLeaderboard(@NotNull final String field, final int limit, @NotNull Continuation<? super List<LeaderboardEntry>> $completion) {
-      label212: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label212;
-            }
+      class $Cont6_41730 extends ContinuationImpl {
+         $Cont6_41730(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -1053,7 +1064,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.getLeaderboard((String)null, 0, (Continuation)this);
             }
-         };
+               }
+
+      $Cont6_41730 $continuation;
+      if ($completion instanceof $Cont6_41730 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont6_41730((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -1216,15 +1234,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object getRank(@NotNull final UUID uuid, @NotNull final String field, @NotNull Continuation<? super Integer> $completion) {
-      label212: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label212;
-            }
+      class $Cont7_36320 extends ContinuationImpl {
+         $Cont7_36320(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             Object L$2;
@@ -1240,7 +1254,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.getRank((UUID)null, (String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont7_36320 $continuation;
+      if ($completion instanceof $Cont7_36320 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont7_36320((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -1554,15 +1575,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveTeam(@NotNull final Team team, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont8_81375 extends ContinuationImpl {
+         $Cont8_81375(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -1577,7 +1594,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.saveTeam((Team)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont8_81375 $continuation;
+      if ($completion instanceof $Cont8_81375 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont8_81375((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -1826,15 +1850,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteTeam(@NotNull final String id, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont9_20608 extends ContinuationImpl {
+         $Cont9_20608(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -1849,7 +1869,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.deleteTeam((String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont9_20608 $continuation;
+      if ($completion instanceof $Cont9_20608 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont9_20608((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -2067,15 +2094,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveWarp(@NotNull final Warp warp, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont10_54665 extends ContinuationImpl {
+         $Cont10_54665(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -2090,7 +2113,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.saveWarp((Warp)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont10_54665 $continuation;
+      if ($completion instanceof $Cont10_54665 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont10_54665((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -2230,15 +2260,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteWarp(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont11_37227 extends ContinuationImpl {
+         $Cont11_37227(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -2253,7 +2279,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.deleteWarp((String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont11_37227 $continuation;
+      if ($completion instanceof $Cont11_37227 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont11_37227((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -2480,15 +2513,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveBounty(@NotNull final Bounty bounty, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont12_76829 extends ContinuationImpl {
+         $Cont12_76829(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -2503,7 +2532,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.saveBounty((Bounty)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont12_76829 $continuation;
+      if ($completion instanceof $Cont12_76829 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont12_76829((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -2644,15 +2680,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteBounty(@NotNull final String id, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont13_22668 extends ContinuationImpl {
+         $Cont13_22668(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -2667,7 +2699,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.deleteBounty((String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont13_22668 $continuation;
+      if ($completion instanceof $Cont13_22668 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont13_22668((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -2887,15 +2926,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveCuboid(@NotNull final Cuboid cuboid, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont14_35083 extends ContinuationImpl {
+         $Cont14_35083(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -2910,7 +2945,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.saveCuboid((Cuboid)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont14_35083 $continuation;
+      if ($completion instanceof $Cont14_35083 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont14_35083((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -3051,15 +3093,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteCuboid(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont15_61430 extends ContinuationImpl {
+         $Cont15_61430(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -3074,7 +3112,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.deleteCuboid((String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont15_61430 $continuation;
+      if ($completion instanceof $Cont15_61430 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont15_61430((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -3294,15 +3339,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object saveBooster(@NotNull final Booster booster, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont16_47354 extends ContinuationImpl {
+         $Cont16_47354(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -3317,7 +3358,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.saveBooster((Booster)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont16_47354 $continuation;
+      if ($completion instanceof $Cont16_47354 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont16_47354((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -3504,15 +3552,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deleteBooster(@NotNull final UUID uuid, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont17_52813 extends ContinuationImpl {
+         $Cont17_52813(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -3527,7 +3571,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.deleteBooster((UUID)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont17_52813 $continuation;
+      if ($completion instanceof $Cont17_52813 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont17_52813((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -3749,15 +3800,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object savePortal(@NotNull final Portal portal, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont18_97353 extends ContinuationImpl {
+         $Cont18_97353(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -3772,7 +3819,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.savePortal((Portal)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont18_97353 $continuation;
+      if ($completion instanceof $Cont18_97353 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont18_97353((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -3914,15 +3968,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object deletePortal(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont19_92372 extends ContinuationImpl {
+         $Cont19_92372(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             int I$0;
@@ -3937,7 +3987,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.deletePortal((String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont19_92372 $continuation;
+      if ($completion instanceof $Cont19_92372 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont19_92372((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -4109,15 +4166,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeProfiles(@NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont20_43520 extends ContinuationImpl {
+         $Cont20_43520(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             int I$0;
             int I$1;
@@ -4131,7 +4184,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.wipeProfiles((Continuation)this);
             }
-         };
+               }
+
+      $Cont20_43520 $continuation;
+      if ($completion instanceof $Cont20_43520 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont20_43520((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -4276,15 +4336,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeTeams(@NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont21_55168 extends ContinuationImpl {
+         $Cont21_55168(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             int I$0;
             int I$1;
@@ -4298,7 +4354,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.wipeTeams((Continuation)this);
             }
-         };
+               }
+
+      $Cont21_55168 $continuation;
+      if ($completion instanceof $Cont21_55168 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont21_55168((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;
@@ -4429,15 +4492,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
    @Nullable
    public Object wipeBounties(@NotNull Continuation<? super Unit> $completion) {
-      label213: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label213;
-            }
+      class $Cont22_81419 extends ContinuationImpl {
+         $Cont22_81419(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             int I$0;
             int I$1;
@@ -4451,7 +4510,14 @@ public final class SqlAdapter implements DatabaseAdapter {
                this.label |= Integer.MIN_VALUE;
                return SqlAdapter.this.wipeBounties((Continuation)this);
             }
-         };
+               }
+
+      $Cont22_81419 $continuation;
+      if ($completion instanceof $Cont22_81419 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont22_81419((Continuation)$completion);
       }
 
       Mutex $this$withLock_u24default$iv;

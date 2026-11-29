@@ -53,9 +53,9 @@ public final class ConfirmBountyMenu extends Menu {
          var10000 = CC.INSTANCE;
          String var2 = this.config.getString("TITLE", "&8ᴄᴏɴꜰɪʀᴍ ʙᴏᴜɴᴛʏ");
          if (var2 != null) {
-            String var3 = StringsKt.replace$default(var2, "{player}", this.username, false, 4, (Object)null);
+            String var3 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var2, "{player}", this.username, false, 4, (Object)null);
             if (var3 != null) {
-               var10001 = StringsKt.replace$default(var3, "{amount}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null);
+               var10001 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var3, "{amount}", PlayerUtils.INSTANCE.getNicestInteger(this.price), false, 4, (Object)null);
                break label12;
             }
          }

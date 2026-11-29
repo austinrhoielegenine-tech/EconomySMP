@@ -62,7 +62,7 @@ public final class EndShopMenu extends Menu {
                String it = (String)element$iv$iv;
                int var13 = 0;
                Intrinsics.checkNotNull(it);
-               if (StringsKt.endsWith$default(it, "-ITEM", false, 2, (Object)null)) {
+               if (com.zuq3r.core.economy.utils.KtDefaults.endsWith$default(it, "-ITEM", false, 2, (Object)null)) {
                   destination$iv$iv.add(element$iv$iv);
                }
             }

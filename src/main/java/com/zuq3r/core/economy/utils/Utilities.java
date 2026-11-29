@@ -59,7 +59,7 @@ public final class Utilities {
    public final Double parseAmount(@NotNull String input) {
       Intrinsics.checkNotNullParameter(input, "input");
       Regex pattern = new Regex("^(\\d+\\.?\\d*)([KkMmBbTt])?$");
-      MatchResult var10000 = Regex.find$default(pattern, (CharSequence)input, 0, 2, (Object)null);
+      MatchResult var10000 = com.zuq3r.core.economy.utils.KtDefaults.find$default(pattern, (CharSequence)input, 0, 2, (Object)null);
       if (var10000 == null) {
          return null;
       } else {
@@ -133,9 +133,9 @@ public final class Utilities {
    @NotNull
    public final String formatItemName(@NotNull String name) {
       Intrinsics.checkNotNullParameter(name, "name");
-      CharSequence var10000 = (CharSequence)StringsKt.replace$default(name, "_", " ", false, 4, (Object)null);
+      CharSequence var10000 = (CharSequence)com.zuq3r.core.economy.utils.KtDefaults.replace$default(name, "_", " ", false, 4, (Object)null);
       String[] var2 = new String[]{" "};
-      return CollectionsKt.joinToString$default((Iterable)StringsKt.split$default(var10000, var2, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, Utilities::formatItemName$lambda$0, 30, (Object)null);
+      return com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var10000, var2, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, Utilities::formatItemName$lambda$0, 30, (Object)null);
    }
 
    public final double calculatePercentage(double current, double goal) {

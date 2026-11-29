@@ -130,7 +130,7 @@ public final class ClearLagService {
                CC var13 = CC.INSTANCE;
                String var10002 = this$0.plugin.getMessagesConfig().getConfig().getString("CLEAR-LAG.COUNTDOWN");
                Intrinsics.checkNotNull(var10002);
-               player.sendMessage(var13.translate(StringsKt.replace$default(var10002, "{seconds}", String.valueOf($seconds), false, 4, (Object)null)));
+               player.sendMessage(var13.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{seconds}", String.valueOf($seconds), false, 4, (Object)null)));
             }
          }
       }
@@ -219,7 +219,7 @@ public final class ClearLagService {
                CC var13 = CC.INSTANCE;
                String var10002 = this$0.plugin.getMessagesConfig().getConfig().getString("CLEAR-LAG.SUCCESS");
                Intrinsics.checkNotNull(var10002);
-               player.sendMessage(var13.translate(StringsKt.replace$default(var10002, "{total}", String.valueOf($totalEntities.element), false, 4, (Object)null)));
+               player.sendMessage(var13.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{total}", String.valueOf($totalEntities.element), false, 4, (Object)null)));
             }
          }
       }

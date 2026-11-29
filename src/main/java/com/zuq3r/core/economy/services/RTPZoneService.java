@@ -156,9 +156,9 @@ public final class RTPZoneService {
                   Intrinsics.checkNotNullExpressionValue(var48, "getLocation(...)");
                   if (var47.contains(var48)) {
                      String subTitle = INSTANCE.getPlugin().getMainConfig().getConfig().getString("RTP-ZONE.TITLE");
-                     String title = subTitle != null ? StringsKt.replace$default(subTitle, "%countdown%", String.valueOf(countdown), false, 4, (Object)null) : null;
+                     String title = subTitle != null ? com.zuq3r.core.economy.utils.KtDefaults.replace$default(subTitle, "%countdown%", String.valueOf(countdown), false, 4, (Object)null) : null;
                      String var15 = INSTANCE.getPlugin().getMainConfig().getConfig().getString("RTP-ZONE.SUB-TITLE");
-                     subTitle = var15 != null ? StringsKt.replace$default(var15, "%countdown%", String.valueOf(countdown), false, 4, (Object)null) : null;
+                     subTitle = var15 != null ? com.zuq3r.core.economy.utils.KtDefaults.replace$default(var15, "%countdown%", String.valueOf(countdown), false, 4, (Object)null) : null;
                      CC var49 = CC.INSTANCE;
                      String var10002 = title;
                      if (title == null) {

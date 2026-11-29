@@ -103,7 +103,7 @@ public final class FindPlayerCommand {
 
          String var10002 = target.getName();
          Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-         String message = StringsKt.replace$default(var15, "{player}", var10002, false, 4, (Object)null);
+         String message = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var15, "{player}", var10002, false, 4, (Object)null);
          player.sendMessage(CC.INSTANCE.translate(message));
          PlayerUtils.INSTANCE.sendActionBar(player, message);
       }

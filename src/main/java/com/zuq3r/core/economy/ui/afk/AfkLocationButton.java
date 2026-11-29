@@ -87,11 +87,11 @@ final class AfkLocationButton extends Button {
       for(Object item$iv$iv : $this$map$iv) {
          String line = (String)item$iv$iv;
          int var14 = 0;
-         destination$iv$iv.add(CC.INSTANCE.translate(StringsKt.replace$default(line, "{players}", String.valueOf(playersCount), false, 4, (Object)null)));
+         destination$iv$iv.add(CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "{players}", String.valueOf(playersCount), false, 4, (Object)null)));
       }
 
       List finalLore = (List)destination$iv$iv;
-      return (new ItemBuilder(this.material)).name(CC.INSTANCE.translate(StringsKt.replace$default(this.displayName, "{number}", String.valueOf(this.locationIndex), false, 4, (Object)null))).addLore(finalLore).build();
+      return (new ItemBuilder(this.material)).name(CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(this.displayName, "{number}", String.valueOf(this.locationIndex), false, 4, (Object)null))).addLore(finalLore).build();
    }
 
    public void clicked(@NotNull Player player, int slot, @NotNull ClickType clickType, int hotbarSlot) {
@@ -123,7 +123,7 @@ final class AfkLocationButton extends Button {
          }
 
          String msg = var10;
-         player.sendMessage(CC.INSTANCE.translate(StringsKt.replace$default(msg, "#{number}", String.valueOf(this.locationIndex), false, 4, (Object)null)));
+         player.sendMessage(CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(msg, "#{number}", String.valueOf(this.locationIndex), false, 4, (Object)null)));
       } else {
          Button.Companion.playNeutral(player);
          TeleportManager.addTeleport$default(this.getPlugin().getManagerHandler().getTeleportManager(), player, (Location)target, "AFK", 0L, (Function0)null, 24, (Object)null);

@@ -39,11 +39,11 @@ public final class CC {
          try {
             String color = matcher.group();
             Intrinsics.checkNotNull(color);
-            String hexColor = StringsKt.replace$default(StringsKt.replace$default(color, "&", "", false, 4, (Object)null), "x", "#", false, 4, (Object)null);
+            String hexColor = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(color, "&", "", false, 4, (Object)null), "x", "#", false, 4, (Object)null);
             ChatColor bungeeColor = ChatColor.of(hexColor);
             String var10002 = bungeeColor.toString();
             Intrinsics.checkNotNullExpressionValue(var10002, "toString(...)");
-            result = StringsKt.replace$default(result, color, var10002, false, 4, (Object)null);
+            result = com.zuq3r.core.economy.utils.KtDefaults.replace$default(result, color, var10002, false, 4, (Object)null);
          } catch (Exception var7) {
          }
       }

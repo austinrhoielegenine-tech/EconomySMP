@@ -57,7 +57,7 @@ public final class BoosterService {
             int var9 = 0;
             if (booster.getActive() && booster.getEnd() <= now) {
                booster.setActive(false);
-               BuildersKt.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+               com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
                   int label;
 
                   public final Object invokeSuspend(Object $result) {

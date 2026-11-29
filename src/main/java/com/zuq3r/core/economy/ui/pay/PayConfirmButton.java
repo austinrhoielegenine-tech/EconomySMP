@@ -101,7 +101,7 @@ public final class PayConfirmButton extends Button {
          String line = (String)item$iv$iv;
          int var14 = 0;
          Intrinsics.checkNotNull(line);
-         destination$iv$iv.add(StringsKt.replace$default(line, "{amount}", PlayerUtils.INSTANCE.getNicestInteger(this.amountFr), false, 4, (Object)null));
+         destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "{amount}", PlayerUtils.INSTANCE.getNicestInteger(this.amountFr), false, 4, (Object)null));
       }
 
       List formattedLore = (List)destination$iv$iv;
@@ -115,7 +115,7 @@ public final class PayConfirmButton extends Button {
    public void clicked(@NotNull final Player player, @NotNull ClickType clickType) {
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(clickType, "clickType");
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          Object L$1;
          Object L$2;
          double D$0;
@@ -272,7 +272,7 @@ public final class PayConfirmButton extends Button {
             int var10 = 0;
             String key = (String)((Pair)element$iv).component1();
             String value = (String)((Pair)element$iv).component2();
-            var13 = StringsKt.replace$default(var13, key, value, false, 4, (Object)null);
+            var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var13, key, value, false, 4, (Object)null);
          }
 
          return CC.INSTANCE.translate(var13);

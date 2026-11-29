@@ -80,11 +80,11 @@ public final class ProgressUpdateService {
                Intrinsics.checkNotNullExpressionValue(var37, "getStringList(...)");
                List rawMsgList = var37;
                if (!((Collection)rawMsgList).isEmpty()) {
-                  String var38 = StringsKt.replace$default(category, "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
+                  String var38 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(category, "_", " ", false, 4, (Object)null).toLowerCase(Locale.ROOT);
                   Intrinsics.checkNotNullExpressionValue(var38, "toLowerCase(...)");
                   CharSequence var39 = (CharSequence)var38;
                   String formattedMultiplier = new String[]{" "};
-                  String formattedCategory = CollectionsKt.joinToString$default((Iterable)StringsKt.split$default(var39, formattedMultiplier, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, ProgressUpdateService::updatePlayerStats$lambda$1, 30, (Object)null);
+                  String formattedCategory = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var39, formattedMultiplier, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, ProgressUpdateService::updatePlayerStats$lambda$1, 30, (Object)null);
                   String var18 = "%.1f";
                   Iterable $this$map$iv = new Object[]{newMultiplier};
                   String var40 = String.format(var18, Arrays.copyOf($this$map$iv, ((Object[])$this$map$iv).length));
@@ -100,7 +100,7 @@ public final class ProgressUpdateService {
                      int var27 = 0;
                      CC var41 = CC.INSTANCE;
                      Intrinsics.checkNotNull(line);
-                     destination$iv$iv.add(var41.translate(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(line, "{category}", formattedCategory, false, 4, (Object)null), "{level}", String.valueOf(newLevel), false, 4, (Object)null), "{multiplier}", formattedMultiplier, false, 4, (Object)null)));
+                     destination$iv$iv.add(var41.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "{category}", formattedCategory, false, 4, (Object)null), "{level}", String.valueOf(newLevel), false, 4, (Object)null), "{multiplier}", formattedMultiplier, false, 4, (Object)null)));
                   }
 
                   List finalLines = (List)destination$iv$iv;

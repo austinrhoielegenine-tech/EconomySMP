@@ -78,7 +78,7 @@ public final class SortButton extends Button {
          Intrinsics.checkNotNull(it);
          String var10002 = this.menu.getSortState().name().toLowerCase(Locale.ROOT);
          Intrinsics.checkNotNullExpressionValue(var10002, "toLowerCase(...)");
-         destination$iv$iv.add(StringsKt.replace$default(it, "{sort_state}", StringsKt.replace$default(var10002, "_", " ", false, 4, (Object)null), false, 4, (Object)null));
+         destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{sort_state}", com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "_", " ", false, 4, (Object)null), false, 4, (Object)null));
       }
 
       List lore = (List)destination$iv$iv;

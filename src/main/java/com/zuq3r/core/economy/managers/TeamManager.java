@@ -87,7 +87,7 @@ public final class TeamManager {
       $this$createTeam_u24lambda_u240.setDate(date);
       $this$createTeam_u24lambda_u240.getMembers().add(leader);
       this.teams.put(id, $this$createTeam_u24lambda_u240);
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -172,7 +172,7 @@ public final class TeamManager {
       Team var10000 = (Team)this.teams.get(id);
       if (var10000 != null) {
          final Team team = var10000;
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -246,7 +246,7 @@ public final class TeamManager {
       Intrinsics.checkNotNull(var10001);
       String var10003 = team.getName();
       Intrinsics.checkNotNull(var10003);
-      Component primaryMessage = this.colorize(StringsKt.replace$default(var10001, "{team}", var10003, false, 4, (Object)null));
+      Component primaryMessage = this.colorize(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10001, "{team}", var10003, false, 4, (Object)null));
       TextComponent.Builder var10000 = Component.text();
       String var10002 = this.getPlugin().getMessagesConfig().getConfig().getString("TEAM.CLICK-TO-JOIN");
       Intrinsics.checkNotNull(var10002);
@@ -255,10 +255,10 @@ public final class TeamManager {
       Intrinsics.checkNotNull(var10003);
       String var10005 = team.getName();
       Intrinsics.checkNotNull(var10005);
-      var10000 = (TextComponent.Builder)((TextComponent.Builder)var10000.append(var9.hoverEvent(HoverEvent.showText(this.colorize(StringsKt.replace$default(var10003, "{team}", var10005, false, 4, (Object)null)))))).append(Component.text(" "));
+      var10000 = (TextComponent.Builder)((TextComponent.Builder)var10000.append(var9.hoverEvent(HoverEvent.showText(this.colorize(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10003, "{team}", var10005, false, 4, (Object)null)))))).append(Component.text(" "));
       var10002 = this.getPlugin().getMessagesConfig().getConfig().getString("TEAM.OR-TYPE-COMMAND");
       Intrinsics.checkNotNull(var10002);
-      BuildableComponent var8 = ((TextComponent.Builder)var10000.append(this.colorize(StringsKt.replace$default(var10002, "{command}", command, false, 4, (Object)null)))).build();
+      BuildableComponent var8 = ((TextComponent.Builder)var10000.append(this.colorize(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{command}", command, false, 4, (Object)null)))).build();
       Intrinsics.checkNotNullExpressionValue(var8, "build(...)");
       TextComponent clickableMessage = (TextComponent)var8;
       if (adventure != null) {
@@ -299,9 +299,9 @@ public final class TeamManager {
          Intrinsics.checkNotNull(var10000);
          String var10002 = player.getName();
          Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-         String joinMessage = StringsKt.replace$default(var10000, "{player}", var10002, false, 4, (Object)null);
+         String joinMessage = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10000, "{player}", var10002, false, 4, (Object)null);
          this.broadcast(team, joinMessage);
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -353,7 +353,7 @@ public final class TeamManager {
    public final void leave(@NotNull final Player player, @NotNull final Team team) {
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(team, "team");
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -389,7 +389,7 @@ public final class TeamManager {
    public final void leave(@NotNull final UUID uuid, @NotNull final Team team) {
       Intrinsics.checkNotNullParameter(uuid, "uuid");
       Intrinsics.checkNotNullParameter(team, "team");
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -422,7 +422,7 @@ public final class TeamManager {
    public final void disband(@NotNull final Team team) {
       Intrinsics.checkNotNullParameter(team, "team");
       if (this.teams.containsKey(team.getId())) {
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {
@@ -483,7 +483,7 @@ public final class TeamManager {
 
       String coords = var10000;
       team.setHome(coords);
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -512,7 +512,7 @@ public final class TeamManager {
    }
 
    public final void saveAllTeams() {
-      BuildersKt.runBlocking$default((CoroutineContext)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.runBlocking$default((CoroutineContext)null, new SuspendFn2<Unit>((Continuation)null) {
          Object L$0;
          Object L$1;
          Object L$2;

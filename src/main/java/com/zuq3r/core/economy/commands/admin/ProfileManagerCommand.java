@@ -61,15 +61,11 @@ public final class ProfileManagerCommand {
    @Subcommand({"view"})
    @Nullable
    public final Object onView(@NotNull Player sender, @OnlinePlayers @NotNull String player, @NotNull Continuation<? super Unit> $completion) {
-      label39: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label39;
-            }
+      class $Cont1_79116 extends ContinuationImpl {
+         $Cont1_79116(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             Object L$2;
@@ -83,7 +79,14 @@ public final class ProfileManagerCommand {
                this.label |= Integer.MIN_VALUE;
                return ProfileManagerCommand.this.onView((Player)null, (String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont1_79116 $continuation;
+      if ($completion instanceof $Cont1_79116 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont1_79116((Continuation)$completion);
       }
 
       Profile var16;
@@ -153,15 +156,11 @@ public final class ProfileManagerCommand {
    @Subcommand({"sellhistory"})
    @Nullable
    public final Object onSellHistory(@NotNull Player sender, @OnlinePlayers @NotNull String player, @NotNull Continuation<? super Unit> $completion) {
-      label39: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label39;
-            }
+      class $Cont2_25381 extends ContinuationImpl {
+         $Cont2_25381(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             Object L$2;
@@ -175,7 +174,14 @@ public final class ProfileManagerCommand {
                this.label |= Integer.MIN_VALUE;
                return ProfileManagerCommand.this.onSellHistory((Player)null, (String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont2_25381 $continuation;
+      if ($completion instanceof $Cont2_25381 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont2_25381((Continuation)$completion);
       }
 
       Profile var16;
@@ -245,15 +251,11 @@ public final class ProfileManagerCommand {
    @Subcommand({"delete"})
    @Nullable
    public final Object onDelete(@NotNull Player sender, @OnlinePlayers @NotNull String player, @NotNull Continuation<? super Unit> $completion) {
-      label39: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label39;
-            }
+      class $Cont3_82352 extends ContinuationImpl {
+         $Cont3_82352(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             Object L$2;
@@ -267,7 +269,14 @@ public final class ProfileManagerCommand {
                this.label |= Integer.MIN_VALUE;
                return ProfileManagerCommand.this.onDelete((Player)null, (String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont3_82352 $continuation;
+      if ($completion instanceof $Cont3_82352 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont3_82352((Continuation)$completion);
       }
 
       Profile var15;
@@ -337,15 +346,11 @@ public final class ProfileManagerCommand {
    @Subcommand({"transfer-data"})
    @Nullable
    public final Object onTransferData(@NotNull Player sender, @OnlinePlayers @NotNull String sourceName, @OnlinePlayers @NotNull String targetName, @NotNull Continuation<? super Unit> $completion) {
-      label89: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label89;
-            }
+      class $Cont4_5138 extends ContinuationImpl {
+         $Cont4_5138(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             Object L$2;
@@ -363,7 +368,14 @@ public final class ProfileManagerCommand {
                this.label |= Integer.MIN_VALUE;
                return ProfileManagerCommand.this.onTransferData((Player)null, (String)null, (String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont4_5138 $continuation;
+      if ($completion instanceof $Cont4_5138 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont4_5138((Continuation)$completion);
       }
 
       label82: {
@@ -690,15 +702,11 @@ public final class ProfileManagerCommand {
    }
 
    private final Object handleStatsUpdate(Player sender, String playerName, String stat, double value, String type, Continuation<? super Unit> $completion) {
-      label307: {
-         if ($completion instanceof Continuation $continuation) {
-            if (($continuation.label & Integer.MIN_VALUE) != 0) {
-               $continuation.label -= Integer.MIN_VALUE;
-               break label307;
-            }
+      class $Cont5_387 extends ContinuationImpl {
+         $Cont5_387(Continuation<Object> c) {
+            super(c);
          }
 
-         $continuation = new ContinuationImpl(this, $completion) {
             Object L$0;
             Object L$1;
             Object L$2;
@@ -716,7 +724,14 @@ public final class ProfileManagerCommand {
                this.label |= Integer.MIN_VALUE;
                return ProfileManagerCommand.this.handleStatsUpdate((Player)null, (String)null, (String)null, (double)0.0F, (String)null, (Continuation)this);
             }
-         };
+               }
+
+      $Cont5_387 $continuation;
+      if ($completion instanceof $Cont5_387 $c && ($c.label & Integer.MIN_VALUE) != 0) {
+         $c.label -= Integer.MIN_VALUE;
+         $continuation = $c;
+      } else {
+         $continuation = new $Cont5_387((Continuation)$completion);
       }
 
       final Profile profile;

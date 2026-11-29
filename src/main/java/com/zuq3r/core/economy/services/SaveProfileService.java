@@ -50,7 +50,7 @@ public final class SaveProfileService {
 
    private final void update() {
       if (CuyRuntimeGuard.INSTANCE.checkCuy()) {
-         BuildersKt.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.plugin.getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             Object L$0;
             Object L$1;
             Object L$2;
@@ -113,7 +113,7 @@ public final class SaveProfileService {
 
                String var11 = SaveProfileService.this.plugin.getMainConfig().getConfig().getString("PROFILE.CONSOLE-MESSAGE");
                if (var11 != null) {
-                  String var12 = StringsKt.replace$default(var11, "{profiles}", String.valueOf(profiles.size()), false, 4, (Object)null);
+                  String var12 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var11, "{profiles}", String.valueOf(profiles.size()), false, 4, (Object)null);
                   if (var12 != null) {
                      CC.INSTANCE.console(var12);
                      return Unit.INSTANCE;

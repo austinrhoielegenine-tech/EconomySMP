@@ -69,7 +69,7 @@ public final class RegionButton extends Button {
             if (var22 != null) {
                String var10002 = this.target.getName();
                Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-               var23 = StringsKt.replace$default(var22, "{player}", var10002, false, 4, (Object)null);
+               var23 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var22, "{player}", var10002, false, 4, (Object)null);
                if (var23 != null) {
                   break label55;
                }
@@ -97,7 +97,7 @@ public final class RegionButton extends Button {
                   Intrinsics.checkNotNull(it);
                   String var29 = this.target.getName();
                   Intrinsics.checkNotNullExpressionValue(var29, "getName(...)");
-                  destination$iv$iv.add(StringsKt.replace$default(StringsKt.replace$default(it, "{player}", var29, false, 4, (Object)null), "{ping}", String.valueOf(player.getPing()), false, 4, (Object)null));
+                  destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{player}", var29, false, 4, (Object)null), "{ping}", String.valueOf(player.getPing()), false, 4, (Object)null));
                }
 
                var26 = (List)destination$iv$iv;

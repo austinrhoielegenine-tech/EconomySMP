@@ -54,7 +54,7 @@ public final class AfkCommand {
                }
 
                String msg = var10000;
-               player.sendMessage(CC.INSTANCE.translate(StringsKt.replace$default(msg, "#{number}", "?", false, 4, (Object)null)));
+               player.sendMessage(CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(msg, "#{number}", "?", false, 4, (Object)null)));
                return;
             }
 

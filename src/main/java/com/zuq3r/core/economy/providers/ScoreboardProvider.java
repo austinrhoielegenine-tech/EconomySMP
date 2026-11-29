@@ -125,7 +125,7 @@ public final class ScoreboardProvider implements ScoreboardAdapter {
                      var10002 = "&cN/A";
                   }
 
-                  var29 = StringsKt.replace$default(var11, "%economy_team%", var10002, false, 4, (Object)null);
+                  var29 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var11, "%economy_team%", var10002, false, 4, (Object)null);
                } else {
                   var29 = null;
                }
@@ -142,7 +142,7 @@ public final class ScoreboardProvider implements ScoreboardAdapter {
                   String countdown = var30.getCountdown(var10001);
                   String $i$f$flatMap = this.getPlugin().getScoreboardConfig().getConfig().getString("SCOREBOARD.SHARD-BOOSTER");
                   if ($i$f$flatMap != null) {
-                     String var24 = StringsKt.replace$default($i$f$flatMap, "%economy_booster_countdown%", countdown, false, 4, (Object)null);
+                     String var24 = com.zuq3r.core.economy.utils.KtDefaults.replace$default($i$f$flatMap, "%economy_booster_countdown%", countdown, false, 4, (Object)null);
                      if (var24 != null) {
                         var29 = var24;
                         break label50;
@@ -192,10 +192,10 @@ public final class ScoreboardProvider implements ScoreboardAdapter {
             Team team = var7.getTeam(var10001);
             var13 = player.getName();
             Intrinsics.checkNotNullExpressionValue(var13, "getName(...)");
-            String var8 = StringsKt.replace$default(line, "%player_name%", var13, false, 4, (Object)null);
+            String var8 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(line, "%player_name%", var13, false, 4, (Object)null);
             var13 = player.getDisplayName();
             Intrinsics.checkNotNullExpressionValue(var13, "getDisplayName(...)");
-            var9 = StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(StringsKt.replace$default(var8, "%player_displayname%", var13, false, 4, (Object)null), "%economy_nicestMoney%", PlayerUtils.INSTANCE.getNicestInteger(profile.getMoney()), false, 4, (Object)null), "%economy_shards%", String.valueOf(profile.getShards()), false, 4, (Object)null), "%economy_kills%", String.valueOf(profile.getKills()), false, 4, (Object)null), "%economy_deaths%", String.valueOf(profile.getDeaths()), false, 4, (Object)null), "%economy_keyall_countdown%", KeyAllService.INSTANCE.countdown(), false, 4, (Object)null), "%economy_playtime%", PlayerUtils.INSTANCE.getPlaytime(player), false, 4, (Object)null), "%economy_ping%", String.valueOf(player.getPing()), false, 4, (Object)null);
+            var9 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var8, "%player_displayname%", var13, false, 4, (Object)null), "%economy_nicestMoney%", PlayerUtils.INSTANCE.getNicestInteger(profile.getMoney()), false, 4, (Object)null), "%economy_shards%", String.valueOf(profile.getShards()), false, 4, (Object)null), "%economy_kills%", String.valueOf(profile.getKills()), false, 4, (Object)null), "%economy_deaths%", String.valueOf(profile.getDeaths()), false, 4, (Object)null), "%economy_keyall_countdown%", KeyAllService.INSTANCE.countdown(), false, 4, (Object)null), "%economy_playtime%", PlayerUtils.INSTANCE.getPlaytime(player), false, 4, (Object)null), "%economy_ping%", String.valueOf(player.getPing()), false, 4, (Object)null);
             if (team != null) {
                var13 = team.getName();
                if (var13 != null) {
@@ -206,11 +206,11 @@ public final class ScoreboardProvider implements ScoreboardAdapter {
             var13 = "&cN/A";
          }
 
-         String var10 = StringsKt.replace$default(var9, "%economy_team%", var13, false, 4, (Object)null);
+         String var10 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var9, "%economy_team%", var13, false, 4, (Object)null);
          BoosterManager var14 = this.getPlugin().getManagerHandler().getBoosterManager();
          UUID var10003 = player.getUniqueId();
          Intrinsics.checkNotNullExpressionValue(var10003, "getUniqueId(...)");
-         String formatLine = StringsKt.replace$default(var10, "%economy_booster_countdown%", var14.getCountdown(var10003), false, 4, (Object)null);
+         String formatLine = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10, "%economy_booster_countdown%", var14.getCountdown(var10003), false, 4, (Object)null);
          return formatLine;
       }
    }

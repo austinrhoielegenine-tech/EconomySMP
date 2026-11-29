@@ -59,7 +59,7 @@ public final class PortalManager {
       Intrinsics.checkNotNullParameter(destination, "destination");
       final Portal portal = new Portal(name, LocationUtils.INSTANCE.toLocationString(pos1), LocationUtils.INSTANCE.toLocationString(pos2), destination);
       this.portals.put(portal.getName(), portal);
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          int label;
 
          public final Object invokeSuspend(Object $result) {
@@ -104,7 +104,7 @@ public final class PortalManager {
       if (var10000 != null) {
          final Portal portal = var10000;
          int var3 = 0;
-         BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+         com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {

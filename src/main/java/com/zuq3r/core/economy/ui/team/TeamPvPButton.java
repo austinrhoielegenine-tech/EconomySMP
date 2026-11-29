@@ -80,7 +80,7 @@ public final class TeamPvPButton extends Button {
          }
 
          String loreFormat = var13;
-         String lore = StringsKt.replace$default(loreFormat, "{state}", state, false, 4, (Object)null);
+         String lore = com.zuq3r.core.economy.utils.KtDefaults.replace$default(loreFormat, "{state}", state, false, 4, (Object)null);
          ItemBuilder var17 = (new ItemBuilder(material)).name(title);
          String[] var10 = new String[]{lore};
          return var17.lore(var10).build();

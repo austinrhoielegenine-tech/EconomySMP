@@ -102,7 +102,7 @@ final class RandomSpawnButton extends Button {
          }
 
          String msg = var16;
-         player.sendMessage(CC.INSTANCE.translate(StringsKt.replace$default(msg, "#{number}", "?", false, 4, (Object)null)));
+         player.sendMessage(CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(msg, "#{number}", "?", false, 4, (Object)null)));
       } else {
          Location target = (Location)CollectionsKt.random((Collection)allLocations, (Random)Random.Default);
          Button.Companion.playNeutral(player);

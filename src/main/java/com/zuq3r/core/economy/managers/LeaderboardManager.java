@@ -241,7 +241,7 @@ public final class LeaderboardManager {
 
    public final void updateRankForPlayer(@NotNull final Player player) {
       Intrinsics.checkNotNullParameter(player, "player");
-      BuildersKt.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
+      com.zuq3r.core.economy.utils.KtDefaults.launch$default(this.getPlugin().getCoroutineScope(), (CoroutineContext)null, (CoroutineStart)null, new SuspendFn2<Unit>((Continuation)null) {
          Object L$0;
          Object L$1;
          Object L$2;
@@ -409,7 +409,7 @@ public final class LeaderboardManager {
    private final List<LeaderboardEntry> runBlockingOrNull(final Function1<? super Continuation<? super List<LeaderboardEntry>>, ? extends Object> block) {
       List var2;
       try {
-         var2 = (List)BuildersKt.runBlocking$default((CoroutineContext)null, new SuspendFn2<List<? extends LeaderboardEntry>>((Continuation)null) {
+         var2 = (List)com.zuq3r.core.economy.utils.KtDefaults.runBlocking$default((CoroutineContext)null, new SuspendFn2<List<? extends LeaderboardEntry>>((Continuation)null) {
             int label;
 
             public final Object invokeSuspend(Object $result) {

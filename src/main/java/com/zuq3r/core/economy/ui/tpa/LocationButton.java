@@ -55,7 +55,7 @@ public final class LocationButton extends Button {
             if (var24 != null) {
                String var10002 = this.target.getName();
                Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-               var25 = StringsKt.replace$default(var24, "{player}", var10002, false, 4, (Object)null);
+               var25 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var24, "{player}", var10002, false, 4, (Object)null);
                if (var25 != null) {
                   break label109;
                }
@@ -141,7 +141,7 @@ public final class LocationButton extends Button {
                   Intrinsics.checkNotNull(it);
                   String var36 = this.target.getName();
                   Intrinsics.checkNotNullExpressionValue(var36, "getName(...)");
-                  destination$iv$iv.add(StringsKt.replace$default(StringsKt.replace$default(it, "{player}", var36, false, 4, (Object)null), "{world}", worldDisplay, false, 4, (Object)null));
+                  destination$iv$iv.add(com.zuq3r.core.economy.utils.KtDefaults.replace$default(com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "{player}", var36, false, 4, (Object)null), "{world}", worldDisplay, false, 4, (Object)null));
                }
 
                var32 = (List)destination$iv$iv;

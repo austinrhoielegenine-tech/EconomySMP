@@ -206,7 +206,7 @@ public final class SellProcessingService {
    }
 
    private final boolean isShulkerBox(ItemStack item) {
-      return StringsKt.endsWith$default(item.getType().name(), "SHULKER_BOX", false, 2, (Object)null);
+      return com.zuq3r.core.economy.utils.KtDefaults.endsWith$default(item.getType().name(), "SHULKER_BOX", false, 2, (Object)null);
    }
 
    private final String getWorthKey(ItemStack item) {

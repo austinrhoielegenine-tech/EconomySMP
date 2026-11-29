@@ -149,7 +149,7 @@ public final class ServerInfoMenu extends Menu {
          Intrinsics.checkNotNullParameter(clickType, "clickType");
          if (((CharSequence)this.command).length() > 0) {
             player.closeInventory();
-            player.performCommand(StringsKt.replace$default(this.command, "/", "", false, 4, (Object)null));
+            player.performCommand(com.zuq3r.core.economy.utils.KtDefaults.replace$default(this.command, "/", "", false, 4, (Object)null));
          }
 
       }

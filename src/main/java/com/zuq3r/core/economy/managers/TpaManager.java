@@ -81,7 +81,7 @@ public final class TpaManager {
             if (var12 != null) {
                String var39 = target.getName();
                Intrinsics.checkNotNullExpressionValue(var39, "getName(...)");
-               String var13 = StringsKt.replace$default(var12, "{player}", var39, false, 4, (Object)null);
+               String var13 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var12, "{player}", var39, false, 4, (Object)null);
                if (var13 != null) {
                   var35 = var13;
                   break label35;
@@ -102,7 +102,7 @@ public final class TpaManager {
             Intrinsics.checkNotNull(var34);
             String var38 = target.getName();
             Intrinsics.checkNotNullExpressionValue(var38, "getName(...)");
-            player.sendMessage(var29.translate(StringsKt.replace$default(var34, "{player}", var38, false, 4, (Object)null)));
+            player.sendMessage(var29.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var34, "{player}", var38, false, 4, (Object)null)));
          } else {
             label41: {
                UUID var10001 = player.getUniqueId();
@@ -141,19 +141,19 @@ public final class TpaManager {
                Intrinsics.checkNotNull(var32);
                String var36 = target.getName();
                Intrinsics.checkNotNullExpressionValue(var36, "getName(...)");
-               player.sendMessage(var27.translate(StringsKt.replace$default(var32, "{player}", var36, false, 4, (Object)null)));
+               player.sendMessage(var27.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var32, "{player}", var36, false, 4, (Object)null)));
                var27 = CC.INSTANCE;
                var32 = this.config.getString("ACCEPTED", "&aʏᴏᴜ ʜᴀᴠᴇ ᴀᴄᴄᴇᴘᴛᴇᴅ ᴛʜᴇ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a{player}.");
                Intrinsics.checkNotNull(var32);
                var36 = player.getName();
                Intrinsics.checkNotNullExpressionValue(var36, "getName(...)");
-               target.sendMessage(var27.translate(StringsKt.replace$default(var32, "{player}", var36, false, 4, (Object)null)));
+               target.sendMessage(var27.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var32, "{player}", var36, false, 4, (Object)null)));
             } else {
                String var11 = this.config.getString("REQUEST-RECEIVED", "&e[&d&lᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ&e] &eʏᴏᴜ ʜᴀᴠᴇ ᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a&l{player}&e. &a&l(ᴄʟɪᴄᴋ ᴛᴏ ᴀᴄᴄᴇᴘᴛ)");
                if (var11 != null) {
                   String var10002 = player.getName();
                   Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-                  var19 = StringsKt.replace$default(var11, "{player}", var10002, false, 4, (Object)null);
+                  var19 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var11, "{player}", var10002, false, 4, (Object)null);
                } else {
                   var19 = null;
                }
@@ -172,7 +172,7 @@ public final class TpaManager {
                Intrinsics.checkNotNull(var31);
                String var10004 = target.getName();
                Intrinsics.checkNotNullExpressionValue(var10004, "getName(...)");
-               player.sendMessage(var25.translate(StringsKt.replace$default(var31, "{player}", var10004, false, 4, (Object)null)));
+               player.sendMessage(var25.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var31, "{player}", var10004, false, 4, (Object)null)));
                SoundUtils.playSound$default(SoundUtils.INSTANCE, player, "tpa.request-sent", Sound.BLOCK_NOTE_BLOCK_BIT, 0.0F, 0.0F, 24, (Object)null);
                SoundUtils.playSound$default(SoundUtils.INSTANCE, player, "tpa.request-sent-extra", Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.0F, 0.0F, 24, (Object)null);
             }
@@ -193,7 +193,7 @@ public final class TpaManager {
             if (var8 != null) {
                String var24 = target.getName();
                Intrinsics.checkNotNullExpressionValue(var24, "getName(...)");
-               String var9 = StringsKt.replace$default(var8, "{player}", var24, false, 4, (Object)null);
+               String var9 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var8, "{player}", var24, false, 4, (Object)null);
                if (var9 != null) {
                   var22 = var9;
                   break label24;
@@ -214,7 +214,7 @@ public final class TpaManager {
             Intrinsics.checkNotNull(var21);
             String var23 = target.getName();
             Intrinsics.checkNotNullExpressionValue(var23, "getName(...)");
-            player.sendMessage(var18.translate(StringsKt.replace$default(var21, "{player}", var23, false, 4, (Object)null)));
+            player.sendMessage(var18.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var21, "{player}", var23, false, 4, (Object)null)));
          } else {
             UUID var10001 = player.getUniqueId();
             Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
@@ -230,7 +230,7 @@ public final class TpaManager {
             if (var7 != null) {
                String var10002 = player.getName();
                Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-               var12 = StringsKt.replace$default(var7, "{player}", var10002, false, 4, (Object)null);
+               var12 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var7, "{player}", var10002, false, 4, (Object)null);
             } else {
                var12 = null;
             }
@@ -249,7 +249,7 @@ public final class TpaManager {
             Intrinsics.checkNotNull(var20);
             String var10004 = target.getName();
             Intrinsics.checkNotNullExpressionValue(var10004, "getName(...)");
-            player.sendMessage(var16.translate(StringsKt.replace$default(var20, "{player}", var10004, false, 4, (Object)null)));
+            player.sendMessage(var16.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var20, "{player}", var10004, false, 4, (Object)null)));
             SoundUtils.playSound$default(SoundUtils.INSTANCE, player, "tpa.request-sent", Sound.BLOCK_NOTE_BLOCK_BIT, 0.0F, 0.0F, 24, (Object)null);
          }
       }
@@ -308,20 +308,20 @@ public final class TpaManager {
          Intrinsics.checkNotNull(var10002);
          String var10004 = target.getName();
          Intrinsics.checkNotNullExpressionValue(var10004, "getName(...)");
-         player.sendMessage(var10001.translate(StringsKt.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
+         player.sendMessage(var10001.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
          var10001 = CC.INSTANCE;
          var10002 = this.config.getString("YOUR-REQUEST-ACCEPTED", "&a{player} ʜᴀѕ ᴀᴄᴄᴇᴘᴛᴇᴅ ʏᴏᴜʀ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ.");
          Intrinsics.checkNotNull(var10002);
          var10004 = player.getName();
          Intrinsics.checkNotNullExpressionValue(var10004, "getName(...)");
-         target.sendMessage(var10001.translate(StringsKt.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
+         target.sendMessage(var10001.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
       } else {
          CC var8 = CC.INSTANCE;
          String var10 = this.config.getString("NO-REQUEST", "&cʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ᴛᴘᴀ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a{player}.");
          Intrinsics.checkNotNull(var10);
          String var12 = target.getName();
          Intrinsics.checkNotNullExpressionValue(var12, "getName(...)");
-         player.sendMessage(var8.translate(StringsKt.replace$default(var10, "{player}", var12, false, 4, (Object)null)));
+         player.sendMessage(var8.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10, "{player}", var12, false, 4, (Object)null)));
          SoundUtils.playSound$default(SoundUtils.INSTANCE, player, "tpa.no-request", Sound.ENTITY_ENDER_PEARL_THROW, 0.0F, 0.0F, 24, (Object)null);
       }
 
@@ -358,20 +358,20 @@ public final class TpaManager {
          Intrinsics.checkNotNull(var10002);
          String var10004 = target.getName();
          Intrinsics.checkNotNullExpressionValue(var10004, "getName(...)");
-         player.sendMessage(var10001.translate(StringsKt.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
+         player.sendMessage(var10001.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
          var10001 = CC.INSTANCE;
          var10002 = this.config.getString("YOUR-REQUEST-HERE-ACCEPTED", "&a{player} ʜᴀѕ ᴀᴄᴄᴇᴘᴛᴇᴅ ʏᴏᴜʀ ᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ.");
          Intrinsics.checkNotNull(var10002);
          var10004 = player.getName();
          Intrinsics.checkNotNullExpressionValue(var10004, "getName(...)");
-         target.sendMessage(var10001.translate(StringsKt.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
+         target.sendMessage(var10001.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10002, "{player}", var10004, false, 4, (Object)null)));
       } else {
          CC var8 = CC.INSTANCE;
          String var10 = this.config.getString("NO-REQUEST-HERE", "&cʏᴏᴜ ʜᴀᴠᴇ ɴᴏ ᴛᴘᴀʜᴇʀᴇ ʀᴇǫᴜᴇѕᴛ ꜰʀᴏᴍ &a{player}.");
          Intrinsics.checkNotNull(var10);
          String var12 = target.getName();
          Intrinsics.checkNotNullExpressionValue(var12, "getName(...)");
-         player.sendMessage(var8.translate(StringsKt.replace$default(var10, "{player}", var12, false, 4, (Object)null)));
+         player.sendMessage(var8.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10, "{player}", var12, false, 4, (Object)null)));
       }
 
    }

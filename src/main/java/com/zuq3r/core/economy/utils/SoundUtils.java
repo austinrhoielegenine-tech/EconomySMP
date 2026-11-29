@@ -39,7 +39,7 @@ public final class SoundUtils {
       if (configValue != null && ((CharSequence)configValue).length() != 0) {
          CharSequence var14 = (CharSequence)configValue;
          String soundName = new String[]{"|"};
-         List parts = StringsKt.split$default(var14, soundName, false, 0, 6, (Object)null);
+         List parts = com.zuq3r.core.economy.utils.KtDefaults.split$default(var14, soundName, false, 0, 6, (Object)null);
          if (!parts.isEmpty()) {
             label51: {
                soundName = (String)parts.get(0);
@@ -73,12 +73,12 @@ public final class SoundUtils {
             float pitch = var20;
 
             try {
-               if (StringsKt.contains$default((CharSequence)soundName, (CharSequence)":", false, 2, (Object)null)) {
+               if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)soundName, (CharSequence)":", false, 2, (Object)null)) {
                   player.playSound(player.getLocation(), soundName, volume, pitch);
                } else {
                   String var21 = soundName.toUpperCase(Locale.ROOT);
                   Intrinsics.checkNotNullExpressionValue(var21, "toUpperCase(...)");
-                  Sound sound = Sound.valueOf(StringsKt.replace$default(var21, ".", "_", false, 4, (Object)null));
+                  Sound sound = Sound.valueOf(com.zuq3r.core.economy.utils.KtDefaults.replace$default(var21, ".", "_", false, 4, (Object)null));
                   player.playSound(player.getLocation(), sound, volume, pitch);
                }
             } catch (Exception var12) {

@@ -186,7 +186,7 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
                      Object element$iv = var8.next();
                      String it = (String)element$iv;
                      int var11 = 0;
-                     if (StringsKt.contains$default((CharSequence)displayName, (CharSequence)it, false, 2, (Object)null)) {
+                     if (com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)displayName, (CharSequence)it, false, 2, (Object)null)) {
                         var36 = true;
                         break;
                      }
@@ -214,7 +214,7 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
                      }
 
                      List currentLore = var38;
-                     CharSequence filteredLore = (CharSequence)StringsKt.substringBefore$default(worthLine, "%price%", (String)null, 2, (Object)null);
+                     CharSequence filteredLore = (CharSequence)com.zuq3r.core.economy.utils.KtDefaults.substringBefore$default(worthLine, "%price%", (String)null, 2, (Object)null);
                      Regex var12 = new Regex("&[0-9a-fk-or]");
                      String var13 = "";
                      String cleanPrefixPattern = StringsKt.trim((CharSequence)var12.replace(filteredLore, var13)).toString();
@@ -231,7 +231,7 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
                         Regex var22 = new Regex("§[0-9a-fk-or]");
                         String var23 = "";
                         String cleanLoreLine = StringsKt.trim((CharSequence)var22.replace(var21, var23)).toString();
-                        if (!StringsKt.startsWith$default(cleanLoreLine, cleanPrefixPattern, false, 2, (Object)null) && !StringsKt.contains$default((CharSequence)loreLine, (CharSequence)"Worth:", false, 2, (Object)null) && !StringsKt.contains$default((CharSequence)loreLine, (CharSequence)"$", false, 2, (Object)null)) {
+                        if (!com.zuq3r.core.economy.utils.KtDefaults.startsWith$default(cleanLoreLine, cleanPrefixPattern, false, 2, (Object)null) && !com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)loreLine, (CharSequence)"Worth:", false, 2, (Object)null) && !com.zuq3r.core.economy.utils.KtDefaults.contains$default((CharSequence)loreLine, (CharSequence)"$", false, 2, (Object)null)) {
                            destination$iv$iv.add(element$iv$iv);
                         }
                      }
@@ -240,7 +240,7 @@ public final class WorthPacket extends PacketListenerAbstract implements Listene
                      meta.setLore(CollectionsKt.toMutableList((Collection)filteredLore));
                   }
 
-                  String formattedLore = CC.INSTANCE.translate(StringsKt.replace$default(worthLine, "%price%", PlayerUtils.INSTANCE.getNicestInteger(price), false, 4, (Object)null));
+                  String formattedLore = CC.INSTANCE.translate(com.zuq3r.core.economy.utils.KtDefaults.replace$default(worthLine, "%price%", PlayerUtils.INSTANCE.getNicestInteger(price), false, 4, (Object)null));
                   List var39 = meta.getLore();
                   if (var39 == null) {
                      var39 = (List)(new ArrayList());

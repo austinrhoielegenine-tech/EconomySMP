@@ -358,7 +358,7 @@ public final class ProfileListener implements Listener {
                         var28 = CC.INSTANCE;
                         var29 = this.getPlugin().getMainConfig().getConfig().getString("SETTINGS.SHARDS-KILL-MESSAGE");
                         if (var29 != null) {
-                           var29 = StringsKt.replace$default(var29, "{shards}", String.valueOf(shards), false, 4, (Object)null);
+                           var29 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var29, "{shards}", String.valueOf(shards), false, 4, (Object)null);
                            if (var29 != null) {
                               break label48;
                            }
@@ -622,11 +622,11 @@ public final class ProfileListener implements Listener {
       CC var15 = CC.INSTANCE;
       String var10002;
       if (message != null) {
-         String var10 = StringsKt.replace$default(message, "{player}", playerName, false, 4, (Object)null);
+         String var10 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(message, "{player}", playerName, false, 4, (Object)null);
          if (var10 != null) {
-            String var11 = StringsKt.replace$default(var10, "{killer}", killerName, false, 4, (Object)null);
+            String var11 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var10, "{killer}", killerName, false, 4, (Object)null);
             if (var11 != null) {
-               var10002 = StringsKt.replace$default(var11, "{weapon}", weaponName, false, 4, (Object)null);
+               var10002 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var11, "{weapon}", weaponName, false, 4, (Object)null);
                return var15.translate(prefix + var10002);
             }
          }
@@ -670,7 +670,7 @@ public final class ProfileListener implements Listener {
             } else {
                String var9 = item.getType().name().toLowerCase(Locale.ROOT);
                Intrinsics.checkNotNullExpressionValue(var9, "toLowerCase(...)");
-               String var4 = StringsKt.replace$default(var9, "_", " ", false, 4, (Object)null);
+               String var4 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var9, "_", " ", false, 4, (Object)null);
                if (((CharSequence)var4).length() > 0) {
                   StringBuilder var10 = new StringBuilder();
                   char it = var4.charAt(0);

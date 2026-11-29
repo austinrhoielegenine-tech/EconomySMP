@@ -48,7 +48,7 @@ public final class TablistProvider implements TabAdapter {
          Intrinsics.checkNotNullParameter(player, "player");
          String var3 = this.config.getString("TABLIST.HEADER");
          if (var3 != null) {
-            String var4 = StringsKt.replace$default(var3, "%online%", String.valueOf(this.getPlugin().getCUY().getServer().getOnlinePlayers().size()), false, 4, (Object)null);
+            String var4 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var3, "%online%", String.valueOf(this.getPlugin().getCUY().getServer().getOnlinePlayers().size()), false, 4, (Object)null);
             if (var4 != null) {
                var10000 = var4;
                break label12;
@@ -69,7 +69,7 @@ public final class TablistProvider implements TabAdapter {
          Intrinsics.checkNotNullParameter(player, "player");
          String var3 = this.config.getString("TABLIST.FOOTER");
          if (var3 != null) {
-            String var4 = StringsKt.replace$default(var3, "%online%", String.valueOf(this.getPlugin().getCUY().getServer().getOnlinePlayers().size()), false, 4, (Object)null);
+            String var4 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var3, "%online%", String.valueOf(this.getPlugin().getCUY().getServer().getOnlinePlayers().size()), false, 4, (Object)null);
             if (var4 != null) {
                var10000 = var4;
                break label12;
@@ -128,10 +128,10 @@ public final class TablistProvider implements TabAdapter {
             }
 
             String prefix = var26;
-            var26 = StringsKt.replace$default(it, "%luckperms_prefix%", prefix, false, 4, (Object)null);
+            var26 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(it, "%luckperms_prefix%", prefix, false, 4, (Object)null);
             String var10002 = tabPlayer.getName();
             Intrinsics.checkNotNullExpressionValue(var10002, "getName(...)");
-            var26 = StringsKt.replace$default(var26, "%player_name%", var10002, false, 4, (Object)null);
+            var26 = com.zuq3r.core.economy.utils.KtDefaults.replace$default(var26, "%player_name%", var10002, false, 4, (Object)null);
          } else {
             var26 = null;
          }
