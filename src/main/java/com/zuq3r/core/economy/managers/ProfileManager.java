@@ -461,7 +461,7 @@ public final class ProfileManager {
       }, $completion);
    }
 
-   private final Object load(final Profile profile, Continuation<? super Unit> $completion) {
+   private final Object load(Profile profile, Continuation<? super Unit> $completion) {
       Profile var11 = null;
       class $Cont1_15603 extends ContinuationImpl {
          $Cont1_15603(Continuation<Object> c) {
@@ -500,6 +500,7 @@ public final class ProfileManager {
 
                try {
                   CoroutineContext var10 = (CoroutineContext)Dispatchers.getIO();
+                  final Profile $p = profile;
                   Function2 var13 = new SuspendFn2<Unit>((Continuation)null) {
                      int label;
                      // $FF: synthetic field
@@ -513,7 +514,7 @@ public final class ProfileManager {
                            case 0:
                               ResultKt.throwOnFailure($result);
                               DatabaseAdapter var10 = ProfileManager.this.getPlugin().getDatabaseAdapter();
-                              UUID var10001 = profile.getUuid();
+                              UUID var10001 = $p.getUuid();
                               Continuation var10002 = (Continuation)this;
                               this.L$0 = $this$withContext;
                               this.label = 1;
@@ -530,9 +531,9 @@ public final class ProfileManager {
                               throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                         }
 
-                        var11 = (Profile)var10000;
+                        Profile var11 = (Profile)var10000;
                         if (var11 == null) {
-                           Profile var6 = profile;
+                           Profile var6 = $p;
                            int var8 = 0;
                            DebugUtils.INSTANCE.logDebug("STATS_LOAD", "No data found in database for " + var6.getUuid() + ". Initializing with defaults.");
                            var6.setLoaded(true);
@@ -541,26 +542,26 @@ public final class ProfileManager {
                            Profile loadedData = var11;
                            String loadedStats = DebugUtils.INSTANCE.formatStats(loadedData);
                            DebugUtils var12 = DebugUtils.INSTANCE;
-                           UUID var13 = profile.getUuid();
+                           UUID var13 = $p.getUuid();
                            var12.logDebug("STATS_LOAD", "Data loaded for " + var13 + ". Summary: " + loadedStats);
-                           profile.setUsername(loadedData.getUsername());
-                           profile.setShards(loadedData.getShards());
-                           profile.setMoney(loadedData.getMoney());
-                           profile.setPlaytime(loadedData.getPlaytime());
-                           profile.setKills(loadedData.getKills());
-                           profile.setDeaths(loadedData.getDeaths());
-                           profile.setKillStreak(loadedData.getKillStreak());
-                           profile.setHighestKillStreak(loadedData.getHighestKillStreak());
-                           profile.setBlocksPlaced(loadedData.getBlocksPlaced());
-                           profile.setBlocksBroken(loadedData.getBlocksBroken());
-                           profile.setMobsKilled(loadedData.getMobsKilled());
-                           profile.setMoneySpent(loadedData.getMoneySpent());
-                           profile.setMoneyMade(loadedData.getMoneyMade());
-                           profile.setHomes(loadedData.getHomes());
-                           profile.setSettings(loadedData.getSettings());
-                           profile.setSellHistory(loadedData.getSellHistory());
-                           profile.setStats(loadedData.getStats());
-                           profile.setLoaded(true);
+                           $p.setUsername(loadedData.getUsername());
+                           $p.setShards(loadedData.getShards());
+                           $p.setMoney(loadedData.getMoney());
+                           $p.setPlaytime(loadedData.getPlaytime());
+                           $p.setKills(loadedData.getKills());
+                           $p.setDeaths(loadedData.getDeaths());
+                           $p.setKillStreak(loadedData.getKillStreak());
+                           $p.setHighestKillStreak(loadedData.getHighestKillStreak());
+                           $p.setBlocksPlaced(loadedData.getBlocksPlaced());
+                           $p.setBlocksBroken(loadedData.getBlocksBroken());
+                           $p.setMobsKilled(loadedData.getMobsKilled());
+                           $p.setMoneySpent(loadedData.getMoneySpent());
+                           $p.setMoneyMade(loadedData.getMoneyMade());
+                           $p.setHomes(loadedData.getHomes());
+                           $p.setSettings(loadedData.getSettings());
+                           $p.setSellHistory(loadedData.getSellHistory());
+                           $p.setStats(loadedData.getStats());
+                           $p.setLoaded(true);
                            return Unit.INSTANCE;
                         }
                      }
