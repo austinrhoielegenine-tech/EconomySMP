@@ -57,14 +57,14 @@ public final class WorthMenu extends PaginatedMenu {
             var10000 = CollectionsKt.sortedWith($this$sortedByDescending$iv, new WorthMenu$getAllPagesButtons$$inlined$sortedByDescending$1());
             break;
          case 2:
-            Iterable $this$sortedBy$iv = (Iterable)buttons;
-            int $i$f$sortedBy = 0;
-            var10000 = CollectionsKt.sortedWith($this$sortedBy$iv, new WorthMenu$getAllPagesButtons$$inlined$sortedBy$1());
+            Iterable sortedByIterable = (Iterable)buttons;
+            int sortedByMarker = 0;
+            var10000 = CollectionsKt.sortedWith(sortedByIterable, new WorthMenu$getAllPagesButtons$inlined$sortedBy$1());
             break;
          case 3:
-            Iterable $this$sortedBy$iv = (Iterable)buttons;
-            int $i$f$sortedBy = 0;
-            var10000 = CollectionsKt.sortedWith($this$sortedBy$iv, new WorthMenu$getAllPagesButtons$$inlined$sortedBy$2());
+            Iterable sortedByIterable2 = (Iterable)buttons;
+            int sortedByMarker2 = 0;
+            var10000 = CollectionsKt.sortedWith(sortedByIterable2, new WorthMenu$getAllPagesButtons$inlined$sortedBy$2());
             break;
          default:
             throw new NoWhenBranchMatchedException();

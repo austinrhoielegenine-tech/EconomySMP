@@ -206,11 +206,11 @@ public final class InventoryUtils {
                }
             }
 
-            Iterable $this$forEach$iv = (Iterable)potionEffects;
-            int $i$f$forEach = 0;
+            Iterable effectIterable = (Iterable)potionEffects;
+            int effectForEachMarker = 0;
 
-            for(Object element$iv : $this$forEach$iv) {
-               String effectEntry = (String)element$iv;
+            for(Object effectElement : effectIterable) {
+               String effectEntry = (String)effectElement;
                int var39 = 0;
                CharSequence var45 = (CharSequence)effectEntry;
                String[] effectSeparator = new String[]{":"};
