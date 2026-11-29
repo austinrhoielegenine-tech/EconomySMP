@@ -42,8 +42,7 @@ public abstract class TaskTicker {
    private static final List<TaskTicker> tickers = (List)(new ArrayList());
 
    public TaskTicker(int delay, int period, boolean async) {
-      Function1 task = TaskTicker::_init_$lambda$0;
-      this.taskId = async ? this.getScheduler().async().runAtFixedRate(TaskTicker::_init_$lambda$1, (long)delay, (long)period) : this.getScheduler().global().runAtFixedRate(TaskTicker::_init_$lambda$2, (long)delay, (long)period);
+      this.taskId = async ? this.getScheduler().async().runAtFixedRate(() -> this.run(), (long)delay, (long)period) : this.getScheduler().global().runAtFixedRate(() -> this.run(), (long)delay, (long)period);
       tickers.add(this);
    }
 
