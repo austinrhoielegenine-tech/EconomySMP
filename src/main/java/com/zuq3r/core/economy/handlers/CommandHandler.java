@@ -197,10 +197,10 @@ public final class CommandHandler {
          commands.add(new RtpCommand());
       }
 
-      $this$forEach$iv = (Iterable)commands;
-      int $i$f$forEach = 0;
+      Iterable<?> cmdIter = (Iterable)commands;
+      int forEachMarker2 = 0;
 
-      for(Object element$iv : $this$forEach$iv) {
+      for(Object element$iv : cmdIter) {
          int var8 = 0;
          Lamp var10000 = this.lamp;
          Object[] var9 = new Object[]{element$iv};
