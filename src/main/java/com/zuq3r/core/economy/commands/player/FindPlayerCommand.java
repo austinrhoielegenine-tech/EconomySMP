@@ -37,7 +37,7 @@ public final class FindPlayerCommand {
    @Command({"findplayer", "fp"})
    public final void onFindPlayer(@NotNull Player player, @NotNull Player target) {
       String var13 = null;
-      Object location = null;
+      String location = null;
       String var14 = null;
       Intrinsics.checkNotNullParameter(player, "player");
       Intrinsics.checkNotNullParameter(target, "target");

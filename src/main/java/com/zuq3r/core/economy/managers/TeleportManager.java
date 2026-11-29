@@ -238,7 +238,7 @@ public final class TeleportManager {
    }
 
    private final boolean cancelTeleport(UUID uuid) {
-      return this.tasks.computeIfPresent(uuid, (a0, a1) -> TeleportManager.cancelTeleport$lambda$1(tmp0, a0, a1)) != null;
+      return this.tasks.computeIfPresent(uuid, (a0, a1) -> TeleportManager.cancelTeleport$lambda$0(a0, a1)) != null;
    }
 
    private final String getMessage(String key, Pair<String, String>... replacements) {

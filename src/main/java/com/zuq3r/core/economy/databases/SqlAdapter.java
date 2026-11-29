@@ -80,7 +80,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    private final String placeholders(int n) {
-      return com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)(new IntRange(1, n)), (CharSequence)",", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, SqlAdapter::placeholders$lambda$0, 30, (Object)null);
+      return com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)(new IntRange(1, n)), (CharSequence)",", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)(x -> SqlAdapter.placeholders$lambda$0(x)), 30, (Object)null);
    }
 
    @Nullable

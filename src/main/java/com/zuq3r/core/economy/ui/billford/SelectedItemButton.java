@@ -38,7 +38,7 @@ public final class SelectedItemButton extends Button {
       Intrinsics.checkNotNullExpressionValue(var10000, "toLowerCase(...)");
       CharSequence var4 = (CharSequence)var10000;
       String[] var3 = new String[]{" "};
-      String materialName = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var4, var3, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, SelectedItemButton::getButtonItem$lambda$0, 30, (Object)null);
+      String materialName = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var4, var3, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)(x -> SelectedItemButton.getButtonItem$lambda$0(x)), 30, (Object)null);
       return (new ItemBuilder(this.material)).amount(this.quantity).name("&f" + materialName).build();
    }
 

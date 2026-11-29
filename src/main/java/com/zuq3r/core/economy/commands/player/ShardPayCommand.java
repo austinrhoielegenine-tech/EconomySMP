@@ -234,7 +234,7 @@ public final class ShardPayCommand {
                         return Unit.INSTANCE;
                      }
 
-                     amountInt = (int)amountParsed;
+                     amountInt = (int)amountParsed.doubleValue();
                      if (amountInt < 1) {
                         player.sendMessage(ShardPayCommand.this.getMessage("MUST-BE-POSITIVE"));
                         return Unit.INSTANCE;

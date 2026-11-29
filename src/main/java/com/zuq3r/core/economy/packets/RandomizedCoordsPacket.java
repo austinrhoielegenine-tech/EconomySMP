@@ -56,7 +56,7 @@ public final class RandomizedCoordsPacket extends PacketListenerAbstract {
          return null;
       } else {
          Profile profile = var10000;
-         return !profile.getSettings().getRandomizedCoords() ? null : (Pair)this.offsets.computeIfAbsent(uuid, (a0) -> RandomizedCoordsPacket.getOffset$lambda$1(tmp0, a0));
+         return !profile.getSettings().getRandomizedCoords() ? null : (Pair)this.offsets.computeIfAbsent(uuid, (a0) -> RandomizedCoordsPacket.getOffset$lambda$0(a0));
       }
    }
 

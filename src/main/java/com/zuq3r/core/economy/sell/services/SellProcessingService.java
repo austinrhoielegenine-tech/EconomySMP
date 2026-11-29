@@ -259,13 +259,15 @@ public final class SellProcessingService {
          } else {
             PotionMeta meta = var10000;
 
+            PotionType baseType;
+
             try {
-               customEffects = meta.getBasePotionData();
+               baseType = meta.getBasePotionType();
             } catch (Exception var7) {
-               customEffects = null;
+               baseType = null;
             }
 
-            if (customEffects == null) {
+            if (baseType == null) {
                List var16 = meta.getCustomEffects();
                Intrinsics.checkNotNullExpressionValue(var16, "getCustomEffects(...)");
                List customEffects = var16;
@@ -280,7 +282,7 @@ public final class SellProcessingService {
                   return materialName + ":CUSTOM";
                }
             } else {
-               PotionType var15 = customEffects.getType();
+               PotionType var15 = baseType;
                Intrinsics.checkNotNullExpressionValue(var15, "getType(...)");
                PotionType type = var15;
                String var10001 = type.name().toUpperCase(Locale.ROOT);

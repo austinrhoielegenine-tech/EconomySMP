@@ -94,7 +94,7 @@ public final class TpaManager {
 
          player.sendMessage(var30.translate(var35));
       } else {
-         Object var10000 = this.tpaInvites.computeIfAbsent(target.getUniqueId(), (a0) -> TpaManager.addTpaInvite$lambda$1(tmp0, a0));
+         Object var10000 = this.tpaInvites.computeIfAbsent(target.getUniqueId(), (a0) -> TpaManager.addTpaInvite$lambda$0(a0));
          Intrinsics.checkNotNullExpressionValue(var10000, "computeIfAbsent(...)");
          List invites = (List)var10000;
          if (invites.contains(player.getUniqueId())) {
@@ -109,7 +109,7 @@ public final class TpaManager {
                UUID var10001 = player.getUniqueId();
                Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
                invites.add(var10001);
-               var10000 = this.sentTpaInvites.computeIfAbsent(player.getUniqueId(), (a0) -> TpaManager.addTpaInvite$lambda$3(tmp0, a0));
+               var10000 = this.sentTpaInvites.computeIfAbsent(player.getUniqueId(), (a0) -> TpaManager.addTpaInvite$lambda$2(a0));
                Intrinsics.checkNotNullExpressionValue(var10000, "computeIfAbsent(...)");
                List sent = (List)var10000;
                var10001 = target.getUniqueId();
@@ -206,7 +206,7 @@ public final class TpaManager {
 
          player.sendMessage(var19.translate(var22));
       } else {
-         Object var10000 = this.tpaHereInvites.computeIfAbsent(target.getUniqueId(), (a0) -> TpaManager.addTpaHereInvite$lambda$1(tmp0, a0));
+         Object var10000 = this.tpaHereInvites.computeIfAbsent(target.getUniqueId(), (a0) -> TpaManager.addTpaHereInvite$lambda$0(a0));
          Intrinsics.checkNotNullExpressionValue(var10000, "computeIfAbsent(...)");
          List invites = (List)var10000;
          if (invites.contains(player.getUniqueId())) {
@@ -220,7 +220,7 @@ public final class TpaManager {
             UUID var10001 = player.getUniqueId();
             Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
             invites.add(var10001);
-            var10000 = this.sentTpaHereInvites.computeIfAbsent(player.getUniqueId(), (a0) -> TpaManager.addTpaHereInvite$lambda$3(tmp0, a0));
+            var10000 = this.sentTpaHereInvites.computeIfAbsent(player.getUniqueId(), (a0) -> TpaManager.addTpaHereInvite$lambda$2(a0));
             Intrinsics.checkNotNullExpressionValue(var10000, "computeIfAbsent(...)");
             List sent = (List)var10000;
             var10001 = target.getUniqueId();

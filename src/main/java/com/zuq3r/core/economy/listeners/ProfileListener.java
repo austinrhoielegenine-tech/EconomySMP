@@ -740,7 +740,7 @@ public final class ProfileListener implements Listener {
          if ((var5 instanceof Player ? (Player)var5 : null) != null) {
             Player player = var6;
             if (CuyRuntimeGuard.INSTANCE.checkCuy(player)) {
-               Set var7 = (Set)this.activePearls.computeIfAbsent(player.getUniqueId(), (a0) -> ProfileListener.onPearlLaunch$lambda$1(tmp0, a0));
+               Set var7 = (Set)this.activePearls.computeIfAbsent(player.getUniqueId(), (a0) -> ProfileListener.onPearlLaunch$lambda$0(a0));
                UUID var10001 = pearl.getUniqueId();
                Intrinsics.checkNotNullExpressionValue(var10001, "getUniqueId(...)");
                var7.add(var10001);

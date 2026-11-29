@@ -85,7 +85,7 @@ public final class ProgressUpdateService {
                   Intrinsics.checkNotNullExpressionValue(var38, "toLowerCase(...)");
                   CharSequence var39 = (CharSequence)var38;
                   String formattedMultiplier = new String[]{" "};
-                  String formattedCategory = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var39, formattedMultiplier, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, ProgressUpdateService::updatePlayerStats$lambda$1, 30, (Object)null);
+                  String formattedCategory = com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)com.zuq3r.core.economy.utils.KtDefaults.split$default(var39, formattedMultiplier, false, 0, 6, (Object)null), (CharSequence)" ", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)(x -> ProgressUpdateService.updatePlayerStats$lambda$1(x)), 30, (Object)null);
                   String var18 = "%.1f";
                   Iterable $this$map$iv = new Object[]{newMultiplier};
                   String var40 = String.format(var18, Arrays.copyOf($this$map$iv, ((Object[])$this$map$iv).length));

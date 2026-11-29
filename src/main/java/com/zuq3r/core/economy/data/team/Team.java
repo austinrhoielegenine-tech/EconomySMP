@@ -266,7 +266,7 @@ public final class Team {
    }
 
    @NotNull
-   public final List<OfflinePlayer> getMembers() {
+   public final List<OfflinePlayer> getMemberPlayers() {
       Iterable $this$map$iv = (Iterable)this.members;
       int $i$f$map = 0;
       Collection destination$iv$iv = (Collection)(new ArrayList(CollectionsKt.collectionSizeOrDefault($this$map$iv, 10)));
