@@ -32,7 +32,7 @@ public final class VersionUtils {
 
    public final boolean isDroppedItem(@NotNull Entity entity) {
       Intrinsics.checkNotNullParameter(entity, "entity");
-      return this.is21OrNewer() ? entity instanceof Item : entity.getType() == EntityType.DROPPED_ITEM;
+      return entity instanceof Item;
    }
 
    @NotNull
