@@ -221,15 +221,15 @@ public final class PacketAccessors {
       }
 
       IS_1_20_5_OR_ABOVE = var3;
-      char var4 = '\u0000';
+      boolean var4 = false;
 
       try {
          Class.forName("net.minecraft.world.item.component.BlocksAttacks");
-         var4 = '\u0001';
+         var4 = true;
       } catch (ClassNotFoundException var12) {
       }
 
-      IS_1_21_5_OR_ABOVE = (boolean)var4;
+      IS_1_21_5_OR_ABOVE = var4;
       boolean var5 = false;
 
       try {
