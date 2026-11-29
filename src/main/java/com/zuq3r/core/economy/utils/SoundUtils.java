@@ -41,7 +41,8 @@ public final class SoundUtils {
       if (configValue != null && ((CharSequence)configValue).length() != 0) {
          String[] splitParts = configValue.split("\\|", -1);
          List parts = java.util.Arrays.asList(splitParts);
-         String soundName;\n         if (!parts.isEmpty()) {
+         String soundName;
+         if (!parts.isEmpty()) {
             label51: {
                soundName = (String)parts.get(0);
                String var15 = (String)CollectionsKt.getOrNull(parts, 1);
