@@ -182,32 +182,32 @@ public final class ItemBuilder {
    @NotNull
    public final ItemBuilder owner(@NotNull Player player) {
       Intrinsics.checkNotNullParameter(player, "player");
-      return this.meta(SkullMeta.class, ItemBuilder::owner$lambda$0);
+      return this.meta(SkullMeta.class, meta -> owner$lambda$0(player, meta));
    }
 
    @NotNull
    public final ItemBuilder owner(@NotNull OfflinePlayer player) {
       Intrinsics.checkNotNullParameter(player, "player");
-      return this.meta(SkullMeta.class, ItemBuilder::owner$lambda$1);
+      return this.meta(SkullMeta.class, meta -> owner$lambda$1(player, meta));
    }
 
    @NotNull
    public final ItemBuilder owner(@NotNull UUID uuid, @NotNull String name) {
       Intrinsics.checkNotNullParameter(uuid, "uuid");
       Intrinsics.checkNotNullParameter(name, "name");
-      return this.meta(SkullMeta.class, ItemBuilder::owner$lambda$2);
+      return this.meta(SkullMeta.class, meta -> owner$lambda$2(uuid, name, meta));
    }
 
    @NotNull
    public final ItemBuilder owner(@NotNull String owner) {
       Intrinsics.checkNotNullParameter(owner, "owner");
-      return this.meta(SkullMeta.class, ItemBuilder::owner$lambda$3);
+      return this.meta(SkullMeta.class, meta -> owner$lambda$3(owner, meta));
    }
 
    @NotNull
    public final ItemBuilder addStoredEnchant(@NotNull Enchantment enchantment, int level) {
       Intrinsics.checkNotNullParameter(enchantment, "enchantment");
-      return this.meta(EnchantmentStorageMeta.class, ItemBuilder::addStoredEnchant$lambda$0);
+      return this.meta(EnchantmentStorageMeta.class, meta -> addStoredEnchant$lambda$0(enchantment, level, meta));
    }
 
    // $FF: synthetic method
@@ -222,7 +222,7 @@ public final class ItemBuilder {
    @NotNull
    public final ItemBuilder removeStoredEnchant(@NotNull Enchantment enchantment) {
       Intrinsics.checkNotNullParameter(enchantment, "enchantment");
-      return this.meta(EnchantmentStorageMeta.class, ItemBuilder::removeStoredEnchant$lambda$0);
+      return this.meta(EnchantmentStorageMeta.class, meta -> removeStoredEnchant$lambda$0(enchantment, meta));
    }
 
    @NotNull
