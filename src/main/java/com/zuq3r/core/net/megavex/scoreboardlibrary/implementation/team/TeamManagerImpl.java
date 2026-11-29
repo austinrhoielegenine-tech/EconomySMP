@@ -246,7 +246,7 @@ public final class TeamManagerImpl implements TeamManager, PlayerDisplayable {
             this.internalPlayers.remove(var2.player());
             ((ScoreboardLibraryPlayer)Objects.requireNonNull(this.scoreboardLibrary.getPlayer(var2.player()))).teamManagerQueue().remove(this);
             if (var2.future() != null) {
-               var2.future().complete((Object)null);
+               var2.future().complete(null);
             }
          }
       }
