@@ -22,9 +22,7 @@
     <repository><id>jitpack</id><url>https://jitpack.io</url></repository>
     <repository><id>mojang</id><url>https://libraries.minecraft.net</url></repository>
     <repository><id>viaversion</id><url>https://repo.viaversion.com</url></repository>
-    <repository><id>fancyplugins</id><url>https://repo.fancyplugins.de/releases</url></repository>
     <repository><id>lunarclient</id><url>https://repo.lunarclient.dev</url></repository>
-    <repository><id>canvasmc</id><url>https://maven.canvasmc.io/snapshots</url></repository>
     <repository><id>helpch</id><url>https://repo.helpch.at/releases</url></repository>
   </repositories>
 
@@ -43,10 +41,9 @@
     <dependency><groupId>com.github.Carleslc.Simple-YAML</groupId><artifactId>Simple-Yaml</artifactId><version>1.8.4</version></dependency>
     <dependency><groupId>io.github.revxrsal</groupId><artifactId>lamp.brigadier</artifactId><version>4.0.0-rc.17</version><scope>provided</scope></dependency>
 
-    <dependency><groupId>de.oliver</groupId><artifactId>FancyHolograms</artifactId><version>[2.0,)</version><scope>provided</scope></dependency>
-    <dependency><groupId>de.oliver</groupId><artifactId>FancyNpcs</artifactId><version>[2.0,)</version><scope>provided</scope></dependency>
+    <dependency><groupId>de.oliver</groupId><artifactId>fancyholograms</artifactId><version>local</version><scope>system</scope><systemPath>${project.basedir}/libs/fancyholograms.jar</systemPath></dependency>
+    <dependency><groupId>de.oliver</groupId><artifactId>fancynpcs</artifactId><version>local</version><scope>system</scope><systemPath>${project.basedir}/libs/fancynpcs.jar</systemPath></dependency>
     <dependency><groupId>com.lunarclient</groupId><artifactId>apollo-api</artifactId><version>[1.1,)</version><scope>provided</scope></dependency>
-    <dependency><groupId>io.canvasmc</groupId><artifactId>canvas-api</artifactId><version>[1.0,)</version><scope>provided</scope></dependency>
 
     <!-- Declared in plugin.yml "libraries:" and loaded by the server at runtime -->
     <dependency><groupId>org.jetbrains.kotlin</groupId><artifactId>kotlin-stdlib</artifactId><version>${kotlin.version}</version><scope>provided</scope></dependency>
@@ -66,6 +63,27 @@
   <build>
     <finalName>Core-${project.version}</finalName>
     <plugins>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>build-helper-maven-plugin</artifactId>
+        <version>3.6.0</version>
+        <executions>
+          <execution>
+            <id>add-stubs</id>
+            <phase>generate-sources</phase>
+            <goals><goal>add-source</goal></goals>
+            <configuration><sources><source>src/stubs/java</source></sources></configuration>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>3.4.2</version>
+        <configuration>
+          <excludes><exclude>io/canvasmc/**</exclude></excludes>
+        </configuration>
+      </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>

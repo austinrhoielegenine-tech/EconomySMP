@@ -15,10 +15,14 @@ jobs:
           distribution: temurin
           java-version: '21'
           cache: maven
-      - name: Probe repos
-        continue-on-error: true
+      - name: Fetch Fancy plugin jars (API classes)
         run: |
-          for u in https://repo.fancyplugins.de/releases/de/oliver/FancyHolograms/fancyholograms-api/ https://repo.fancyplugins.de/releases/de/oliver/FancyNpcs/fancynpcs-api/ https://repo.fancyplugins.de/releases/de/oliver/FancyHolograms/FancyHolograms/ https://repo.fancyplugins.de/releases/de/oliver/fancyholograms/ https://repo.fancyplugins.de/releases/de/oliver/FancyNpcs/ ; do echo "== $u"; curl -sL "$u" | head -c 1500; echo; curl -sL "${u}maven-metadata.xml" | head -c 800; echo; done
+          mkdir -p libs
+          for p in fancyholograms fancynpcs; do
+            url=$(curl -fsSL "https://api.modrinth.com/v2/project/$p/version?loaders=%5B%22paper%22%5D" | python3 -c "import sys,json; v=json.load(sys.stdin)[0]; print([f for f in v['files'] if f.get('primary')][0]['url'])")
+            echo "$p -> $url"
+            curl -fsSL -o libs/$p.jar "$url"
+          done
       - run: mvn -B clean package
       - uses: actions/upload-artifact@v4
         with:
