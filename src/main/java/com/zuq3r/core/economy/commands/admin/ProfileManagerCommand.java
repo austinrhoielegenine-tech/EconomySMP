@@ -149,7 +149,9 @@ public final class ProfileManagerCommand {
       Profile profile = var16;
       int var7 = 0;
       sender.sendMessage(CC.INSTANCE.translate("&eLoading " + profile.getUsername() + " profile..."));
-      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> { ProfileManagerCommand.onView$lambda$1$0(profile, sender, a0); });
+      final Profile viewProfile = profile;
+      final Player viewSender = sender;
+      this.getPlugin().getFoliaScheduler().entity((Entity)viewSender).run((a0) -> { ProfileManagerCommand.onView$lambda$1$0(viewProfile, viewSender, a0); });
       return Unit.INSTANCE;
    }
 
@@ -244,7 +246,9 @@ public final class ProfileManagerCommand {
       Profile profile = var16;
       int var7 = 0;
       sender.sendMessage(CC.INSTANCE.translate("&eLoading " + profile.getUsername() + " sell history..."));
-      this.getPlugin().getFoliaScheduler().entity((Entity)sender).run((a0) -> { ProfileManagerCommand.onSellHistory$lambda$1$0(profile, sender, a0); });
+      final Profile historyProfile = profile;
+      final Player historySender = sender;
+      this.getPlugin().getFoliaScheduler().entity((Entity)historySender).run((a0) -> { ProfileManagerCommand.onSellHistory$lambda$1$0(historyProfile, historySender, a0); });
       return Unit.INSTANCE;
    }
 
@@ -596,6 +600,7 @@ public final class ProfileManagerCommand {
          targetProfile.getStats().clear();
          targetProfile.getStats().putAll(sourceProfile.getStats());
          CoroutineContext var37 = (CoroutineContext)Dispatchers.getIO();
+         final Profile profileToSave = targetProfile;
          Function2 var10001 = new SuspendFn2<Unit>((Continuation)null) {
             int label;
 
@@ -605,7 +610,7 @@ public final class ProfileManagerCommand {
                   case 0:
                      ResultKt.throwOnFailure($result);
                      var10000 = ProfileManagerCommand.this.getPlugin().getManagerHandler().getProfileManager();
-                     Profile var10001 = targetProfile;
+                     Profile var10001 = profileToSave;
                      Continuation var10002 = (Continuation)this;
                      this.label = 1;
                      if (((ProfileManager)var10000).save(var10001, var10002) == var2) {
