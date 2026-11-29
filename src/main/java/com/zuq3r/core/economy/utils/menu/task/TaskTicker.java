@@ -33,7 +33,7 @@ public abstract class TaskTicker {
    @NotNull
    private final Lazy plugin$delegate = LazyKt.lazy(TaskTicker::plugin_delegate$lambda$0);
    @NotNull
-   private final Lazy scheduler$delegate = LazyKt.lazy(TaskTicker::scheduler_delegate$lambda$0);
+   private final Lazy scheduler$delegate = LazyKt.lazy(() -> scheduler_delegate$lambda$0(this));
    private int ticks;
    private boolean finishPreRun;
    @Nullable
