@@ -221,43 +221,47 @@ public final class EnderChestListener implements Listener {
       if (var10000) {
          player.getPersistentDataContainer().remove(this.getExtraKey());
       } else {
-         Closeable var27 = (Closeable)(new ByteArrayOutputStream());
-         Throwable var28 = null;
-
          try {
-            ByteArrayOutputStream outputStream = (ByteArrayOutputStream)var27;
-            int var31 = 0;
-            Closeable it = (Closeable)(new BukkitObjectOutputStream((OutputStream)outputStream));
-            Throwable var32 = null;
+            Closeable var27 = (Closeable)(new ByteArrayOutputStream());
+            Throwable var28 = null;
 
             try {
-               BukkitObjectOutputStream dataOutput = (BukkitObjectOutputStream)it;
-               int var11 = 0;
-               dataOutput.writeInt(contents.length);
-               int var12 = 0;
+               ByteArrayOutputStream outputStream = (ByteArrayOutputStream)var27;
+               int var31 = 0;
+               Closeable it = (Closeable)(new BukkitObjectOutputStream((OutputStream)outputStream));
+               Throwable var32 = null;
 
-               for(int var13 = contents.length; var12 < var13; ++var12) {
-                  ItemStack item = contents[var12];
-                  dataOutput.writeObject(item);
+               try {
+                  BukkitObjectOutputStream dataOutput = (BukkitObjectOutputStream)it;
+                  int var11 = 0;
+                  dataOutput.writeInt(contents.length);
+                  int var12 = 0;
+
+                  for(int var13 = contents.length; var12 < var13; ++var12) {
+                     ItemStack item = contents[var12];
+                     dataOutput.writeObject(item);
+                  }
+
+                  Unit var33 = Unit.INSTANCE;
+               } catch (Throwable var23) {
+                  var32 = var23;
+                  throw var23;
+               } finally {
+                  CloseableKt.closeFinally(it, var32);
                }
 
-               Unit var33 = Unit.INSTANCE;
-            } catch (Throwable var23) {
-               var32 = var23;
-               throw var23;
+               var30 = outputStream.toByteArray();
+            } catch (Throwable var25) {
+               var28 = var25;
+               throw var25;
             } finally {
-               CloseableKt.closeFinally(it, var32);
+               CloseableKt.closeFinally(var27, var28);
             }
 
-          var30 = outputStream.toByteArray();
-         } catch (Throwable var25) {
-            var28 = var25;
-            throw var25;
-         } finally {
-            CloseableKt.closeFinally(var27, var28);
+            player.getPersistentDataContainer().set(this.getExtraKey(), PersistentDataType.BYTE_ARRAY, (byte[])var30);
+         } catch (java.io.IOException ioEx) {
+            throw new java.io.UncheckedIOException(ioEx);
          }
-
-         player.getPersistentDataContainer().set(this.getExtraKey(), PersistentDataType.BYTE_ARRAY, (byte[])var30);
       }
    }
 
