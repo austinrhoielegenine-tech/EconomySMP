@@ -60,7 +60,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
 
    @NotNull
    public String getAuthor() {
-      return "hugster";
+      return "zuq3r_";
    }
 
    @NotNull
