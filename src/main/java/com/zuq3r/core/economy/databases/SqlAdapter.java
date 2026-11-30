@@ -185,6 +185,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                            Throwable var5 = null;
 
                            Profile var26;
+                           Profile var27;
                            try {
                               Connection conn = (Connection)var2;
                               int var7 = 0;
@@ -211,7 +212,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                var27 = var10000;
                               } catch (Throwable var22) {
                                  var9 = var22;
-                                 sneakyThrow(var22);
+                                 throw sneakyThrow(var22);
                               } finally {
                                  AutoCloseableKt.closeFinally(var8, var9);
                               }
@@ -219,7 +220,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var26 = (Profile)var27;
                            } catch (Throwable var24) {
                               var5 = var24;
-                              sneakyThrow(var24);
+                              throw sneakyThrow(var24);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -228,7 +229,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -263,7 +264,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var7 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var7);
+      throw sneakyThrow(var7);
    }
 
    @Nullable
@@ -364,6 +365,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                            UUID var3 = statsUuid;
                            Throwable var4 = null;
 
+                           Profile var27;
                            try {
                               Connection conn = (Connection)var2;
                               int var6 = 0;
@@ -408,7 +410,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var28 = var10000;
                               } catch (Throwable var23) {
                                  var8 = var23;
-                                 sneakyThrow(var23);
+                                 throw sneakyThrow(var23);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -416,7 +418,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                             var27 = var28;
                            } catch (Throwable var25) {
                               var4 = var25;
-                              sneakyThrow(var25);
+                              throw sneakyThrow(var25);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -425,7 +427,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -460,7 +462,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var7 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var7);
+      throw sneakyThrow(var7);
    }
 
    @Nullable
@@ -547,6 +549,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final String captured_username_fix = username;
                Function2 var30 = new SuspendFn2<UUID>((Continuation)null) {
                   int label;
 
@@ -557,7 +560,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           String var3 = username;
+                           String var3 = captured_username_fix;
                            Throwable var4 = null;
 
                            UUID var24;
@@ -576,7 +579,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var25 = rs.next() ? UUID.fromString(rs.getString("uuid")) : null;
                               } catch (Throwable var20) {
                                  var8 = var20;
-                                 sneakyThrow(var20);
+                                 throw sneakyThrow(var20);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -584,7 +587,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var24 = var25;
                            } catch (Throwable var22) {
                               var4 = var22;
-                              sneakyThrow(var22);
+                              throw sneakyThrow(var22);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -593,7 +596,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(username);
@@ -628,7 +631,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var7 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var7);
+      throw sneakyThrow(var7);
    }
 
    @Nullable
@@ -794,7 +797,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  int $i$f$forEach = ps.executeUpdate();
                               } catch (Throwable var44) {
                                  var12 = var44;
-                                 sneakyThrow(var44);
+                                 throw sneakyThrow(var44);
                               } finally {
                                  AutoCloseableKt.closeFinally(var11, var12);
                               }
@@ -823,7 +826,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                     Unit var104 = Unit.INSTANCE;
                                  } catch (Throwable var42) {
                                     var21 = var42;
-                                    sneakyThrow(var42);
+                                    throw sneakyThrow(var42);
                                  } finally {
                                     AutoCloseableKt.closeFinally(var20, var21);
                                  }
@@ -832,7 +835,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               Unit var48 = Unit.INSTANCE;
                            } catch (Throwable var46) {
                               var5 = var46;
-                              sneakyThrow(var46);
+                              throw sneakyThrow(var46);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -841,7 +844,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(profile);
@@ -875,7 +878,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    @Nullable
@@ -990,7 +993,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  int ps_976 = ps.executeUpdate();
                               } catch (Throwable var31) {
                                  var8 = var31;
-                                 sneakyThrow(var31);
+                                 throw sneakyThrow(var31);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -1006,7 +1009,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var40 = ps.executeUpdate();
                               } catch (Throwable var29) {
                                  var8 = var29;
-                                 sneakyThrow(var29);
+                                 throw sneakyThrow(var29);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -1014,7 +1017,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var35 = Boxing.boxInt(var40);
                            } catch (Throwable var33) {
                               var4 = var33;
-                              sneakyThrow(var33);
+                              throw sneakyThrow(var33);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -1023,7 +1026,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -1057,7 +1060,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    @Nullable
@@ -1199,7 +1202,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  Unit var31 = Unit.INSTANCE;
                               } catch (Throwable var26) {
                                  var11 = var26;
-                                 sneakyThrow(var26);
+                                 throw sneakyThrow(var26);
                               } finally {
                                  AutoCloseableKt.closeFinally(var10, var11);
                               }
@@ -1207,7 +1210,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               Unit var30 = Unit.INSTANCE;
                            } catch (Throwable var28) {
                               var7 = var28;
-                              sneakyThrow(var28);
+                              throw sneakyThrow(var28);
                            } finally {
                               AutoCloseableKt.closeFinally(var4, var7);
                            }
@@ -1216,7 +1219,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(field);
@@ -1252,7 +1255,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    @Nullable
@@ -1389,7 +1392,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                        var46 = rs2.next() ? rs2.getInt(1) + 1 : 1;
                                     } catch (Throwable var38) {
                                        var16 = var38;
-                                       sneakyThrow(var38);
+                                       throw sneakyThrow(var38);
                                     } finally {
                                        AutoCloseableKt.closeFinally(var15, var16);
                                     }
@@ -1400,7 +1403,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var45 = var10000;
                               } catch (Throwable var40) {
                                  var9 = var40;
-                                 sneakyThrow(var40);
+                                 throw sneakyThrow(var40);
                               } finally {
                                  AutoCloseableKt.closeFinally(var8, var9);
                               }
@@ -1408,7 +1411,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var44 = Boxing.boxInt(var45);
                            } catch (Throwable var42) {
                               var5 = var42;
-                              sneakyThrow(var42);
+                              throw sneakyThrow(var42);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -1417,7 +1420,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -1453,7 +1456,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    public int countProfiles() {
@@ -1475,7 +1478,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            sneakyThrow(var20);
+            throw sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -1483,7 +1486,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         sneakyThrow(var22);
+         throw sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -1585,7 +1588,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var18 = list;
          } catch (Throwable var28) {
             var6 = var28;
-            sneakyThrow(var28);
+            throw sneakyThrow(var28);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -1593,7 +1596,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var19 = var18;
       } catch (Throwable var30) {
          var2 = var30;
-         sneakyThrow(var30);
+         throw sneakyThrow(var30);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -1826,7 +1829,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var40 = ps.executeUpdate();
                               } catch (Throwable var35) {
                                  var10 = var35;
-                                 sneakyThrow(var35);
+                                 throw sneakyThrow(var35);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -1834,7 +1837,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var39 = Boxing.boxInt(var40);
                            } catch (Throwable var37) {
                               var5 = var37;
-                              sneakyThrow(var37);
+                              throw sneakyThrow(var37);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -1843,7 +1846,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(team);
@@ -1877,7 +1880,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    @Nullable
@@ -1993,7 +1996,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 sneakyThrow(var19);
+                                 throw sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -2001,7 +2004,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              sneakyThrow(var21);
+                              throw sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -2010,7 +2013,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(id);
@@ -2044,7 +2047,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    public int countTeams() {
@@ -2066,7 +2069,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            sneakyThrow(var20);
+            throw sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2074,7 +2077,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         sneakyThrow(var22);
+         throw sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2112,7 +2115,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var11 = list;
          } catch (Throwable var21) {
             var6 = var21;
-            sneakyThrow(var21);
+            throw sneakyThrow(var21);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2120,7 +2123,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var12 = var11;
       } catch (Throwable var23) {
          var2 = var23;
-         sneakyThrow(var23);
+         throw sneakyThrow(var23);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2244,7 +2247,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 sneakyThrow(var21);
+                                 throw sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -2252,7 +2255,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              sneakyThrow(var23);
+                              throw sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -2261,7 +2264,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(warp);
@@ -2295,7 +2298,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    @Nullable
@@ -2411,7 +2414,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 sneakyThrow(var19);
+                                 throw sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -2419,7 +2422,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              sneakyThrow(var21);
+                              throw sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -2428,7 +2431,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(name);
@@ -2462,7 +2465,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    public int countWarps() {
@@ -2484,7 +2487,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            sneakyThrow(var20);
+            throw sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2492,7 +2495,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         sneakyThrow(var22);
+         throw sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2539,7 +2542,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var12 = list;
          } catch (Throwable var22) {
             var6 = var22;
-            sneakyThrow(var22);
+            throw sneakyThrow(var22);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2547,7 +2550,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var13 = var12;
       } catch (Throwable var24) {
          var2 = var24;
-         sneakyThrow(var24);
+         throw sneakyThrow(var24);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2672,7 +2675,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 sneakyThrow(var21);
+                                 throw sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -2680,7 +2683,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              sneakyThrow(var23);
+                              throw sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -2689,7 +2692,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(bounty);
@@ -2723,7 +2726,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    @Nullable
@@ -2839,7 +2842,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 sneakyThrow(var19);
+                                 throw sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -2847,7 +2850,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              sneakyThrow(var21);
+                              throw sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -2856,7 +2859,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(id);
@@ -2890,7 +2893,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    public int countBounties() {
@@ -2912,7 +2915,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            sneakyThrow(var20);
+            throw sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2920,7 +2923,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         sneakyThrow(var22);
+         throw sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2960,7 +2963,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var11 = list;
          } catch (Throwable var21) {
             var6 = var21;
-            sneakyThrow(var21);
+            throw sneakyThrow(var21);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2968,7 +2971,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var12 = var11;
       } catch (Throwable var23) {
          var2 = var23;
-         sneakyThrow(var23);
+         throw sneakyThrow(var23);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -3093,7 +3096,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 sneakyThrow(var21);
+                                 throw sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -3101,7 +3104,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              sneakyThrow(var23);
+                              throw sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -3110,7 +3113,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(cuboid);
@@ -3144,7 +3147,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    @Nullable
@@ -3260,7 +3263,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 sneakyThrow(var19);
+                                 throw sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -3268,7 +3271,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              sneakyThrow(var21);
+                              throw sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -3277,7 +3280,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(name);
@@ -3311,7 +3314,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    public int countCuboids() {
@@ -3333,7 +3336,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            sneakyThrow(var20);
+            throw sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -3341,7 +3344,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         sneakyThrow(var22);
+         throw sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -3381,7 +3384,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var12 = list;
          } catch (Throwable var22) {
             var6 = var22;
-            sneakyThrow(var22);
+            throw sneakyThrow(var22);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -3389,7 +3392,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var13 = var12;
       } catch (Throwable var24) {
          var2 = var24;
-         sneakyThrow(var24);
+         throw sneakyThrow(var24);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -3515,7 +3518,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 sneakyThrow(var21);
+                                 throw sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -3523,7 +3526,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              sneakyThrow(var23);
+                              throw sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -3532,7 +3535,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(booster);
@@ -3566,7 +3569,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    private final void loadSellHistoryFor(UUID uuid, Profile profile) {
@@ -3599,7 +3602,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             Unit var33 = Unit.INSTANCE;
          } catch (Throwable var28) {
             var8 = var28;
-            sneakyThrow(var28);
+            throw sneakyThrow(var28);
          } finally {
             AutoCloseableKt.closeFinally(var7, var8);
          }
@@ -3607,7 +3610,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          Unit var32 = Unit.INSTANCE;
       } catch (Throwable var30) {
          var4 = var30;
-         sneakyThrow(var30);
+         throw sneakyThrow(var30);
       } finally {
          AutoCloseableKt.closeFinally(var3, var4);
       }
@@ -3727,7 +3730,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 sneakyThrow(var19);
+                                 throw sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -3735,7 +3738,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              sneakyThrow(var21);
+                              throw sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -3744,7 +3747,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(uuid);
@@ -3778,7 +3781,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    public int countBoosters() {
@@ -3800,7 +3803,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            sneakyThrow(var20);
+            throw sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -3808,7 +3811,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         sneakyThrow(var22);
+         throw sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -3850,7 +3853,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var11 = list;
          } catch (Throwable var21) {
             var6 = var21;
-            sneakyThrow(var21);
+            throw sneakyThrow(var21);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -3858,7 +3861,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var12 = var11;
       } catch (Throwable var23) {
          var2 = var23;
-         sneakyThrow(var23);
+         throw sneakyThrow(var23);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -3984,7 +3987,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 sneakyThrow(var21);
+                                 throw sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -3992,7 +3995,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              sneakyThrow(var23);
+                              throw sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -4001,7 +4004,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(portal);
@@ -4035,7 +4038,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    @Nullable
@@ -4151,7 +4154,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 sneakyThrow(var19);
+                                 throw sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -4159,7 +4162,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              sneakyThrow(var21);
+                              throw sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -4168,7 +4171,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = SpillingKt.nullOutSpilledVariable(name);
@@ -4202,7 +4205,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var8);
+      throw sneakyThrow(var8);
    }
 
    public int countPortals() {
@@ -4224,7 +4227,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            sneakyThrow(var20);
+            throw sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -4232,7 +4235,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         sneakyThrow(var22);
+         throw sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -4345,7 +4348,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  int it_4285 = it.executeUpdate("DELETE FROM profiles");
                               } catch (Throwable var30) {
                                  var7 = var30;
-                                 sneakyThrow(var30);
+                                 throw sneakyThrow(var30);
                               } finally {
                                  AutoCloseableKt.closeFinally(var6, var7);
                               }
@@ -4360,7 +4363,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var39 = it.executeUpdate("DELETE FROM sell_history");
                               } catch (Throwable var28) {
                                  var7 = var28;
-                                 sneakyThrow(var28);
+                                 throw sneakyThrow(var28);
                               } finally {
                                  AutoCloseableKt.closeFinally(var6, var7);
                               }
@@ -4368,7 +4371,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var34 = Boxing.boxInt(var39);
                            } catch (Throwable var32) {
                               var3 = var32;
-                              sneakyThrow(var32);
+                              throw sneakyThrow(var32);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var3);
                            }
@@ -4377,7 +4380,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = $this$withLock_u24default$iv;
@@ -4410,7 +4413,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var24 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var24);
+      throw sneakyThrow(var24);
    }
 
    @Nullable
@@ -4519,7 +4522,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var23 = it.executeUpdate("DELETE FROM teams");
                               } catch (Throwable var18) {
                                  var7 = var18;
-                                 sneakyThrow(var18);
+                                 throw sneakyThrow(var18);
                               } finally {
                                  AutoCloseableKt.closeFinally(var6, var7);
                               }
@@ -4527,7 +4530,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var22 = Boxing.boxInt(var23);
                            } catch (Throwable var20) {
                               var3 = var20;
-                              sneakyThrow(var20);
+                              throw sneakyThrow(var20);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var3);
                            }
@@ -4536,7 +4539,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = $this$withLock_u24default$iv;
@@ -4569,7 +4572,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var24 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var24);
+      throw sneakyThrow(var24);
    }
 
    @Nullable
@@ -4678,7 +4681,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var23 = it.executeUpdate("DELETE FROM bounties");
                               } catch (Throwable var18) {
                                  var7 = var18;
-                                 sneakyThrow(var18);
+                                 throw sneakyThrow(var18);
                               } finally {
                                  AutoCloseableKt.closeFinally(var6, var7);
                               }
@@ -4686,7 +4689,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var22 = Boxing.boxInt(var23);
                            } catch (Throwable var20) {
                               var3 = var20;
-                              sneakyThrow(var20);
+                              throw sneakyThrow(var20);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var3);
                            }
@@ -4695,7 +4698,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         default:
                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                      }
-                  } catch (SQLException e) { throw new IllegalStateException("SQL coroutine operation failed", e); }
+                  } catch (Exception e) { if (e instanceof RuntimeException) { throw (RuntimeException) e; } throw new IllegalStateException("SQL coroutine operation failed", e); }
                   }
                };
                $continuation.L$0 = $this$withLock_u24default$iv;
@@ -4728,7 +4731,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var24 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      sneakyThrow(var24);
+      throw sneakyThrow(var24);
    }
 
    private Profile rsToProfile(ResultSet rs) {
@@ -4962,6 +4965,6 @@ public final class SqlAdapter implements DatabaseAdapter {
       }
    }
    @SuppressWarnings("unchecked")
-   private static <T extends Throwable> void sneakyThrow(Throwable t) throws T { throw (T)t; }
+   private static <T extends Throwable> RuntimeException sneakyThrow(Throwable t) throws T { throw (T)t; }
 
-   }
+}
