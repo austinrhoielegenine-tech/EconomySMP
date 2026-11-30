@@ -17,6 +17,14 @@ public final class CuyPlugin extends JavaPlugin {
    public void onEnable() {
       INSTANCE = this;
       this.saveDefaultConfig();
+      saveResource("license.yml", false);
+      if (!LicenseValidator.validate(this)) {
+         getLogger().severe("Invalid license key!");
+         getLogger().severe("License verification failed.");
+         getLogger().severe("EconomySMPCore disabled.");
+         getServer().getPluginManager().disablePlugin(this);
+         return;
+      }
       ResourceManager.copyResources(this, "economy");
       EconomyPlugin var1 = new EconomyPlugin();
       this.cuyLoader = var1;
@@ -29,6 +37,5 @@ public final class CuyPlugin extends JavaPlugin {
       if (var10000 != null) {
          var10000.onDisable();
       }
-
    }
 }
