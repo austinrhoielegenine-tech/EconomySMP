@@ -61,7 +61,7 @@
   </dependencies>
 
   <build>
-    <finalName>Core-${project.version}</finalName>
+    <finalName>EconomySMPCore-${project.version}</finalName>
     <plugins>
       <plugin>
         <groupId>org.codehaus.mojo</groupId>
