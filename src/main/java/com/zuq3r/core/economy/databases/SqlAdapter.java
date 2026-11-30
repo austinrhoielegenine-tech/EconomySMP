@@ -80,13 +80,13 @@ public final class SqlAdapter implements DatabaseAdapter {
       this.gson = new Gson();
    }
 
-   private final String placeholders(int n) {
+   private String placeholders(int n) {
       return com.zuq3r.core.economy.utils.KtDefaults.joinToString$default((Iterable)(new IntRange(1, n)), (CharSequence)",", (CharSequence)null, (CharSequence)null, 0, (CharSequence)null, (kotlin.jvm.functions.Function1)((Object __x) -> SqlAdapter.placeholders$lambda$0((Integer)__x)), 30, (Object)null);
    }
 
    @Nullable
-   public Object loadProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
-      final UUID queryUuid = uuid;
+   public Object loadProfile(@NotNull UUID uuid, @NotNull Continuation<? super Profile> $completion) {
+      UUID queryUuid = uuid;
       Object var27 = null;
       class $Cont1_10219 extends ContinuationImpl {
          $Cont1_10219(Continuation<Object> c) {
@@ -211,7 +211,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                var27 = var10000;
                               } catch (Throwable var22) {
                                  var9 = var22;
-                                 throw var22;
+                                 sneakyThrow(var22);
                               } finally {
                                  AutoCloseableKt.closeFinally(var8, var9);
                               }
@@ -219,7 +219,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var26 = (Profile)var27;
                            } catch (Throwable var24) {
                               var5 = var24;
-                              throw var24;
+                              sneakyThrow(var24);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -263,12 +263,12 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var7 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var7;
+      sneakyThrow(var7);
    }
 
    @Nullable
-   public Object loadStatsOnly(@NotNull final UUID uuid, @NotNull Continuation<? super Profile> $completion) {
-      final UUID statsUuid = uuid;
+   public Object loadStatsOnly(@NotNull UUID uuid, @NotNull Continuation<? super Profile> $completion) {
+      UUID statsUuid = uuid;
       Object var27 = null;
       class $Cont2_90426 extends ContinuationImpl {
          $Cont2_90426(Continuation<Object> c) {
@@ -408,7 +408,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var28 = var10000;
                               } catch (Throwable var23) {
                                  var8 = var23;
-                                 throw var23;
+                                 sneakyThrow(var23);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -416,7 +416,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                             var27 = var28;
                            } catch (Throwable var25) {
                               var4 = var25;
-                              throw var25;
+                              sneakyThrow(var25);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -460,11 +460,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var7 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var7;
+      sneakyThrow(var7);
    }
 
    @Nullable
-   public Object playerExistsByUsername(@NotNull final String username, @NotNull Continuation<? super UUID> $completion) {
+   public Object playerExistsByUsername(@NotNull String username, @NotNull Continuation<? super UUID> $completion) {
       Object var27 = null;
       class $Cont3_88603 extends ContinuationImpl {
          $Cont3_88603(Continuation<Object> c) {
@@ -576,7 +576,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var25 = rs.next() ? UUID.fromString(rs.getString("uuid")) : null;
                               } catch (Throwable var20) {
                                  var8 = var20;
-                                 throw var20;
+                                 sneakyThrow(var20);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -584,7 +584,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var24 = var25;
                            } catch (Throwable var22) {
                               var4 = var22;
-                              throw var22;
+                              sneakyThrow(var22);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -628,11 +628,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var7 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var7;
+      sneakyThrow(var7);
    }
 
    @Nullable
-   public Object saveProfile(@NotNull final Profile profile, @NotNull Continuation<? super Unit> $completion) {
+   public Object saveProfile(@NotNull Profile profile, @NotNull Continuation<? super Unit> $completion) {
       Object var28 = null;
       class $Cont4_5765 extends ContinuationImpl {
          $Cont4_5765(Continuation<Object> c) {
@@ -793,7 +793,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  int $i$f$forEach = ps.executeUpdate();
                               } catch (Throwable var44) {
                                  var12 = var44;
-                                 throw var44;
+                                 sneakyThrow(var44);
                               } finally {
                                  AutoCloseableKt.closeFinally(var11, var12);
                               }
@@ -822,7 +822,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                     Unit var104 = Unit.INSTANCE;
                                  } catch (Throwable var42) {
                                     var21 = var42;
-                                    throw var42;
+                                    sneakyThrow(var42);
                                  } finally {
                                     AutoCloseableKt.closeFinally(var20, var21);
                                  }
@@ -831,7 +831,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               Unit var48 = Unit.INSTANCE;
                            } catch (Throwable var46) {
                               var5 = var46;
-                              throw var46;
+                              sneakyThrow(var46);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -874,11 +874,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    @Nullable
-   public Object deleteProfile(@NotNull final UUID uuid, @NotNull Continuation<? super Unit> $completion) {
+   public Object deleteProfile(@NotNull UUID uuid, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont5_11022 extends ContinuationImpl {
          $Cont5_11022(Continuation<Object> c) {
@@ -988,7 +988,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  int ps_976 = ps.executeUpdate();
                               } catch (Throwable var31) {
                                  var8 = var31;
-                                 throw var31;
+                                 sneakyThrow(var31);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -1004,7 +1004,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var40 = ps.executeUpdate();
                               } catch (Throwable var29) {
                                  var8 = var29;
-                                 throw var29;
+                                 sneakyThrow(var29);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -1012,7 +1012,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var35 = Boxing.boxInt(var40);
                            } catch (Throwable var33) {
                               var4 = var33;
-                              throw var33;
+                              sneakyThrow(var33);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -1055,11 +1055,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    @Nullable
-   public Object getLeaderboard(@NotNull final String field, final int limit, @NotNull Continuation<? super List<LeaderboardEntry>> $completion) {
+   public Object getLeaderboard(@NotNull String field, int limit, @NotNull Continuation<? super List<LeaderboardEntry>> $completion) {
       Object var29 = null;
       class $Cont6_41730 extends ContinuationImpl {
          $Cont6_41730(Continuation<Object> c) {
@@ -1195,7 +1195,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  Unit var31 = Unit.INSTANCE;
                               } catch (Throwable var26) {
                                  var11 = var26;
-                                 throw var26;
+                                 sneakyThrow(var26);
                               } finally {
                                  AutoCloseableKt.closeFinally(var10, var11);
                               }
@@ -1203,7 +1203,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               Unit var30 = Unit.INSTANCE;
                            } catch (Throwable var28) {
                               var7 = var28;
-                              throw var28;
+                              sneakyThrow(var28);
                            } finally {
                               AutoCloseableKt.closeFinally(var4, var7);
                            }
@@ -1248,11 +1248,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    @Nullable
-   public Object getRank(@NotNull final UUID uuid, @NotNull final String field, @NotNull Continuation<? super Integer> $completion) {
+   public Object getRank(@NotNull UUID uuid, @NotNull String field, @NotNull Continuation<? super Integer> $completion) {
       Object var29 = null;
       class $Cont7_36320 extends ContinuationImpl {
          $Cont7_36320(Continuation<Object> c) {
@@ -1383,7 +1383,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                        var46 = rs2.next() ? rs2.getInt(1) + 1 : 1;
                                     } catch (Throwable var38) {
                                        var16 = var38;
-                                       throw var38;
+                                       sneakyThrow(var38);
                                     } finally {
                                        AutoCloseableKt.closeFinally(var15, var16);
                                     }
@@ -1394,7 +1394,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var45 = var10000;
                               } catch (Throwable var40) {
                                  var9 = var40;
-                                 throw var40;
+                                 sneakyThrow(var40);
                               } finally {
                                  AutoCloseableKt.closeFinally(var8, var9);
                               }
@@ -1402,7 +1402,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var44 = Boxing.boxInt(var45);
                            } catch (Throwable var42) {
                               var5 = var42;
-                              throw var42;
+                              sneakyThrow(var42);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -1447,7 +1447,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    public int countProfiles() {
@@ -1469,7 +1469,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            throw var20;
+            sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -1477,7 +1477,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         throw var22;
+         sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -1579,7 +1579,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var18 = list;
          } catch (Throwable var28) {
             var6 = var28;
-            throw var28;
+            sneakyThrow(var28);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -1587,7 +1587,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var19 = var18;
       } catch (Throwable var30) {
          var2 = var30;
-         throw var30;
+         sneakyThrow(var30);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -1596,7 +1596,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    @Nullable
-   public Object saveTeam(@NotNull final Team team, @NotNull Continuation<? super Unit> $completion) {
+   public Object saveTeam(@NotNull Team team, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont8_81375 extends ContinuationImpl {
          $Cont8_81375(Continuation<Object> c) {
@@ -1819,7 +1819,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var40 = ps.executeUpdate();
                               } catch (Throwable var35) {
                                  var10 = var35;
-                                 throw var35;
+                                 sneakyThrow(var35);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -1827,7 +1827,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var39 = Boxing.boxInt(var40);
                            } catch (Throwable var37) {
                               var5 = var37;
-                              throw var37;
+                              sneakyThrow(var37);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -1870,11 +1870,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    @Nullable
-   public Object deleteTeam(@NotNull final String id, @NotNull Continuation<? super Unit> $completion) {
+   public Object deleteTeam(@NotNull String id, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont9_20608 extends ContinuationImpl {
          $Cont9_20608(Continuation<Object> c) {
@@ -1985,7 +1985,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 throw var19;
+                                 sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -1993,7 +1993,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              throw var21;
+                              sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -2036,7 +2036,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    public int countTeams() {
@@ -2058,7 +2058,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            throw var20;
+            sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2066,7 +2066,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         throw var22;
+         sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2104,7 +2104,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var11 = list;
          } catch (Throwable var21) {
             var6 = var21;
-            throw var21;
+            sneakyThrow(var21);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2112,7 +2112,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var12 = var11;
       } catch (Throwable var23) {
          var2 = var23;
-         throw var23;
+         sneakyThrow(var23);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2121,7 +2121,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    @Nullable
-   public Object saveWarp(@NotNull final Warp warp, @NotNull Continuation<? super Unit> $completion) {
+   public Object saveWarp(@NotNull Warp warp, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont10_54665 extends ContinuationImpl {
          $Cont10_54665(Continuation<Object> c) {
@@ -2235,7 +2235,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 throw var21;
+                                 sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -2243,7 +2243,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              throw var23;
+                              sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -2286,11 +2286,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    @Nullable
-   public Object deleteWarp(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
+   public Object deleteWarp(@NotNull String name, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont11_37227 extends ContinuationImpl {
          $Cont11_37227(Continuation<Object> c) {
@@ -2401,7 +2401,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 throw var19;
+                                 sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -2409,7 +2409,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              throw var21;
+                              sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -2452,7 +2452,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    public int countWarps() {
@@ -2474,7 +2474,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            throw var20;
+            sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2482,7 +2482,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         throw var22;
+         sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2529,7 +2529,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var12 = list;
          } catch (Throwable var22) {
             var6 = var22;
-            throw var22;
+            sneakyThrow(var22);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2537,7 +2537,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var13 = var12;
       } catch (Throwable var24) {
          var2 = var24;
-         throw var24;
+         sneakyThrow(var24);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2546,7 +2546,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    @Nullable
-   public Object saveBounty(@NotNull final Bounty bounty, @NotNull Continuation<? super Unit> $completion) {
+   public Object saveBounty(@NotNull Bounty bounty, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont12_76829 extends ContinuationImpl {
          $Cont12_76829(Continuation<Object> c) {
@@ -2661,7 +2661,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 throw var21;
+                                 sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -2669,7 +2669,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              throw var23;
+                              sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -2712,11 +2712,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    @Nullable
-   public Object deleteBounty(@NotNull final String id, @NotNull Continuation<? super Unit> $completion) {
+   public Object deleteBounty(@NotNull String id, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont13_22668 extends ContinuationImpl {
          $Cont13_22668(Continuation<Object> c) {
@@ -2827,7 +2827,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 throw var19;
+                                 sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -2835,7 +2835,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              throw var21;
+                              sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -2878,7 +2878,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    public int countBounties() {
@@ -2900,7 +2900,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            throw var20;
+            sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2908,7 +2908,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         throw var22;
+         sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2948,7 +2948,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var11 = list;
          } catch (Throwable var21) {
             var6 = var21;
-            throw var21;
+            sneakyThrow(var21);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -2956,7 +2956,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var12 = var11;
       } catch (Throwable var23) {
          var2 = var23;
-         throw var23;
+         sneakyThrow(var23);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -2965,7 +2965,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    @Nullable
-   public Object saveCuboid(@NotNull final Cuboid cuboid, @NotNull Continuation<? super Unit> $completion) {
+   public Object saveCuboid(@NotNull Cuboid cuboid, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont14_35083 extends ContinuationImpl {
          $Cont14_35083(Continuation<Object> c) {
@@ -3080,7 +3080,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 throw var21;
+                                 sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -3088,7 +3088,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              throw var23;
+                              sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -3131,11 +3131,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    @Nullable
-   public Object deleteCuboid(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
+   public Object deleteCuboid(@NotNull String name, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont15_61430 extends ContinuationImpl {
          $Cont15_61430(Continuation<Object> c) {
@@ -3246,7 +3246,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 throw var19;
+                                 sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -3254,7 +3254,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              throw var21;
+                              sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -3297,7 +3297,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    public int countCuboids() {
@@ -3319,7 +3319,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            throw var20;
+            sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -3327,7 +3327,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         throw var22;
+         sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -3367,7 +3367,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var12 = list;
          } catch (Throwable var22) {
             var6 = var22;
-            throw var22;
+            sneakyThrow(var22);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -3375,7 +3375,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var13 = var12;
       } catch (Throwable var24) {
          var2 = var24;
-         throw var24;
+         sneakyThrow(var24);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -3384,7 +3384,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    @Nullable
-   public Object saveBooster(@NotNull final Booster booster, @NotNull Continuation<? super Unit> $completion) {
+   public Object saveBooster(@NotNull Booster booster, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont16_47354 extends ContinuationImpl {
          $Cont16_47354(Continuation<Object> c) {
@@ -3500,7 +3500,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 throw var21;
+                                 sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -3508,7 +3508,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              throw var23;
+                              sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -3551,7 +3551,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    private final void loadSellHistoryFor(UUID uuid, Profile profile) {
@@ -3584,7 +3584,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             Unit var33 = Unit.INSTANCE;
          } catch (Throwable var28) {
             var8 = var28;
-            throw var28;
+            sneakyThrow(var28);
          } finally {
             AutoCloseableKt.closeFinally(var7, var8);
          }
@@ -3592,7 +3592,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          Unit var32 = Unit.INSTANCE;
       } catch (Throwable var30) {
          var4 = var30;
-         throw var30;
+         sneakyThrow(var30);
       } finally {
          AutoCloseableKt.closeFinally(var3, var4);
       }
@@ -3600,7 +3600,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    @Nullable
-   public Object deleteBooster(@NotNull final UUID uuid, @NotNull Continuation<? super Unit> $completion) {
+   public Object deleteBooster(@NotNull UUID uuid, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont17_52813 extends ContinuationImpl {
          $Cont17_52813(Continuation<Object> c) {
@@ -3711,7 +3711,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 throw var19;
+                                 sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -3719,7 +3719,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              throw var21;
+                              sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -3762,7 +3762,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    public int countBoosters() {
@@ -3784,7 +3784,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            throw var20;
+            sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -3792,7 +3792,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         throw var22;
+         sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -3834,7 +3834,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var11 = list;
          } catch (Throwable var21) {
             var6 = var21;
-            throw var21;
+            sneakyThrow(var21);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -3842,7 +3842,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var12 = var11;
       } catch (Throwable var23) {
          var2 = var23;
-         throw var23;
+         sneakyThrow(var23);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -3851,7 +3851,7 @@ public final class SqlAdapter implements DatabaseAdapter {
    }
 
    @Nullable
-   public Object savePortal(@NotNull final Portal portal, @NotNull Continuation<? super Unit> $completion) {
+   public Object savePortal(@NotNull Portal portal, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont18_97353 extends ContinuationImpl {
          $Cont18_97353(Continuation<Object> c) {
@@ -3967,7 +3967,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var26 = ps.executeUpdate();
                               } catch (Throwable var21) {
                                  var10 = var21;
-                                 throw var21;
+                                 sneakyThrow(var21);
                               } finally {
                                  AutoCloseableKt.closeFinally(var9, var10);
                               }
@@ -3975,7 +3975,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var25 = Boxing.boxInt(var26);
                            } catch (Throwable var23) {
                               var5 = var23;
-                              throw var23;
+                              sneakyThrow(var23);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var5);
                            }
@@ -4018,11 +4018,11 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    @Nullable
-   public Object deletePortal(@NotNull final String name, @NotNull Continuation<? super Unit> $completion) {
+   public Object deletePortal(@NotNull String name, @NotNull Continuation<? super Unit> $completion) {
       Object var27 = null;
       class $Cont19_92372 extends ContinuationImpl {
          $Cont19_92372(Continuation<Object> c) {
@@ -4133,7 +4133,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var24 = ps.executeUpdate();
                               } catch (Throwable var19) {
                                  var8 = var19;
-                                 throw var19;
+                                 sneakyThrow(var19);
                               } finally {
                                  AutoCloseableKt.closeFinally(var7, var8);
                               }
@@ -4141,7 +4141,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var23 = Boxing.boxInt(var24);
                            } catch (Throwable var21) {
                               var4 = var21;
-                              throw var21;
+                              sneakyThrow(var21);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var4);
                            }
@@ -4184,7 +4184,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var8 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var8;
+      sneakyThrow(var8);
    }
 
    public int countPortals() {
@@ -4206,7 +4206,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             var10 = rs.next() ? rs.getInt(1) : 0;
          } catch (Throwable var20) {
             var6 = var20;
-            throw var20;
+            sneakyThrow(var20);
          } finally {
             AutoCloseableKt.closeFinally(var5, var6);
          }
@@ -4214,7 +4214,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          var11 = var10;
       } catch (Throwable var22) {
          var2 = var22;
-         throw var22;
+         sneakyThrow(var22);
       } finally {
          AutoCloseableKt.closeFinally(var1, var2);
       }
@@ -4327,7 +4327,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  int it_4285 = it.executeUpdate("DELETE FROM profiles");
                               } catch (Throwable var30) {
                                  var7 = var30;
-                                 throw var30;
+                                 sneakyThrow(var30);
                               } finally {
                                  AutoCloseableKt.closeFinally(var6, var7);
                               }
@@ -4342,7 +4342,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var39 = it.executeUpdate("DELETE FROM sell_history");
                               } catch (Throwable var28) {
                                  var7 = var28;
-                                 throw var28;
+                                 sneakyThrow(var28);
                               } finally {
                                  AutoCloseableKt.closeFinally(var6, var7);
                               }
@@ -4350,7 +4350,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var34 = Boxing.boxInt(var39);
                            } catch (Throwable var32) {
                               var3 = var32;
-                              throw var32;
+                              sneakyThrow(var32);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var3);
                            }
@@ -4392,7 +4392,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var24 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var24;
+      sneakyThrow(var24);
    }
 
    @Nullable
@@ -4501,7 +4501,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var23 = it.executeUpdate("DELETE FROM teams");
                               } catch (Throwable var18) {
                                  var7 = var18;
-                                 throw var18;
+                                 sneakyThrow(var18);
                               } finally {
                                  AutoCloseableKt.closeFinally(var6, var7);
                               }
@@ -4509,7 +4509,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var22 = Boxing.boxInt(var23);
                            } catch (Throwable var20) {
                               var3 = var20;
-                              throw var20;
+                              sneakyThrow(var20);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var3);
                            }
@@ -4551,7 +4551,7 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var24 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var24;
+      sneakyThrow(var24);
    }
 
    @Nullable
@@ -4660,7 +4660,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                                  var23 = it.executeUpdate("DELETE FROM bounties");
                               } catch (Throwable var18) {
                                  var7 = var18;
-                                 throw var18;
+                                 sneakyThrow(var18);
                               } finally {
                                  AutoCloseableKt.closeFinally(var6, var7);
                               }
@@ -4668,7 +4668,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                               var22 = Boxing.boxInt(var23);
                            } catch (Throwable var20) {
                               var3 = var20;
-                              throw var20;
+                              sneakyThrow(var20);
                            } finally {
                               AutoCloseableKt.closeFinally(var2, var3);
                            }
@@ -4710,10 +4710,10 @@ public final class SqlAdapter implements DatabaseAdapter {
 
       Throwable var24 = var10000;
       $this$withLock_u24default$iv.unlock(owner$iv);
-      throw var24;
+      sneakyThrow(var24);
    }
 
-   private final Profile rsToProfile(ResultSet rs) {
+   private Profile rsToProfile(ResultSet rs) {
       try {
       UUID var10002 = UUID.fromString(rs.getString("uuid"));
       Intrinsics.checkNotNullExpressionValue(var10002, "fromString(...)");
@@ -4943,4 +4943,7 @@ public final class SqlAdapter implements DatabaseAdapter {
          this();
       }
    }
+   @SuppressWarnings("unchecked")
+   private static <T extends Throwable> void sneakyThrow(Throwable t) throws T { throw (T)t; }
+
 }
