@@ -27,13 +27,9 @@ jobs:
             curl -fsSL -o libs/$p.jar "$url"
           done
       - run: mvn -B clean package
-      - name: Package named ZIP
-        run: |
-          mkdir -p target/package
-          cp target/EconomySMPCore-*.jar target/package/EconomySMPCore.jar
-          cd target/package
-          zip -j ../EconomySMPCore.zip EconomySMPCore.jar
       - uses: actions/upload-artifact@v4
         with:
           name: EconomySMPCore
-          path: target/EconomySMPCore.zip
+          path: target/EconomySMPCore-*.jar
+          if-no-files-found: error
+          compression-level: 0
