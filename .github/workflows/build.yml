@@ -36,6 +36,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: EconomySMPCore
-          path: |
-            target/EconomySMPCore-*.jar
-            target/EconomySMPCore.zip
+          path: target/EconomySMPCore.zip
