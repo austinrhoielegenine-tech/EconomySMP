@@ -18,7 +18,7 @@ final class LicenseValidator {
         try {
             YamlConfiguration cfg = YamlConfiguration.loadConfiguration(
                     new java.io.File(plugin.getDataFolder(), "license.yml"));
-            String key = cfg.getString("LICENSE-KEY", "").trim();
+            String key = cfg.getString("LICENSE-KEY", "").trim().toUpperCase().replace("-", "");
             if (!key.matches("[A-Z0-9]{12}")) return false;
 
             HttpURLConnection connection = (HttpURLConnection) new URL(LICENSE_ENDPOINT).openConnection();
