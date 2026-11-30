@@ -19,6 +19,7 @@ final class LicenseValidator {
             YamlConfiguration cfg = YamlConfiguration.loadConfiguration(
                     new java.io.File(plugin.getDataFolder(), "license.yml"));
             String key = cfg.getString("LICENSE-KEY", "").trim().toUpperCase().replace("-", "");
+            String serverIp = cfg.getString("SERVER-IP", "").trim();
             if (!key.matches("[A-Z0-9]{12}")) return false;
 
             HttpURLConnection connection = (HttpURLConnection) new URL(LICENSE_ENDPOINT).openConnection();
@@ -29,7 +30,8 @@ final class LicenseValidator {
                 connection.setDoOutput(true);
                 connection.setRequestProperty("Content-Type", "application/json");
                 byte[] payload = new JSONObject().put("license_key", key)
-                        .put("product", "EconomySMPCore").toString().getBytes(StandardCharsets.UTF_8);
+                        .put("product", "EconomySMPCore").put("server_ip", serverIp)
+                        .toString().getBytes(StandardCharsets.UTF_8);
                 try (OutputStream os = connection.getOutputStream()) { os.write(payload); }
                 if (connection.getResponseCode() != 200) return false;
                 try (var input = connection.getInputStream()) {
