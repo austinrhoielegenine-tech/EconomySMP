@@ -1,0 +1,94 @@
+# Spawner Shop Menu
+SPAWNER-MENU:
+  TITLE: "&8ѕʜᴏᴘ - sᴘᴀᴡɴᴇʀ"
+  SIZE: 27
+  PIG-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dPig Spawner"
+    SLOT: 9
+    PRICE-PER-UNIT: 150000.0
+    LORE:
+      - "&fBuy price: &a$150,000"
+    COMMAND: "as give %player% PIG %amount%"
+    GIVE-ITEM: false
+  COW-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dCow Spawner"
+    SLOT: 10
+    PRICE-PER-UNIT: 200000.0
+    LORE:
+      - "&fBuy price: &a$200,000"
+    COMMAND: "as give %player% COW %amount%"
+    GIVE-ITEM: false
+  ZOMBIE-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dZombie Spawner"
+    SLOT: 11
+    PRICE-PER-UNIT: 250000.0
+    LORE:
+      - "&fBuy price: &a$250,000"
+    COMMAND: "as give %player% ZOMBIE %amount%"
+    GIVE-ITEM: false
+  SPIDER-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpider Spawner"
+    SLOT: 12
+    PRICE-PER-UNIT: 350000.0
+    LORE:
+      - "&fBuy price: &a$350,000"
+    COMMAND: "as give %player% SPIDER %amount%"
+    GIVE-ITEM: false
+  SKELETON-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSkeleton Spawner"
+    SLOT: 13
+    PRICE-PER-UNIT: 550000.0
+    LORE:
+      - "&fBuy price: &a$550,000"
+    COMMAND: "as give %player% SKELETON %amount%"
+    GIVE-ITEM: false
+  CREEPER-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dCreeper Spawner"
+    SLOT: 14
+    PRICE-PER-UNIT: 750000.0
+    LORE:
+      - "&fBuy price: &a$750,000"
+    COMMAND: "as give %player% CREEPER %amount%"
+    GIVE-ITEM: false
+  PIGLIN-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dPiglin Spawner"
+    SLOT: 15
+    PRICE-PER-UNIT: 850000.0
+    LORE:
+      - "&fBuy price: &a$850,000"
+    COMMAND: "as give %player% PIGLIN %amount%"
+    GIVE-ITEM: false
+  BLAZE-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dBlaze Spawner"
+    SLOT: 16
+    PRICE-PER-UNIT: 1000000.0
+    LORE:
+      - "&fBuy price: &a$1,000,000"
+    COMMAND: "as give %player% BLAZE %amount%"
+    GIVE-ITEM: false
+  IRON-GOLEM-SPAWNER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dIron Golem Spawner"
+    SLOT: 17
+    PRICE-PER-UNIT: 1200000.0
+    LORE:
+      - "&fBuy price: &a$1,200,000"
+    COMMAND: "as give %player% IRON_GOLEM %amount%"
+    GIVE-ITEM: false
