@@ -78,7 +78,7 @@ public final class CategoryButton extends Button {
       }
 
       List activeLore = var10000;
-      return (new ItemBuilder(this.material)).name(this.displayName).addLore(activeLore).build();
+      ItemBuilder builder = new ItemBuilder(this.material);\n      if (!this.displayName.isBlank()) {\n         builder.name(this.displayName);\n      }\n      return builder.addLore(activeLore).build();
    }
 
    public void clicked(@NotNull Player player, @NotNull ClickType clickType) {
