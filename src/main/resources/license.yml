@@ -1,0 +1,5 @@
+# EconomySMPCore licensing configuration
+# The dashboard issues 12-character keys and manages the IP allowlist.
+LICENSE-KEY: ""
+# Set this to your licensing API's validation route.
+LICENSE-API: "https://CHANGE-ME/api/license/validate"
