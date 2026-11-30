@@ -1,0 +1,67 @@
+# Nether Shop Menu
+NETHER-MENU:
+  TITLE: "&8ѕʜᴏᴘ - ɴᴇᴛʜᴇʀ"
+  SIZE: 27
+  BLAZE-ROD-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "BLAZE_ROD"
+    DISPLAY-NAME: "&fBlaze Rod"
+    SLOT: 9
+    PRICE-PER-UNIT: 150.0
+    LORE: ["&fBuy price: &a$150"]
+  NETHER-WART-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "NETHER_WART"
+    DISPLAY-NAME: "&fNether Wart"
+    SLOT: 10
+    PRICE-PER-UNIT: 15
+    LORE: ["&fBuy price: &a$15"]
+  GLOWSTONE-DUST-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "GLOWSTONE_DUST"
+    DISPLAY-NAME: "&fGlowstone Dust"
+    SLOT: 11
+    PRICE-PER-UNIT: 15
+    LORE: ["&fBuy price: &a$15"]
+  MAGMA-CREAM-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "MAGMA_CREAM"
+    DISPLAY-NAME: "&fMagma Cream"
+    SLOT: 12
+    PRICE-PER-UNIT: 15
+    LORE: ["&fBuy price: &a$15"]
+  GHAST-TEAR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "GHAST_TEAR"
+    DISPLAY-NAME: "&fGhast Tear"
+    SLOT: 13
+    PRICE-PER-UNIT: 350
+    LORE: ["&fBuy price: &a$350"]
+  NETHER-QUARTZ-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "QUARTZ"
+    DISPLAY-NAME: "&fNether Quartz"
+    SLOT: 14
+    PRICE-PER-UNIT: 15
+    LORE: ["&fBuy price: &a$15"]
+  SOUL-SAND-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SOUL_SAND"
+    DISPLAY-NAME: "&fSoul Sand"
+    SLOT: 15
+    PRICE-PER-UNIT: 50
+    LORE: ["&fBuy price: &a$50"]
+  MAGMA-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "MAGMA_BLOCK"
+    DISPLAY-NAME: "&fMagma Block"
+    SLOT: 16
+    PRICE-PER-UNIT: 35
+    LORE: ["&fBuy price: &a$35"]
+  CRYING-OBSIDIAN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "CRYING_OBSIDIAN"
+    DISPLAY-NAME: "&fCrying Obsidian"
+    SLOT: 17
+    PRICE-PER-UNIT: 150
+    LORE: ["&fBuy price: &a$150"]
