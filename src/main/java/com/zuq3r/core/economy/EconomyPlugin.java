@@ -568,7 +568,7 @@ public final class EconomyPlugin implements CuyLoader {
          CC.INSTANCE.console("&7&m----------------------------------");
          CC.INSTANCE.console("&b&lEconomy SMP");
          CC.INSTANCE.console(" &eInformation:");
-         CC.INSTANCE.console("  &fAuthor: &aHugster");
+         CC.INSTANCE.console("  &fAuthor: &aZuq3r");
          CC.INSTANCE.console("  &fVersion: &a4.2.6");
          CC.INSTANCE.console("  &fSpigot: &a" + this.CUY.getServer().getVersion());
          CC.INSTANCE.console(" ");
