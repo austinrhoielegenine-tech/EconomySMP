@@ -32,7 +32,14 @@ final class LicenseValidator {
                         .put("product", "EconomySMPCore")
                         .toString().getBytes(StandardCharsets.UTF_8);
                 try (OutputStream os = connection.getOutputStream()) { os.write(payload); }
-                if (connection.getResponseCode() != 200) return false;
+                int code = connection.getResponseCode();
+                if (code != 200) {
+                    plugin.getLogger().severe("License server rejected the key (HTTP " + code + ").");
+                    try (var err = connection.getErrorStream()) {
+                        if (err != null) plugin.getLogger().severe("License API: " + new String(err.readAllBytes(), StandardCharsets.UTF_8));
+                    }
+                    return false;
+                }
                 try (var input = connection.getInputStream()) {
                     return new JSONObject(new String(input.readAllBytes(), StandardCharsets.UTF_8))
                             .optBoolean("valid", false);
