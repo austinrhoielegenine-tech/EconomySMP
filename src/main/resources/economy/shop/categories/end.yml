@@ -1,0 +1,71 @@
+# End Shop Menu
+END-MENU:
+  CURRENCY: MONEY
+  TITLE: "&8ѕʜᴏᴘ - ᴇɴᴅ"
+  SIZE: 27
+  ENDER-CHEST-ITEM:
+    MATERIAL: "ENDER_CHEST"
+    DISPLAY-NAME: "&fEnder Chest"
+    SLOT: 9
+    PRICE-PER-UNIT: 2500.0
+    LORE: ["&fBuy price: &a$2,500"]
+    COMMAND: ""
+  ENDER-PEARL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "ENDER_PEARL"
+    DISPLAY-NAME: "&fEnder Pearl"
+    SLOT: 10
+    PRICE-PER-UNIT: 75.0
+    LORE: ["&fBuy price: &a$75"]
+    COMMAND: ""
+  END-STONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "END_STONE"
+    DISPLAY-NAME: "&fEnd Stone"
+    SLOT: 11
+    PRICE-PER-UNIT: 8.0
+    LORE: ["&fBuy price: &a$8"]
+    COMMAND: ""
+  DRAGON-BREATH-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DRAGON_BREATH"
+    DISPLAY-NAME: "&eDragon's Breath"
+    SLOT: 12
+    PRICE-PER-UNIT: 1000.0
+    LORE: ["&fBuy price: &a$1,000"]
+    COMMAND: ""
+  END-ROD-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "END_ROD"
+    DISPLAY-NAME: "&fEnd Rod"
+    SLOT: 13
+    PRICE-PER-UNIT: 100.0
+    LORE: ["&fBuy price: &a$100"]
+  CHORUS-FRUIT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "CHORUS_FRUIT"
+    DISPLAY-NAME: "&fChorus Fruit"
+    SLOT: 14
+    PRICE-PER-UNIT: 10.0
+    LORE: ["&fBuy price: &a$10"]
+  POPPED-CHORUS-FRUIT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "POPPED_CHORUS_FRUIT"
+    DISPLAY-NAME: "&fPopped Chorus Fruit"
+    SLOT: 15
+    PRICE-PER-UNIT: 15.0
+    LORE: ["&fBuy price: &a$15"]
+  SHULKER-SHELL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SHULKER_SHELL"
+    DISPLAY-NAME: "&fShulker Shell"
+    SLOT: 16
+    PRICE-PER-UNIT: 350.0
+    LORE: ["&fBuy price: &a$350"]
+  SHULKER-BOX-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SHULKER_BOX"
+    DISPLAY-NAME: "&fShulker Box"
+    SLOT: 17
+    PRICE-PER-UNIT: 800.0
+    LORE: ["&fBuy price: &a$800"]
