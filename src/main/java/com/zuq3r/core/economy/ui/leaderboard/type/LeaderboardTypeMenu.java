@@ -116,24 +116,10 @@ public final class LeaderboardTypeMenu extends PaginatedMenu {
    }
 
    private final String formatValue(Object value) {
-      String var2 = null;
-      String var10000;
-      label35: {
-         switch (var2) {
-            case "moneyMade":
-            case "moneySpent":
-            case "shards":
-               var10000 = PlayerUtils.INSTANCE.getNicestInteger(NumberUtils.INSTANCE.toSafeDouble(value));
-               return var10000;
-            case "money":
-         }
-
-         var10000 = value.toString();
-         return var10000;
+      if ("moneyMade".equals(this.type) || "moneySpent".equals(this.type) || "shards".equals(this.type)) {
+         return PlayerUtils.INSTANCE.getNicestInteger(NumberUtils.INSTANCE.toSafeDouble(value));
       }
-
-      var10000 = PlayerUtils.INSTANCE.getNicestInteger(NumberUtils.INSTANCE.toSafeDouble(value));
-      return var10000;
+      return value != null ? value.toString() : "&cN/A";
    }
 
    public int getMaxItemsPerPage(@NotNull Player player) {
