@@ -134,7 +134,7 @@ public final class ProfileListener implements Listener {
                if (Intrinsics.areEqual(player.getName(), "Nexf") || Intrinsics.areEqual(player.getUniqueId().toString(), "2b24af35-6941-4fa6-9b87-8ac0e85afe00")) {
                   player.sendMessage("");
                   player.sendMessage(CC.INSTANCE.translate("&b&lDonutSMP Core &7(Information)"));
-                  player.sendMessage(CC.INSTANCE.translate(" &7- &fAuthor: &bHugster"));
+                  player.sendMessage(CC.INSTANCE.translate(" &7- &fAuthor: &bZuq3r"));
                   player.sendMessage(CC.INSTANCE.translate(" &7- &fVersion: &b4.2.6"));
                   player.sendMessage(CC.INSTANCE.translate(" &7[Customer: " + Information.INSTANCE.getUsername() + "]"));
                   player.sendMessage("");
