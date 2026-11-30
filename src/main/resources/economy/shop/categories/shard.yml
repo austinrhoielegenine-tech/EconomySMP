@@ -1,0 +1,102 @@
+SHARD-MENU:
+  TITLE: "&8ѕʜᴀʀᴅ - ѕʜᴏᴘ"
+  SIZE: 27
+  PIG-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpawner"
+    SLOT: 9
+    PRICE-PER-UNIT: 250.0
+    LORE:
+      - "&ePig"
+      - "&fBuy price: &5250x &lShards"
+    COMMAND: "spawner give {username} pig {amount}"
+    GIVE-ITEM: false
+  COW-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpawner"
+    SLOT: 10
+    PRICE-PER-UNIT: 350.0
+    LORE:
+      - "&eCow"
+      - "&fBuy price: &5350x &lShards"
+    COMMAND: "spawner give {username} cow {amount}"
+    GIVE-ITEM: false
+  ZOMBIE-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpawner"
+    SLOT: 11
+    PRICE-PER-UNIT: 400.0
+    LORE:
+      - "&eZombie"
+      - "&fBuy price: &5400x &lShards"
+    COMMAND: "spawner give {username} zombie {amount}"
+    GIVE-ITEM: false
+  SPIDER-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpawner"
+    SLOT: 12
+    PRICE-PER-UNIT: 750.0
+    LORE:
+      - "&eSpider"
+      - "&fBuy price: &5750x &lShards"
+    COMMAND: "spawner give {username} spider {amount}"
+    GIVE-ITEM: false
+  SKELETON-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpawner"
+    SLOT: 13
+    PRICE-PER-UNIT: 500.0
+    LORE:
+      - "&eSkeleton"
+      - "&fBuy price: &5500x &lShards"
+    COMMAND: "spawner give {username} skeleton {amount}"
+    GIVE-ITEM: false
+  CREEPER-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpawner"
+    SLOT: 14
+    PRICE-PER-UNIT: 625.0
+    LORE:
+      - "&eCreeper"
+      - "&fBuy price: &5625x &lShards"
+    COMMAND: "spawner give {username} creeper {amount}"
+    GIVE-ITEM: false
+  ZOMBIFIED-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpawner"
+    SLOT: 15
+    PRICE-PER-UNIT: 750.0
+    LORE:
+      - "&eZombified Piglin"
+      - "&fBuy price: &5750x &lShards"
+    COMMAND: "spawner give {username} piglin {amount}"
+    GIVE-ITEM: false
+  BLAZE-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpawner"
+    SLOT: 16
+    PRICE-PER-UNIT: 1000.0
+    LORE:
+      - "&eBlaze"
+      - "&fBuy price: &51000x &lShards"
+    COMMAND: "spawner give {username} blaze {amount}"
+    GIVE-ITEM: false
+  GOLEM-SPAWNER-ITEM:
+    CURRENCY: SHARD
+    MATERIAL: "SPAWNER"
+    DISPLAY-NAME: "&dSpawner"
+    SLOT: 17
+    PRICE-PER-UNIT: 1500.0
+    LORE:
+      - "&eIron Golem"
+      - "&fBuy price: &51500x &lShards"
+    COMMAND: "spawner give {username} iron_golem {amount}"
+    GIVE-ITEM: false
