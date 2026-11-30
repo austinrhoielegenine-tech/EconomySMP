@@ -1,76 +1,50 @@
-# Gear Shop Menu
-GEAR-MENU:
-  TITLE: "&8ɢᴇᴀʀ - ѕʜᴏᴘ"
-  SIZE: 27
-  OBSIDIAN-ITEM:
-    CURRENCY: MONEY
-    MATERIAL: "OBSIDIAN"
-    DISPLAY-NAME: "&fObsidian"
-    SLOT: 9
-    PRICE-PER-UNIT: 100
-    LORE:
-      - "&fBuy price: &a$100"
-  END-CRYSTAL-ITEM:
-    CURRENCY: MONEY
-    MATERIAL: "END_CRYSTAL"
-    DISPLAY-NAME: "&bEnd Crystal"
-    SLOT: 10
-    PRICE-PER-UNIT: 350
-    LORE:
-      - "&fBuy price: &a$350"
-  RESPAWN-ANCHOR-ITEM:
-    CURRENCY: MONEY
-    MATERIAL: "RESPAWN_ANCHOR"
-    DISPLAY-NAME: "&fRespawn Anchor"
-    SLOT: 11
-    PRICE-PER-UNIT: 1000
-    LORE:
-      - "&fBuy price: &a$1000"
-  GLOWSTONE-ITEM:
-    CURRENCY: MONEY
-    MATERIAL: "GLOWSTONE"
-    DISPLAY-NAME: "&fGlowstone"
-    SLOT: 12
-    PRICE-PER-UNIT: 100
-    LORE:
-      - "&fBuy price: &a$100"
-  TOTEM-OF-UNDYING-ITEM:
-    CURRENCY: MONEY
-    MATERIAL: "TOTEM_OF_UNDYING"
-    DISPLAY-NAME: "&eTotem of Undying"
-    SLOT: 13
-    PRICE-PER-UNIT: 1250
-    LORE:
-      - "&fBuy price: &a$1250"
-  ENDER-PEARL-ITEM:
-    CURRENCY: MONEY
-    MATERIAL: "ENDER_PEARL"
-    DISPLAY-NAME: "&fEnder Pearl"
-    SLOT: 14
-    PRICE-PER-UNIT: 75
-    LORE:
-      - "&fBuy price: &a$75"
-  GOLDEN-APPLE-ITEM:
-    CURRENCY: MONEY
-    MATERIAL: "GOLDEN_APPLE"
-    DISPLAY-NAME: "&bGolden Apple"
-    SLOT: 15
-    PRICE-PER-UNIT: 250
-    LORE:
-      - "&fBuy price: &a$250"
-  BOTTLE-O-ENCHANTING-ITEM:
-    CURRENCY: MONEY
-    MATERIAL: "EXPERIENCE_BOTTLE"
-    DISPLAY-NAME: "&eBottle O' Enchanting"
-    SLOT: 16
-    PRICE-PER-UNIT: 100
-    LORE:
-      - "&fBuy price: &a$100"
-  DIRT-ITEM:
-    CURRENCY: MONEY
-    MATERIAL: "DIRT"
-    DISPLAY-NAME: "&eDIRT"
-    SLOT: 17
-    PRICE-PER-UNIT: 500
-    LORE:
-      - "&fBuy price: &a$500"
+items:
+  "9":
+    material: ENDER_PEARL
+    name: "&fEnder Pearl"
+    price: 75
+    amount: 1
+  "10":
+    material: GOLDEN_APPLE
+    name: "&fGolden Apple"
+    price: 250
+    amount: 1
+  "11":
+    material: COBWEB
+    name: "&fCobweb"
+    price: 1500
+    amount: 1
+  "12":
+    material: POTION
+    name: "&fHealing Potion"
+    potion-type: STRONG_HEALING
+    price: 500
+    amount: 1
+  "13":
+    material: POTION
+    name: "&fStrength Potion"
+    potion-type: STRONG_STRENGTH
+    price: 750
+    amount: 1
+  "14":
+    material: POTION
+    name: "&fSpeed Potion"
+    potion-type: STRONG_SWIFTNESS
+    price: 500
+    amount: 1
+  "15":
+    material: POTION
+    name: "&fFire Resistance Potion"
+    potion-type: LONG_FIRE_RESISTANCE
+    price: 500
+    amount: 1
+  "16":
+    material: EXPERIENCE_BOTTLE
+    name: "&fBottle o' Enchanting"
+    price: 100
+    amount: 1
+  "17":
+    material: TOTEM_OF_UNDYING
+    name: "&fTotem of Undying"
+    price: 1500
+    amount: 1
