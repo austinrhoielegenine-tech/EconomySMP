@@ -1,2 +1,1 @@
 # EconomySMPCore license key\n# License API endpoint is compiled into the Java source.\nLICENSE-KEY: ""
-SERVER-IP: "" # Set this to the exact IP configured in the dashboard whitelist; blank if no whitelist.\n
