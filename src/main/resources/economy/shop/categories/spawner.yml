@@ -10,7 +10,7 @@ SPAWNER-MENU:
     PRICE-PER-UNIT: 150000.0
     LORE:
       - "&fBuy price: &a$150,000"
-    COMMAND: "as give %player% PIG %amount%"
+    COMMAND: "spawner give {username} pig {amount}"
     GIVE-ITEM: false
   COW-SPAWNER-ITEM:
     CURRENCY: MONEY
@@ -20,7 +20,7 @@ SPAWNER-MENU:
     PRICE-PER-UNIT: 200000.0
     LORE:
       - "&fBuy price: &a$200,000"
-    COMMAND: "as give %player% COW %amount%"
+    COMMAND: "spawner give {username} cow {amount}"
     GIVE-ITEM: false
   ZOMBIE-SPAWNER-ITEM:
     CURRENCY: MONEY
@@ -30,7 +30,7 @@ SPAWNER-MENU:
     PRICE-PER-UNIT: 250000.0
     LORE:
       - "&fBuy price: &a$250,000"
-    COMMAND: "as give %player% ZOMBIE %amount%"
+    COMMAND: "spawner give {username} zombie {amount}"
     GIVE-ITEM: false
   SPIDER-SPAWNER-ITEM:
     CURRENCY: MONEY
@@ -40,7 +40,7 @@ SPAWNER-MENU:
     PRICE-PER-UNIT: 350000.0
     LORE:
       - "&fBuy price: &a$350,000"
-    COMMAND: "as give %player% SPIDER %amount%"
+    COMMAND: "spawner give {username} spider {amount}"
     GIVE-ITEM: false
   SKELETON-SPAWNER-ITEM:
     CURRENCY: MONEY
@@ -50,7 +50,7 @@ SPAWNER-MENU:
     PRICE-PER-UNIT: 550000.0
     LORE:
       - "&fBuy price: &a$550,000"
-    COMMAND: "as give %player% SKELETON %amount%"
+    COMMAND: "spawner give {username} skeleton {amount}"
     GIVE-ITEM: false
   CREEPER-SPAWNER-ITEM:
     CURRENCY: MONEY
@@ -60,7 +60,7 @@ SPAWNER-MENU:
     PRICE-PER-UNIT: 750000.0
     LORE:
       - "&fBuy price: &a$750,000"
-    COMMAND: "as give %player% CREEPER %amount%"
+    COMMAND: "spawner give {username} creeper {amount}"
     GIVE-ITEM: false
   PIGLIN-SPAWNER-ITEM:
     CURRENCY: MONEY
@@ -70,7 +70,7 @@ SPAWNER-MENU:
     PRICE-PER-UNIT: 850000.0
     LORE:
       - "&fBuy price: &a$850,000"
-    COMMAND: "as give %player% PIGLIN %amount%"
+    COMMAND: "spawner give {username} piglin {amount}"
     GIVE-ITEM: false
   BLAZE-SPAWNER-ITEM:
     CURRENCY: MONEY
@@ -80,7 +80,7 @@ SPAWNER-MENU:
     PRICE-PER-UNIT: 1000000.0
     LORE:
       - "&fBuy price: &a$1,000,000"
-    COMMAND: "as give %player% BLAZE %amount%"
+    COMMAND: "spawner give {username} blaze {amount}"
     GIVE-ITEM: false
   IRON-GOLEM-SPAWNER-ITEM:
     CURRENCY: MONEY
@@ -90,5 +90,5 @@ SPAWNER-MENU:
     PRICE-PER-UNIT: 1200000.0
     LORE:
       - "&fBuy price: &a$1,200,000"
-    COMMAND: "as give %player% IRON_GOLEM %amount%"
+    COMMAND: "spawner give {username} iron_golem {amount}"
     GIVE-ITEM: false
