@@ -9,7 +9,7 @@ import java.net.URL;
 import java.nio.charset.StandardCharsets;
 
 final class LicenseValidator {
-    private LicenseValidator() {}
+    private LicenseValidator() {}\n\n    // Licensing endpoint is compiled into the Core, not exposed in license.yml.\n    private static final String LICENSE_ENDPOINT = "https://REPLACE-WITH-LICENSE-HOST/api/license/validate";
 
     static boolean validate(CuyPlugin plugin) {
         try {
