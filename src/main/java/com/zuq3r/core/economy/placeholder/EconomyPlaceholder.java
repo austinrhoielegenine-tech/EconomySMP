@@ -116,33 +116,12 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
                }
 
                if (Intrinsics.areEqual(params, "lb_" + field + "_" + i + "_value")) {
-                  Object value;
-                  String var10000;
-                  label296: {
-                     LeaderboardEntry entry = (LeaderboardEntry)CollectionsKt.getOrNull(this.economyPlugin().getManagerHandler().getLeaderboardManager().getLeaderboardByField(field), i - 1);
-                     value = entry != null ? entry.getValue() : null;
-                     switch (field) {
-                        case "moneyMade":
-                        case "moneySpent":
-                        case "shards":
-                           var10000 = PlayerUtils.INSTANCE.getNicestInteger(NumberUtils.INSTANCE.toSafeDouble(value));
-                           return var10000;
-                        case "money":
-                     }
-
-                     if (value != null) {
-                        var10000 = value.toString();
-                        if (var10000 != null) {
-                           return var10000;
-                        }
-                     }
-
-                     var10000 = "&cN/A";
-                     return var10000;
+                  LeaderboardEntry entry = (LeaderboardEntry)CollectionsKt.getOrNull(this.economyPlugin().getManagerHandler().getLeaderboardManager().getLeaderboardByField(field), i - 1);
+                  Object value = entry != null ? entry.getValue() : null;
+                  if ("moneyMade".equals(field) || "moneySpent".equals(field) || "shards".equals(field)) {
+                     return PlayerUtils.INSTANCE.getNicestInteger(NumberUtils.INSTANCE.toSafeDouble(value));
                   }
-
-                  var10000 = PlayerUtils.INSTANCE.getNicestInteger(NumberUtils.INSTANCE.toSafeDouble(value));
-                  return var10000;
+                  return value != null ? value.toString() : "&cN/A";
                }
             }
          }
@@ -208,10 +187,7 @@ public final class EconomyPlaceholder extends PlaceholderExpansion {
                            return var21;
                         }
                      }
-
-                     var21 = "&cN/A";
-                     return var21;
-                     break;
+                     return "&cN/A";
                   case "kills":
                      var21 = String.valueOf(profile.getKills());
                      return var21;
