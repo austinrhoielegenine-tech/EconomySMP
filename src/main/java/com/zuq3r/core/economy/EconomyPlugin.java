@@ -658,7 +658,7 @@ public final class EconomyPlugin implements CuyLoader {
       this.setDeathMessagesConfig(new Config("death-messages", economyFolder));
       this.setWorthConfig(new Config("worth", economyFolder));
       this.setBillfordConfig(new Config("billford", economyFolder));
-      this.setShopConfig(new Config("shop", economyFolder));
+      this.setShopConfig(new Config("shop/shop", economyFolder));
       this.setRtpConfig(new Config("rtp", economyFolder));
       this.setSoundsConfig(new Config("sounds", economyFolder));
    }
