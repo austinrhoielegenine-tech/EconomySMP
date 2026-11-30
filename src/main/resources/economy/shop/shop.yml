@@ -2,9 +2,7 @@ CATEGORIES:
   MENU-TITLE: "&8ѕʜᴏᴘ"
   MENU-SIZE: 27
   END:
-    MATERIAL: END_STONE
-    DISPLAY-NAME: "&#6BF18Dᴇɴᴅ"
-    SLOT: 11
+    MATERIAL: END_STONE    SLOT: 11
     LORE:
       - "&fClick to view the end shop"
     FILE-TYPE: "end.yml"
@@ -13,36 +11,26 @@ CATEGORIES:
     NO-PERMISSION-LORE:
       - "&cYou do not have permission."
   NETHER:
-    MATERIAL: NETHERRACK
-    DISPLAY-NAME: "&#6BF18Dɴᴇᴛʜᴇʀ"
-    SLOT: 12
+    MATERIAL: NETHERRACK    SLOT: 12
     LORE:
       - "&fClick to view the nether shop"
     FILE-TYPE: "nether.yml"
   GEAR:
-    MATERIAL: TOTEM_OF_UNDYING
-    DISPLAY-NAME: "&#6BF18Dɢᴇᴀʀ"
-    SLOT: 13
+    MATERIAL: TOTEM_OF_UNDYING    SLOT: 13
     LORE:
       - "&fClick to view the gear shop"
     FILE-TYPE: "gear.yml"
   FOOD:
-    MATERIAL: COOKED_BEEF
-    DISPLAY-NAME: "&#6BF18Dꜰᴏᴏᴅ"
-    SLOT: 14
+    MATERIAL: COOKED_BEEF    SLOT: 14
     LORE:
       - "&fClick to view the food shop"
     FILE-TYPE: "food.yml"
   SHARD:
-    MATERIAL: AMETHYST_SHARD
-    DISPLAY-NAME: "&#6BF18Dѕʜᴀʀᴅ ѕʜᴏᴘ"
-    SLOT: 15
+    MATERIAL: AMETHYST_SHARD    SLOT: 15
     LORE:
       - "&fClick to view the shard shop"
     FILE-TYPE: "shard.yml"
 
 BACK-BUTTON:
-  MATERIAL: "RED_STAINED_GLASS_PANE"
-  DISPLAY-NAME: "&cʙᴀᴄᴋ"
-  LORE:
+  MATERIAL: "RED_STAINED_GLASS_PANE"  LORE:
     - "&fClick to return"
