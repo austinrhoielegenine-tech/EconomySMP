@@ -7,7 +7,7 @@ import java.nio.file.Files;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class ResourceManager {
-   private static final String[] ECONOMY_FILES = new String[]{"config.yml", "database.yml", "sounds.yml", "worth.yml", "shop.yml", "scoreboard.yml", "rtp.yml", "messages.yml", "menus.yml", "death-messages.yml", "billford.yml"};
+   private static final String[] ECONOMY_FILES = new String[]{"config.yml", "database.yml", "sounds.yml", "worth.yml", "shop/shop.yml", "scoreboard.yml", "rtp.yml", "messages.yml", "menus.yml", "death-messages.yml", "billford.yml"};
 
    public static void copyResources(JavaPlugin var0, String var1) {
       File var2 = new File(var0.getDataFolder().getParentFile(), "Economy");
@@ -23,6 +23,7 @@ public final class ResourceManager {
       for(String var7 : ECONOMY_FILES) {
          File var8 = new File(var2, var7);
          if (!var8.exists()) {
+            var8.getParentFile().mkdirs();
             String var9 = var1 + "/" + var7;
 
             try {
