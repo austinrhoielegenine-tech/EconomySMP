@@ -1,0 +1,76 @@
+# Gear Shop Menu
+GEAR-MENU:
+  TITLE: "&8ɢᴇᴀʀ - ѕʜᴏᴘ"
+  SIZE: 27
+  OBSIDIAN-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "OBSIDIAN"
+    DISPLAY-NAME: "&fObsidian"
+    SLOT: 9
+    PRICE-PER-UNIT: 100
+    LORE:
+      - "&fBuy price: &a$100"
+  END-CRYSTAL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "END_CRYSTAL"
+    DISPLAY-NAME: "&bEnd Crystal"
+    SLOT: 10
+    PRICE-PER-UNIT: 350
+    LORE:
+      - "&fBuy price: &a$350"
+  RESPAWN-ANCHOR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "RESPAWN_ANCHOR"
+    DISPLAY-NAME: "&fRespawn Anchor"
+    SLOT: 11
+    PRICE-PER-UNIT: 1000
+    LORE:
+      - "&fBuy price: &a$1000"
+  GLOWSTONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "GLOWSTONE"
+    DISPLAY-NAME: "&fGlowstone"
+    SLOT: 12
+    PRICE-PER-UNIT: 100
+    LORE:
+      - "&fBuy price: &a$100"
+  TOTEM-OF-UNDYING-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "TOTEM_OF_UNDYING"
+    DISPLAY-NAME: "&eTotem of Undying"
+    SLOT: 13
+    PRICE-PER-UNIT: 1250
+    LORE:
+      - "&fBuy price: &a$1250"
+  ENDER-PEARL-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "ENDER_PEARL"
+    DISPLAY-NAME: "&fEnder Pearl"
+    SLOT: 14
+    PRICE-PER-UNIT: 75
+    LORE:
+      - "&fBuy price: &a$75"
+  GOLDEN-APPLE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "GOLDEN_APPLE"
+    DISPLAY-NAME: "&bGolden Apple"
+    SLOT: 15
+    PRICE-PER-UNIT: 250
+    LORE:
+      - "&fBuy price: &a$250"
+  BOTTLE-O-ENCHANTING-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "EXPERIENCE_BOTTLE"
+    DISPLAY-NAME: "&eBottle O' Enchanting"
+    SLOT: 16
+    PRICE-PER-UNIT: 100
+    LORE:
+      - "&fBuy price: &a$100"
+  DIRT-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DIRT"
+    DISPLAY-NAME: "&eDIRT"
+    SLOT: 17
+    PRICE-PER-UNIT: 500
+    LORE:
+      - "&fBuy price: &a$500"
