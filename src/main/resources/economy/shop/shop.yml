@@ -40,30 +40,6 @@ CATEGORIES:
     LORE:
       - "&fClick to view the shard shop"
     FILE-TYPE: "shard.yml"
-  EXTRA-1:
-    ENABLED: false
-    MATERIAL: DIAMOND_ORE
-    DISPLAY-NAME: "&#6BF18DExtra Menu (1)"
-    SLOT: 22
-    LORE:
-      - "&fClick to view extra menu"
-    FILE-TYPE: "extra-1.yml"
-  EXTRA-2:
-    ENABLED: false
-    MATERIAL: IRON_ORE
-    DISPLAY-NAME: "&#6BF18DExtra Menu (2)"
-    SLOT: 23
-    LORE:
-      - "&fClick to view extra menu"
-    FILE-TYPE: "extra-2.yml"
-  EXTRA-3:
-    ENABLED: false
-    MATERIAL: GOLD_ORE
-    DISPLAY-NAME: "&#6BF18DExtra Menu (3)"
-    SLOT: 24
-    LORE:
-      - "&fClick to view extra menu"
-    FILE-TYPE: "extra-3.yml"
 
 BACK-BUTTON:
   MATERIAL: "RED_STAINED_GLASS_PANE"
