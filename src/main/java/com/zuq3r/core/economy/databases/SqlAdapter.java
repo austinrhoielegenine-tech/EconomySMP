@@ -714,6 +714,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var27 = (CoroutineContext)Dispatchers.getIO();
+               final Profile captured_profile_717 = profile;
                Function2 var30 = new SuspendFn2<Unit>((Continuation)null) {
                   int label;
 
@@ -725,7 +726,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
                            SqlAdapter var3 = SqlAdapter.this;
-                           Profile var4 = profile;
+                           Profile var4 = captured_profile_717;
                            Throwable var5 = null;
 
                            try {
@@ -961,6 +962,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final UUID captured_uuid_964 = uuid;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -971,7 +973,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           UUID var3 = uuid;
+                           UUID var3 = captured_uuid_964;
                            Throwable var4 = null;
 
                            Integer var35;
@@ -1146,6 +1148,8 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var28 = 0;
                CoroutineContext var30 = (CoroutineContext)Dispatchers.getIO();
+               final int captured_limit_1149 = limit;
+               final String captured_field_1149 = field;
                Function2 var32 = new SuspendFn2<List<LeaderboardEntry>>((Continuation)null) {
                   int label;
 
@@ -1155,11 +1159,11 @@ public final class SqlAdapter implements DatabaseAdapter {
                      switch (this.label) {
                         case 0:
                            ResultKt.throwOnFailure($result);
-                           String query = "SELECT uuid, username, " + field + " FROM profiles ORDER BY " + field + " DESC LIMIT ?";
+                           String query = "SELECT uuid, username, " + captured_field_1149 + " FROM profiles ORDER BY " + captured_field_1149 + " DESC LIMIT ?";
                            List result = (List)(new ArrayList());
                            AutoCloseable var4 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           int var5 = limit;
-                           String var6 = field;
+                           int var5 = captured_limit_1149;
+                           String var6 = captured_field_1149;
                            Throwable var7 = null;
 
                            try {
@@ -1339,6 +1343,8 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var28 = 0;
                CoroutineContext var30 = (CoroutineContext)Dispatchers.getIO();
+               final String captured_field_1342 = field;
+               final UUID captured_uuid_1342 = uuid;
                Function2 var32 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -1349,8 +1355,8 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           String var3 = field;
-                           UUID var4 = uuid;
+                           String var3 = captured_field_1342;
+                           UUID var4 = captured_uuid_1342;
                            Throwable var5 = null;
 
                            Integer var44;
@@ -1679,6 +1685,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final Team captured_team_1682 = team;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -1690,7 +1697,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
                            SqlAdapter var3 = SqlAdapter.this;
-                           Team var4 = team;
+                           Team var4 = captured_team_1682;
                            Throwable var5 = null;
 
                            Integer var39;
@@ -1957,6 +1964,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final String captured_id_1960 = id;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -1967,7 +1975,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           String var3 = id;
+                           String var3 = captured_id_1960;
                            Throwable var4 = null;
 
                            Integer var23;
@@ -2204,6 +2212,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final Warp captured_warp_2207 = warp;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -2215,7 +2224,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
                            SqlAdapter var3 = SqlAdapter.this;
-                           Warp var4 = warp;
+                           Warp var4 = captured_warp_2207;
                            Throwable var5 = null;
 
                            Integer var25;
@@ -2373,6 +2382,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final String captured_name_2376 = name;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -2383,7 +2393,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           String var3 = name;
+                           String var3 = captured_name_2376;
                            Throwable var4 = null;
 
                            Integer var23;
@@ -2629,6 +2639,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final Bounty captured_bounty_2632 = bounty;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -2640,7 +2651,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
                            SqlAdapter var3 = SqlAdapter.this;
-                           Bounty var4 = bounty;
+                           Bounty var4 = captured_bounty_2632;
                            Throwable var5 = null;
 
                            Integer var25;
@@ -2799,6 +2810,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final String captured_id_2802 = id;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -2809,7 +2821,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           String var3 = id;
+                           String var3 = captured_id_2802;
                            Throwable var4 = null;
 
                            Integer var23;
@@ -3048,6 +3060,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final Cuboid captured_cuboid_3051 = cuboid;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -3059,7 +3072,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
                            SqlAdapter var3 = SqlAdapter.this;
-                           Cuboid var4 = cuboid;
+                           Cuboid var4 = captured_cuboid_3051;
                            Throwable var5 = null;
 
                            Integer var25;
@@ -3218,6 +3231,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final String captured_name_3221 = name;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -3228,7 +3242,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           String var3 = name;
+                           String var3 = captured_name_3221;
                            Throwable var4 = null;
 
                            Integer var23;
@@ -3467,6 +3481,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final Booster captured_booster_3470 = booster;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -3478,7 +3493,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
                            SqlAdapter var3 = SqlAdapter.this;
-                           Booster var4 = booster;
+                           Booster var4 = captured_booster_3470;
                            Throwable var5 = null;
 
                            Integer var25;
@@ -3683,6 +3698,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final UUID captured_uuid_3686 = uuid;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -3693,7 +3709,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           UUID var3 = uuid;
+                           UUID var3 = captured_uuid_3686;
                            Throwable var4 = null;
 
                            Integer var23;
@@ -3934,6 +3950,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final Portal captured_portal_3937 = portal;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -3945,7 +3962,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
                            SqlAdapter var3 = SqlAdapter.this;
-                           Portal var4 = portal;
+                           Portal var4 = captured_portal_3937;
                            Throwable var5 = null;
 
                            Integer var25;
@@ -4105,6 +4122,7 @@ public final class SqlAdapter implements DatabaseAdapter {
             try {
                int var26 = 0;
                CoroutineContext var28 = (CoroutineContext)Dispatchers.getIO();
+               final String captured_name_4108 = name;
                Function2 var30 = new SuspendFn2<Integer>((Continuation)null) {
                   int label;
 
@@ -4115,7 +4133,7 @@ public final class SqlAdapter implements DatabaseAdapter {
                         case 0:
                            ResultKt.throwOnFailure($result);
                            AutoCloseable var2 = (AutoCloseable)SqlAdapter.this.sql.getConnection();
-                           String var3 = name;
+                           String var3 = captured_name_4108;
                            Throwable var4 = null;
 
                            Integer var23;
@@ -4946,4 +4964,4 @@ public final class SqlAdapter implements DatabaseAdapter {
    @SuppressWarnings("unchecked")
    private static <T extends Throwable> void sneakyThrow(Throwable t) throws T { throw (T)t; }
 
-}
+   }
