@@ -9,18 +9,19 @@ import java.net.URL;
 import java.nio.charset.StandardCharsets;
 
 final class LicenseValidator {
-    private LicenseValidator() {}\n\n    // Licensing endpoint is compiled into the Core, not exposed in license.yml.\n    private static final String LICENSE_ENDPOINT = "https://REPLACE-WITH-LICENSE-HOST/api/license/validate";
+    private LicenseValidator() {}
+
+    // License endpoint is compiled into the Core.
+    private static final String LICENSE_ENDPOINT = "https://7v8u1693hy.apps.bot-hosting.cloud/api/license/validate";
 
     static boolean validate(CuyPlugin plugin) {
         try {
             YamlConfiguration cfg = YamlConfiguration.loadConfiguration(
                     new java.io.File(plugin.getDataFolder(), "license.yml"));
             String key = cfg.getString("LICENSE-KEY", "").trim();
-            String endpoint = cfg.getString("LICENSE-API", "").trim();
-            if (!key.matches("[A-Z0-9]{12}") || endpoint.isEmpty() ||
-                    endpoint.contains("CHANGE-ME")) return false;
+            if (!key.matches("[A-Z0-9]{12}")) return false;
 
-            HttpURLConnection connection = (HttpURLConnection) new URL(endpoint).openConnection();
+            HttpURLConnection connection = (HttpURLConnection) new URL(LICENSE_ENDPOINT).openConnection();
             try {
                 connection.setRequestMethod("POST");
                 connection.setConnectTimeout(5000);
