@@ -7,7 +7,7 @@ CATEGORIES:
     SLOT: 11
     LORE:
       - "&fClick to view the end shop"
-    OPEN-MENU: "file-type: end.yml"
+    FILE-TYPE: "end.yml"
     PERMISSION: ""
     NO-PERMISSION-MESSAGE: "&cYou do not have permission to open this category."
     NO-PERMISSION-LORE:
@@ -18,28 +18,28 @@ CATEGORIES:
     SLOT: 12
     LORE:
       - "&fClick to view the nether shop"
-    OPEN-MENU: "file-type: nether.yml"
+    FILE-TYPE: "nether.yml"
   GEAR:
     MATERIAL: TOTEM_OF_UNDYING
     DISPLAY-NAME: "&#6BF18Dɢᴇᴀʀ"
     SLOT: 13
     LORE:
       - "&fClick to view the gear shop"
-    OPEN-MENU: "file-type: gear.yml"
+    FILE-TYPE: "gear.yml"
   FOOD:
     MATERIAL: COOKED_BEEF
     DISPLAY-NAME: "&#6BF18Dꜰᴏᴏᴅ"
     SLOT: 14
     LORE:
       - "&fClick to view the food shop"
-    OPEN-MENU: "file-type: food.yml"
+    FILE-TYPE: "food.yml"
   SHARD:
     MATERIAL: AMETHYST_SHARD
     DISPLAY-NAME: "&#6BF18Dѕʜᴀʀᴅ ѕʜᴏᴘ"
     SLOT: 15
     LORE:
       - "&fClick to view the shard shop"
-    OPEN-MENU: "file-type: shard.yml"
+    FILE-TYPE: "shard.yml"
   EXTRA-1:
     ENABLED: false
     MATERIAL: DIAMOND_ORE
@@ -47,7 +47,7 @@ CATEGORIES:
     SLOT: 22
     LORE:
       - "&fClick to view extra menu"
-    OPEN-MENU: "file-type: extra-1.yml"
+    FILE-TYPE: "extra-1.yml"
   EXTRA-2:
     ENABLED: false
     MATERIAL: IRON_ORE
@@ -55,7 +55,7 @@ CATEGORIES:
     SLOT: 23
     LORE:
       - "&fClick to view extra menu"
-    OPEN-MENU: "file-type: extra-2.yml"
+    FILE-TYPE: "extra-2.yml"
   EXTRA-3:
     ENABLED: false
     MATERIAL: GOLD_ORE
@@ -63,7 +63,7 @@ CATEGORIES:
     SLOT: 24
     LORE:
       - "&fClick to view extra menu"
-    OPEN-MENU: "file-type: extra-3.yml"
+    FILE-TYPE: "extra-3.yml"
 
 BACK-BUTTON:
   MATERIAL: "RED_STAINED_GLASS_PANE"
