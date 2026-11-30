@@ -176,69 +176,29 @@ public final class EnderChestSeeMenu extends Menu {
    }
 
    private final void saveExtraContents(Player player, ItemStack[] contents) {
-      Object var30 = null;
-      Object[] $this$all$iv = contents;
-      int $i$f$all = 0;
-      int var5 = 0;
-      int var6 = contents.length;
-
-      boolean var10000;
-      while(true) {
-         if (var5 >= var6) {
-            var10000 = true;
+      boolean empty = true;
+      for (ItemStack item : contents) {
+         if (item != null && item.getType() != Material.AIR) {
+            empty = false;
             break;
          }
-
-         Object element$iv = $this$all$iv[var5];
-         int var9 = 0;
-         if (element$iv != null && ((ItemStack)element$iv).getType() != Material.AIR) {
-            var10000 = false;
-            break;
-         }
-
-         ++var5;
       }
 
-      if (var10000) {
+      if (empty) {
          player.getPersistentDataContainer().remove(this.extraKey);
-      } else {
-         Closeable var27 = (Closeable)(new ByteArrayOutputStream());
-         Throwable var28 = null;
+         return;
+      }
 
-         try {
-            ByteArrayOutputStream outputStream = (ByteArrayOutputStream)var27;
-            int var31 = 0;
-            Closeable it = (Closeable)(new BukkitObjectOutputStream((OutputStream)outputStream));
-            Throwable var32 = null;
-
-            try {
-               BukkitObjectOutputStream dataOutput = (BukkitObjectOutputStream)it;
-               int var11 = 0;
-               dataOutput.writeInt(contents.length);
-               int var12 = 0;
-
-               for(int var13 = contents.length; var12 < var13; ++var12) {
-                  ItemStack item = contents[var12];
-                  dataOutput.writeObject(item);
-               }
-
-               Unit var33 = Unit.INSTANCE;
-            } catch (Throwable var23) {
-               var32 = var23;
-               throw var23;
-            } finally {
-               CloseableKt.closeFinally(it, var32);
-            }
-
-          var30 = outputStream.toByteArray();
-         } catch (Throwable var25) {
-            var28 = var25;
-            throw var25;
-         } finally {
-            CloseableKt.closeFinally(var27, var28);
+      try (ByteArrayOutputStream outputStream = new ByteArrayOutputStream();
+           BukkitObjectOutputStream dataOutput = new BukkitObjectOutputStream(outputStream)) {
+         dataOutput.writeInt(contents.length);
+         for (ItemStack item : contents) {
+            dataOutput.writeObject(item);
          }
-
-         player.getPersistentDataContainer().set(this.extraKey, PersistentDataType.BYTE_ARRAY, (byte[])var30);
+         player.getPersistentDataContainer().set(this.extraKey, PersistentDataType.BYTE_ARRAY, outputStream.toByteArray());
+      } catch (java.io.IOException exception) {
+         this.getPlugin().getLogger().warning("Failed to save extended ender chest contents for " + player.getName() + ": " + exception.getMessage());
       }
    }
+
 }
