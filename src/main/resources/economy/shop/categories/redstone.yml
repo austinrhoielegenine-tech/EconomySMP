@@ -1,0 +1,220 @@
+# Redstone Shop Menu
+REDSTONE-MENU:
+  TITLE: "&8ѕʜᴏᴘ - ʀᴇᴅsᴛᴏɴᴇ"
+  SIZE: 54
+  REDSTONE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "REDSTONE"
+    DISPLAY-NAME: "&fRedstone Dust"
+    SLOT: 10
+    PRICE-PER-UNIT: 25.0
+    LORE:
+      - "&fBuy price: &a$25"
+  REDSTONE-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "REDSTONE_BLOCK"
+    DISPLAY-NAME: "&fRedstone Block"
+    SLOT: 11
+    PRICE-PER-UNIT: 225.0
+    LORE:
+      - "&fBuy price: &a$225"
+  REDSTONE-TORCH-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "REDSTONE_TORCH"
+    DISPLAY-NAME: "&fRedstone Torch"
+    SLOT: 12
+    PRICE-PER-UNIT: 50.0
+    LORE:
+      - "&fBuy price: &a$50"
+  REDSTONE-LAMP-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "REDSTONE_LAMP"
+    DISPLAY-NAME: "&fRedstone Lamp"
+    SLOT: 13
+    PRICE-PER-UNIT: 100.0
+    LORE:
+      - "&fBuy price: &a$100"
+  REPEATER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "REPEATER"
+    DISPLAY-NAME: "&fRedstone Repeater"
+    SLOT: 14
+    PRICE-PER-UNIT: 150.0
+    LORE:
+      - "&fBuy price: &a$150"
+  COMPARATOR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "COMPARATOR"
+    DISPLAY-NAME: "&fRedstone Comparator"
+    SLOT: 15
+    PRICE-PER-UNIT: 175.0
+    LORE:
+      - "&fBuy price: &a$175"
+  OBSERVER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "OBSERVER"
+    DISPLAY-NAME: "&fObserver"
+    SLOT: 16
+    PRICE-PER-UNIT: 200.0
+    LORE:
+      - "&fBuy price: &a$200"
+  PISTON-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "PISTON"
+    DISPLAY-NAME: "&fPiston"
+    SLOT: 19
+    PRICE-PER-UNIT: 200.0
+    LORE:
+      - "&fBuy price: &a$200"
+  STICKY-PISTON-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "STICKY_PISTON"
+    DISPLAY-NAME: "&fSticky Piston"
+    SLOT: 20
+    PRICE-PER-UNIT: 300.0
+    LORE:
+      - "&fBuy price: &a$300"
+  DISPENSER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DISPENSER"
+    DISPLAY-NAME: "&fDispenser"
+    SLOT: 21
+    PRICE-PER-UNIT: 175.0
+    LORE:
+      - "&fBuy price: &a$175"
+  DROPPER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DROPPER"
+    DISPLAY-NAME: "&fDropper"
+    SLOT: 22
+    PRICE-PER-UNIT: 150.0
+    LORE:
+      - "&fBuy price: &a$150"
+  HOPPER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "HOPPER"
+    DISPLAY-NAME: "&fHopper"
+    SLOT: 23
+    PRICE-PER-UNIT: 350.0
+    LORE:
+      - "&fBuy price: &a$350"
+  TARGET-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "TARGET"
+    DISPLAY-NAME: "&fTarget"
+    SLOT: 24
+    PRICE-PER-UNIT: 125.0
+    LORE:
+      - "&fBuy price: &a$125"
+  LEVER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "LEVER"
+    DISPLAY-NAME: "&fLever"
+    SLOT: 25
+    PRICE-PER-UNIT: 25.0
+    LORE:
+      - "&fBuy price: &a$25"
+  STONE-BUTTON-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "STONE_BUTTON"
+    DISPLAY-NAME: "&fStone Button"
+    SLOT: 28
+    PRICE-PER-UNIT: 20.0
+    LORE:
+      - "&fBuy price: &a$20"
+  BLACKSTONE-BUTTON-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "POLISHED_BLACKSTONE_BUTTON"
+    DISPLAY-NAME: "&fPolished Blackstone Button"
+    SLOT: 29
+    PRICE-PER-UNIT: 20.0
+    LORE:
+      - "&fBuy price: &a$20"
+  STONE-PRESSURE-PLATE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "STONE_PRESSURE_PLATE"
+    DISPLAY-NAME: "&fStone Pressure Plate"
+    SLOT: 30
+    PRICE-PER-UNIT: 40.0
+    LORE:
+      - "&fBuy price: &a$40"
+  LIGHT-WEIGHTED-PRESSURE-PLATE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "LIGHT_WEIGHTED_PRESSURE_PLATE"
+    DISPLAY-NAME: "&fLight Weighted Pressure Plate"
+    SLOT: 31
+    PRICE-PER-UNIT: 75.0
+    LORE:
+      - "&fBuy price: &a$75"
+  HEAVY-WEIGHTED-PRESSURE-PLATE-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "HEAVY_WEIGHTED_PRESSURE_PLATE"
+    DISPLAY-NAME: "&fHeavy Weighted Pressure Plate"
+    SLOT: 32
+    PRICE-PER-UNIT: 75.0
+    LORE:
+      - "&fBuy price: &a$75"
+  DAYLIGHT-DETECTOR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "DAYLIGHT_DETECTOR"
+    DISPLAY-NAME: "&fDaylight Detector"
+    SLOT: 33
+    PRICE-PER-UNIT: 125.0
+    LORE:
+      - "&fBuy price: &a$125"
+  TRIPWIRE-HOOK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "TRIPWIRE_HOOK"
+    DISPLAY-NAME: "&fTripwire Hook"
+    SLOT: 34
+    PRICE-PER-UNIT: 50.0
+    LORE:
+      - "&fBuy price: &a$50"
+  TRAPPED-CHEST-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "TRAPPED_CHEST"
+    DISPLAY-NAME: "&fTrapped Chest"
+    SLOT: 37
+    PRICE-PER-UNIT: 150.0
+    LORE:
+      - "&fBuy price: &a$150"
+  NOTE-BLOCK-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "NOTE_BLOCK"
+    DISPLAY-NAME: "&fNote Block"
+    SLOT: 38
+    PRICE-PER-UNIT: 100.0
+    LORE:
+      - "&fBuy price: &a$100"
+  JUKEBOX-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "JUKEBOX"
+    DISPLAY-NAME: "&fJukebox"
+    SLOT: 39
+    PRICE-PER-UNIT: 250.0
+    LORE:
+      - "&fBuy price: &a$250"
+  SCULK-SENSOR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SCULK_SENSOR"
+    DISPLAY-NAME: "&fSculk Sensor"
+    SLOT: 40
+    PRICE-PER-UNIT: 250.0
+    LORE:
+      - "&fBuy price: &a$250"
+  CALIBRATED-SCULK-SENSOR-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "CALIBRATED_SCULK_SENSOR"
+    DISPLAY-NAME: "&fCalibrated Sculk Sensor"
+    SLOT: 41
+    PRICE-PER-UNIT: 400.0
+    LORE:
+      - "&fBuy price: &a$400"
+  SCULK-SHRIEKER-ITEM:
+    CURRENCY: MONEY
+    MATERIAL: "SCULK_SHRIEKER"
+    DISPLAY-NAME: "&fSculk Shrieker"
+    SLOT: 42
+    PRICE-PER-UNIT: 300.0
+    LORE:
+      - "&fBuy price: &a$300"
