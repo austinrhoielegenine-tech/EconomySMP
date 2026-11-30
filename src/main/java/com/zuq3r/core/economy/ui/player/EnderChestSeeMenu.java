@@ -197,7 +197,7 @@ public final class EnderChestSeeMenu extends Menu {
          }
          player.getPersistentDataContainer().set(this.extraKey, PersistentDataType.BYTE_ARRAY, outputStream.toByteArray());
       } catch (java.io.IOException exception) {
-         this.getPlugin().getLogger().warning("Failed to save extended ender chest contents for " + player.getName() + ": " + exception.getMessage());
+         exception.printStackTrace();
       }
    }
 
